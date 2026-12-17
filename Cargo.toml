@@ -1,0 +1,16 @@
+[package]
+name = "purifier-rs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Clean user HTML like two common HTMLPurifier profiles: no HTML, or a few plain tags"
+license = "MIT"
+repository = "https://github.com/lavluda/purifier-rs"
+keywords = ["php", "htmlpurifier", "sanitizer", "html", "xss"]
+categories = ["web-programming"]
+
+[lib]
+name = "purifier"
+
+[dev-dependencies]
+serde_json = "1"

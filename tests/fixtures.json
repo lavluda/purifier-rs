@@ -1,0 +1,9572 @@
+[
+{
+"input": "plain",
+"default": "plain",
+"emails": "plain"
+},
+{
+"input": "a & b",
+"default": "a &amp; b",
+"emails": "a &amp; b"
+},
+{
+"input": "a &amp; b",
+"default": "a &amp; b",
+"emails": "a &amp; b"
+},
+{
+"input": "5 < 6 and 7 > 3",
+"default": "5 &lt; 6 and 7 &gt; 3",
+"emails": "5 &lt; 6 and 7 &gt; 3"
+},
+{
+"input": "<b>x</b>",
+"default": "x",
+"emails": "<b>x</b>"
+},
+{
+"input": "<script>alert(1)</script>hi",
+"default": "hi",
+"emails": "hi"
+},
+{
+"input": "<scr<script>ipt>alert(1)</script>",
+"default": "ipt&gt;alert(1)",
+"emails": "ipt&gt;alert(1)"
+},
+{
+"input": "<img src=x onerror=alert(1)>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<img src=x onerror=alert(1)",
+"default": "",
+"emails": ""
+},
+{
+"input": "&lt;script&gt;alert(1)&lt;/script&gt;",
+"default": "&lt;script&gt;alert(1)&lt;/script&gt;",
+"emails": "&lt;script&gt;alert(1)&lt;/script&gt;"
+},
+{
+"input": "&#60;img src=x onerror=alert(1)&#62;",
+"default": "&lt;img src=x onerror=alert(1)&gt;",
+"emails": "&lt;img src=x onerror=alert(1)&gt;"
+},
+{
+"input": "<style>p{}</style>t",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "<!-- c -->t",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "<!-- c",
+"default": "",
+"emails": ""
+},
+{
+"input": "\"q\" 'a'",
+"default": "\"q\" 'a'",
+"emails": "\"q\" 'a'"
+},
+{
+"input": "&quot;q&quot; &#39;",
+"default": "\"q\" '",
+"emails": "\"q\" '"
+},
+{
+"input": "&nbsp;x",
+"default": " x",
+"emails": " x"
+},
+{
+"input": "&eacute;",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "a<br>b",
+"default": "ab",
+"emails": "a<br>b"
+},
+{
+"input": "<p>one</p><p>two</p>",
+"default": "onetwo",
+"emails": "<p>one</p><p>two</p>"
+},
+{
+"input": "<a href=\"javascript:alert(1)\">x</a>",
+"default": "x",
+"emails": "x"
+},
+{
+"input": "<svg/onload=alert(1)>z",
+"default": "z",
+"emails": "z"
+},
+{
+"input": "<iframe src=//e>k</iframe>",
+"default": "k",
+"emails": "k"
+},
+{
+"input": "i <3 you",
+"default": "i &lt;3 you",
+"emails": "i &lt;3 you"
+},
+{
+"input": "a\r\nb",
+"default": "a\nb",
+"emails": "a\nb"
+},
+{
+"input": "  pad  ",
+"default": "  pad  ",
+"emails": "  pad  "
+},
+{
+"input": "<b onclick=x>bold",
+"default": "bold",
+"emails": "<b>bold</b>"
+},
+{
+"input": "<p></p>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "<ul><li>a<li>b</ul>",
+"default": "ab",
+"emails": "<ul><li>a</li><li>b</li></ul>"
+},
+{
+"input": "<li>loose</li>",
+"default": "loose",
+"emails": "loose"
+},
+{
+"input": "<b><p>x</b></p>",
+"default": "x",
+"emails": "<b></b><p>x</p>"
+},
+{
+"input": "</b>x",
+"default": "x",
+"emails": "x"
+},
+{
+"input": "&bogus;",
+"default": "&amp;bogus;",
+"emails": "&amp;bogus;"
+},
+{
+"input": "<a title=\">\">x</a>",
+"default": "x",
+"emails": "x"
+},
+{
+"input": "<textarea><script>1</script></textarea>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</span>5 < 6<i></li></ul>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6<i></i>"
+},
+{
+"input": " </div>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "\n</b><ul><li>b c<span style='a>b'><br>",
+"default": "\nb c",
+"emails": "\n<ul><li>b c<br></li></ul>"
+},
+{
+"input": "b c </i>",
+"default": "b c ",
+"emails": "b c "
+},
+{
+"input": " &lt;i&gt; <br/></i>",
+"default": " &lt;i&gt; ",
+"emails": " &lt;i&gt; <br>"
+},
+{
+"input": "</div><ul><li>",
+"default": "",
+"emails": "<ul><li></li></ul>"
+},
+{
+"input": "</span>&lt;i&gt;",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "</span>b c<ul><li><ul><li><i>b c",
+"default": "b cb c",
+"emails": "b c<ul><li><ul><li><i>b c</i></li></ul></li></ul>"
+},
+{
+"input": "b c<br/><script>z</script>",
+"default": "b c",
+"emails": "b c<br>"
+},
+{
+"input": "\"q\"</i>5 < 6",
+"default": "\"q\"5 &lt; 6",
+"emails": "\"q\"5 &lt; 6"
+},
+{
+"input": "\n<ul><li>\"q\"<br/></div><ol><li>",
+"default": "\n\"q\"",
+"emails": "\n<ul><li>\"q\"<br></li></ul><ol><li></li></ol>"
+},
+{
+"input": "\n<ul><li><ul><li>",
+"default": "\n",
+"emails": "\n<ul><li><ul><li></li></ul></li></ul>"
+},
+{
+"input": "</b>\n<br/>",
+"default": "\n",
+"emails": "\n<br>"
+},
+{
+"input": "<ul><li>b c",
+"default": "b c",
+"emails": "<ul><li>b c</li></ul>"
+},
+{
+"input": "&amp;</p><ol><li><br/></i></a>",
+"default": "&amp;",
+"emails": "&amp;<ol><li><br></li></ol>"
+},
+{
+"input": "<p><ul><li><span style='a>b'><p>",
+"default": "",
+"emails": "<p></p><ul><li><p></p></li></ul>"
+},
+{
+"input": "\"q\"&lt;i&gt;<div>x & y",
+"default": "\"q\"&lt;i&gt;x &amp; y",
+"emails": "\"q\"&lt;i&gt;x &amp; y"
+},
+{
+"input": " <ul><li>\"q\"",
+"default": " \"q\"",
+"emails": " <ul><li>\"q\"</li></ul>"
+},
+{
+"input": "</p><!-- c --><b><a href=\"x\"><p>\"q\"",
+"default": "\"q\"",
+"emails": "<b></b><p><b>\"q\"</b></p><b></b>"
+},
+{
+"input": " \n<br></i>x & y</a>",
+"default": " \nx &amp; y",
+"emails": " \n<br>x &amp; y"
+},
+{
+"input": "5 < 6<span style='a>b'></p></i>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "</span><ol><li>",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "</a><br/>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "<div><!-- c --></div><b><b></li></ol>",
+"default": "",
+"emails": "<b><b></b></b>"
+},
+{
+"input": "</li><li></p><ul><li><div>",
+"default": "",
+"emails": "<ul><li></li></ul>"
+},
+{
+"input": " </div> </span>é",
+"default": "  é",
+"emails": "  é"
+},
+{
+"input": "</li></ol><ol><li> b c<a href=\"x\">",
+"default": " b c",
+"emails": "<ol><li> b c</li></ol>"
+},
+{
+"input": "</li></ul><ul><li><ol><li></div>",
+"default": "",
+"emails": "<ul><li><ol><li></li></ol></li></ul>"
+},
+{
+"input": "\"q\"</li></ol><i><!-- c --><ol><li>",
+"default": "\"q\"",
+"emails": "\"q\"<i></i><i></i>"
+},
+{
+"input": "a</span><p></b>",
+"default": "a",
+"emails": "a<p></p>"
+},
+{
+"input": "</li><li>\n</p>",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "&amp;</a>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "5 < 6<a href=\"x\">&lt;i&gt;<i>",
+"default": "5 &lt; 6&lt;i&gt;",
+"emails": "5 &lt; 6&lt;i&gt;<i></i>"
+},
+{
+"input": "<span style='a>b'><script>z</script></p> x & y",
+"default": " x &amp; y",
+"emails": " x &amp; y"
+},
+{
+"input": "<i><br/>é<!-- c -->5 < 6",
+"default": "é5 &lt; 6",
+"emails": "<i><br>é5 &lt; 6</i>"
+},
+{
+"input": "<script>z</script><br/>é</li></ol></i>",
+"default": "é",
+"emails": "<br>é"
+},
+{
+"input": "<ol><li><!-- c --><i></span>",
+"default": "",
+"emails": "<ol><li><i></i></li></ol>"
+},
+{
+"input": "5 < 6 x & y",
+"default": "5 &lt; 6 x &amp; y",
+"emails": "5 &lt; 6 x &amp; y"
+},
+{
+"input": "&lt;i&gt;<ol><li>&lt;i&gt;",
+"default": "&lt;i&gt;&lt;i&gt;",
+"emails": "&lt;i&gt;<ol><li>&lt;i&gt;</li></ol>"
+},
+{
+"input": "</p></div>",
+"default": "",
+"emails": ""
+},
+{
+"input": "x & yé\"q\"a5 < 6</i>",
+"default": "x &amp; yé\"q\"a5 &lt; 6",
+"emails": "x &amp; yé\"q\"a5 &lt; 6"
+},
+{
+"input": "</b></li><li><ul><li><b></span>5 < 6",
+"default": "5 &lt; 6",
+"emails": "<ul><li><b>5 &lt; 6</b></li></ul>"
+},
+{
+"input": "</span></li><li></li></ul><ol><li><a href=\"x\">b c",
+"default": "b c",
+"emails": "<ol><li>b c</li></ol>"
+},
+{
+"input": "<!-- c --><script>z</script></a></span><script>z</script>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<i><i><i><i>\n</p>",
+"default": "\n",
+"emails": "<i><i><i><i>\n</i></i></i></i>"
+},
+{
+"input": "b c&amp; &amp;<p>",
+"default": "b c&amp; &amp;",
+"emails": "b c&amp; &amp;<p></p>"
+},
+{
+"input": "\n<b></li><li>",
+"default": "\n",
+"emails": "\n<b></b>"
+},
+{
+"input": "\na",
+"default": "\na",
+"emails": "\na"
+},
+{
+"input": "5 < 6<br/>\n</span></b></li><li>",
+"default": "5 &lt; 6\n",
+"emails": "5 &lt; 6<br>\n"
+},
+{
+"input": " <script>z</script>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "</li><li><i>5 < 6",
+"default": "5 &lt; 6",
+"emails": "<i>5 &lt; 6</i>"
+},
+{
+"input": "</span></b></li><li></b>",
+"default": "",
+"emails": ""
+},
+{
+"input": "\n\n<script>z</script></p><p>",
+"default": "\n\n",
+"emails": "\n\n<p></p>"
+},
+{
+"input": "</p>\"q\" 5 < 6\n",
+"default": "\"q\" 5 &lt; 6\n",
+"emails": "\"q\" 5 &lt; 6\n"
+},
+{
+"input": "<a href=\"x\">é</p></div>",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "<br>a&amp;",
+"default": "a&amp;",
+"emails": "<br>a&amp;"
+},
+{
+"input": "</b>5 < 6</li></ol><br/><span style='a>b'>a",
+"default": "5 &lt; 6a",
+"emails": "5 &lt; 6<br>a"
+},
+{
+"input": "\"q\"</li></ul><script>z</script> </li></ol><script>z</script>",
+"default": "\"q\" ",
+"emails": "\"q\" "
+},
+{
+"input": "<br></b><span style='a>b'>x & y",
+"default": "x &amp; y",
+"emails": "<br>x &amp; y"
+},
+{
+"input": "</a>&lt;i&gt;<br/><br/>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;<br><br>"
+},
+{
+"input": "<b></li></ul>&lt;i&gt;</li><li><div><div>",
+"default": "&lt;i&gt;",
+"emails": "<b>&lt;i&gt;</b>"
+},
+{
+"input": "<div>&lt;i&gt;</div>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "<a href=\"x\"><div>&lt;i&gt;&amp;<br>",
+"default": "&lt;i&gt;&amp;",
+"emails": "&lt;i&gt;&amp;<br>"
+},
+{
+"input": "</b><a href=\"x\">aa<div>",
+"default": "aa",
+"emails": "aa"
+},
+{
+"input": "</p>é&amp;</li></ol>",
+"default": "é&amp;",
+"emails": "é&amp;"
+},
+{
+"input": "</span></b><p><div><span style='a>b'><a href=\"x\">",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "</span></b> &lt;i&gt;",
+"default": " &lt;i&gt;",
+"emails": " &lt;i&gt;"
+},
+{
+"input": "&lt;i&gt;</p>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "<b>&amp;</p>",
+"default": "&amp;",
+"emails": "<b>&amp;</b>"
+},
+{
+"input": "<!-- c --></li><li></div>a</p><span style='a>b'>",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "<div></li></ul> </div>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "<span style='a>b'><i>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "</p><!-- c -->x & y",
+"default": "x &amp; y",
+"emails": "x &amp; y"
+},
+{
+"input": "<div></li></ul><b> <div>",
+"default": " ",
+"emails": "<b> </b>"
+},
+{
+"input": "<p><i><a href=\"x\"></span> ",
+"default": " ",
+"emails": "<p><i> </i></p>"
+},
+{
+"input": "x & y5 < 6a",
+"default": "x &amp; y5 &lt; 6a",
+"emails": "x &amp; y5 &lt; 6a"
+},
+{
+"input": "<ul><li><!-- c --><p>",
+"default": "",
+"emails": "<ul><li><p></p></li></ul>"
+},
+{
+"input": "</li><li></div></li><li>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<ol><li><span style='a>b'></b>5 < 6<br/>",
+"default": "5 &lt; 6",
+"emails": "<ol><li>5 &lt; 6<br></li></ol>"
+},
+{
+"input": "5 < 6aa<div><a href=\"x\"></li></ul>",
+"default": "5 &lt; 6aa",
+"emails": "5 &lt; 6aa"
+},
+{
+"input": "<br><a href=\"x\">",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "</i><script>z</script>&amp;",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "aé&amp;",
+"default": "aé&amp;",
+"emails": "aé&amp;"
+},
+{
+"input": "<br>&lt;i&gt;</a><ul><li>",
+"default": "&lt;i&gt;",
+"emails": "<br>&lt;i&gt;<ul><li></li></ul>"
+},
+{
+"input": "é<br/></i></div>",
+"default": "é",
+"emails": "é<br>"
+},
+{
+"input": "b c<span style='a>b'><a href=\"x\">",
+"default": "b c",
+"emails": "b c"
+},
+{
+"input": "<!-- c --><p><ol><li><ul><li>",
+"default": "",
+"emails": "<p></p><ol><li><ul><li></li></ul></li></ol>"
+},
+{
+"input": "</i></div><span style='a>b'><!-- c --><br>5 < 6",
+"default": "5 &lt; 6",
+"emails": "<br>5 &lt; 6"
+},
+{
+"input": "5 < 6<br><br>a<script>z</script><p>",
+"default": "5 &lt; 6a",
+"emails": "5 &lt; 6<br><br>a<p></p>"
+},
+{
+"input": "</li><li>a</a>",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "x & y5 < 6</p>",
+"default": "x &amp; y5 &lt; 6",
+"emails": "x &amp; y5 &lt; 6"
+},
+{
+"input": "<a href=\"x\">\n<br/>b c<b><ol><li>",
+"default": "\nb c",
+"emails": "\n<br>b c<b></b><b></b>"
+},
+{
+"input": "<br><br/></p><div></a>\n",
+"default": "\n",
+"emails": "<br><br>\n"
+},
+{
+"input": "b c&lt;i&gt;&amp;éb c</a>",
+"default": "b c&lt;i&gt;&amp;éb c",
+"emails": "b c&lt;i&gt;&amp;éb c"
+},
+{
+"input": "<br><p>",
+"default": "",
+"emails": "<br><p></p>"
+},
+{
+"input": "a</a><!-- c --><span style='a>b'> <p>",
+"default": "a ",
+"emails": "a <p></p>"
+},
+{
+"input": "</li><li><br></li><li><br>",
+"default": "",
+"emails": "<br><br>"
+},
+{
+"input": "</li></ol>é<p>",
+"default": "é",
+"emails": "é<p></p>"
+},
+{
+"input": "<br/><div></p><br></span>&lt;i&gt;",
+"default": "&lt;i&gt;",
+"emails": "<br><br>&lt;i&gt;"
+},
+{
+"input": "<!-- c --><!-- c --></span><span style='a>b'>é<span style='a>b'>",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "<!-- c --></span>&amp;</div><p>5 < 6",
+"default": "&amp;5 &lt; 6",
+"emails": "&amp;<p>5 &lt; 6</p>"
+},
+{
+"input": "\n<i><p><b> ",
+"default": "\n ",
+"emails": "\n<i></i><p><b> </b></p>"
+},
+{
+"input": "</i> &amp;",
+"default": " &amp;",
+"emails": " &amp;"
+},
+{
+"input": "<div>\n<!-- c --></a>",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "</span></li></ol></li></ul>",
+"default": "",
+"emails": ""
+},
+{
+"input": "5 < 6é<!-- c -->5 < 6",
+"default": "5 &lt; 6é5 &lt; 6",
+"emails": "5 &lt; 6é5 &lt; 6"
+},
+{
+"input": "&lt;i&gt;<a href=\"x\"></span>\n<i>",
+"default": "&lt;i&gt;\n",
+"emails": "&lt;i&gt;\n<i></i>"
+},
+{
+"input": "x & y<ol><li></div>&lt;i&gt;x & y",
+"default": "x &amp; y&lt;i&gt;x &amp; y",
+"emails": "x &amp; y<ol><li></li></ol>&lt;i&gt;x &amp; y"
+},
+{
+"input": "<br><i><b></i>&amp;",
+"default": "&amp;",
+"emails": "<br><i><b></b></i>&amp;"
+},
+{
+"input": "<b> <a href=\"x\"></b>",
+"default": " ",
+"emails": "<b> </b>"
+},
+{
+"input": "<b><br/>",
+"default": "",
+"emails": "<b><br></b>"
+},
+{
+"input": "<p></li></ol>a<i><b>",
+"default": "a",
+"emails": "<p>a<i><b></b></i></p>"
+},
+{
+"input": "</li><li>\"q\"<br></span> \n",
+"default": "\"q\" \n",
+"emails": "\"q\"<br> \n"
+},
+{
+"input": "<!-- c -->\n ",
+"default": "\n ",
+"emails": "\n "
+},
+{
+"input": "éb c<!-- c --></a>",
+"default": "éb c",
+"emails": "éb c"
+},
+{
+"input": "é</a>5 < 6",
+"default": "é5 &lt; 6",
+"emails": "é5 &lt; 6"
+},
+{
+"input": "<script>z</script><span style='a>b'><ol><li></div></span>",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "<i>5 < 6<br/><span style='a>b'>",
+"default": "5 &lt; 6",
+"emails": "<i>5 &lt; 6<br></i>"
+},
+{
+"input": "<ul><li></p></li></ol><b> é",
+"default": " é",
+"emails": "<ul><li></li></ul><b> é</b>"
+},
+{
+"input": "<div></li></ol>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</i><!-- c --> ",
+"default": " ",
+"emails": " "
+},
+{
+"input": "</span>a</li></ul> ",
+"default": "a ",
+"emails": "a "
+},
+{
+"input": " </li><li><script>z</script>&lt;i&gt;",
+"default": " &lt;i&gt;",
+"emails": " &lt;i&gt;"
+},
+{
+"input": "é<script>z</script>",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "<p>a",
+"default": "a",
+"emails": "<p>a</p>"
+},
+{
+"input": "<br/></i><span style='a>b'><span style='a>b'>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "</li><li>5 < 6b c<br>",
+"default": "5 &lt; 6b c",
+"emails": "5 &lt; 6b c<br>"
+},
+{
+"input": "</span>\nx & y",
+"default": "\nx &amp; y",
+"emails": "\nx &amp; y"
+},
+{
+"input": "b cx & y&amp;<span style='a>b'>",
+"default": "b cx &amp; y&amp;",
+"emails": "b cx &amp; y&amp;"
+},
+{
+"input": "</li></ul>\"q\"<br></a>",
+"default": "\"q\"",
+"emails": "\"q\"<br>"
+},
+{
+"input": "\"q\"<p><br>",
+"default": "\"q\"",
+"emails": "\"q\"<p><br></p>"
+},
+{
+"input": "é</b><div>",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "éb c",
+"default": "éb c",
+"emails": "éb c"
+},
+{
+"input": "a<a href=\"x\">",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "<br/>&amp;<br></p>&lt;i&gt;<span style='a>b'>",
+"default": "&amp;&lt;i&gt;",
+"emails": "<br>&amp;<br>&lt;i&gt;"
+},
+{
+"input": "\n<ol><li></div></li></ul></i>",
+"default": "\n",
+"emails": "\n<ol><li></li></ol>"
+},
+{
+"input": "<br/></div><!-- c --><i><br>",
+"default": "",
+"emails": "<br><i><br></i>"
+},
+{
+"input": "</li></ol>&amp;&lt;i&gt;<b>",
+"default": "&amp;&lt;i&gt;",
+"emails": "&amp;&lt;i&gt;<b></b>"
+},
+{
+"input": "</div><!-- c --></li></ol>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<i></b>b c",
+"default": "b c",
+"emails": "<i>b c</i>"
+},
+{
+"input": "a </li></ul>",
+"default": "a ",
+"emails": "a "
+},
+{
+"input": "</i>x & yb c ",
+"default": "x &amp; yb c ",
+"emails": "x &amp; yb c "
+},
+{
+"input": "<script>z</script><br><ol><li>\"q\"</li><li>",
+"default": "\"q\"",
+"emails": "<br><ol><li>\"q\"</li><li></li></ol>"
+},
+{
+"input": "</li></ol>\"q\"b c",
+"default": "\"q\"b c",
+"emails": "\"q\"b c"
+},
+{
+"input": "x & yx & yé<p>a",
+"default": "x &amp; yx &amp; yéa",
+"emails": "x &amp; yx &amp; yé<p>a</p>"
+},
+{
+"input": "</b></span><b><br/>",
+"default": "",
+"emails": "<b><br></b>"
+},
+{
+"input": "&lt;i&gt;b c</span><!-- c -->",
+"default": "&lt;i&gt;b c",
+"emails": "&lt;i&gt;b c"
+},
+{
+"input": "&amp;</b>x & ya",
+"default": "&amp;x &amp; ya",
+"emails": "&amp;x &amp; ya"
+},
+{
+"input": "<i> </p>é",
+"default": " é",
+"emails": "<i> é</i>"
+},
+{
+"input": "</li></ul>&amp;&lt;i&gt;<br></a>a",
+"default": "&amp;&lt;i&gt;a",
+"emails": "&amp;&lt;i&gt;<br>a"
+},
+{
+"input": "é</div>",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "5 < 6<i>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6<i></i>"
+},
+{
+"input": "b c<i>a\"q\"\"q\"</li></ul>",
+"default": "b ca\"q\"\"q\"",
+"emails": "b c<i>a\"q\"\"q\"</i>"
+},
+{
+"input": " <ul><li></span>",
+"default": " ",
+"emails": " <ul><li></li></ul>"
+},
+{
+"input": "<script>z</script></a>5 < 6<ol><li><!-- c --></li></ol>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6<ol><li></li></ol>"
+},
+{
+"input": "<i></a><b><a href=\"x\"></p>5 < 6",
+"default": "5 &lt; 6",
+"emails": "<i><b>5 &lt; 6</b></i>"
+},
+{
+"input": "<a href=\"x\"></li><li></li></ul>5 < 6",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "</div></div>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</li></ul></i><a href=\"x\"></li></ol><div><br>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "<span style='a>b'><br></a>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "<ul><li></div></div><div>a</div>",
+"default": "a",
+"emails": "<ul><li></li></ul>a"
+},
+{
+"input": "<div><!-- c --></li></ol><ol><li></span></li></ol>",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": " ab c",
+"default": " ab c",
+"emails": " ab c"
+},
+{
+"input": "</li></ul></b></span>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<i></div>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "<br/>b c</li></ul>a</li></ul>",
+"default": "b ca",
+"emails": "<br>b ca"
+},
+{
+"input": "<ol><li>&lt;i&gt;</p>éa<p>",
+"default": "&lt;i&gt;éa",
+"emails": "<ol><li>&lt;i&gt;éa<p></p></li></ol>"
+},
+{
+"input": "<a href=\"x\"><span style='a>b'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<!-- c --><br/> <ol><li><br> ",
+"default": "  ",
+"emails": "<br> <ol><li><br> </li></ol>"
+},
+{
+"input": "é<div> <script>z</script>é",
+"default": "é é",
+"emails": "é é"
+},
+{
+"input": "<a href=\"x\"></a>&amp;",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "<a href=\"x\"></li></ul><p>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "<script>z</script><i> </p><span style='a>b'>",
+"default": " ",
+"emails": "<i> </i>"
+},
+{
+"input": "</a>b c</li><li></li></ul>",
+"default": "b c",
+"emails": "b c"
+},
+{
+"input": " </li><li>5 < 6",
+"default": " 5 &lt; 6",
+"emails": " 5 &lt; 6"
+},
+{
+"input": "é</li></ul><a href=\"x\"></li></ol>",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "</li><li><ul><li>5 < 6a",
+"default": "5 &lt; 6a",
+"emails": "<ul><li>5 &lt; 6a</li></ul>"
+},
+{
+"input": "b c</p>é<ol><li>\n",
+"default": "b cé\n",
+"emails": "b cé<ol><li>\n</li></ol>"
+},
+{
+"input": "<ol><li></p>\"q\"",
+"default": "\"q\"",
+"emails": "<ol><li>\"q\"</li></ol>"
+},
+{
+"input": "\"q\"<p><p><p></a>\n",
+"default": "\"q\"\n",
+"emails": "\"q\"<p></p><p></p><p>\n</p>"
+},
+{
+"input": "&amp;\"q\" <span style='a>b'></p>a",
+"default": "&amp;\"q\" a",
+"emails": "&amp;\"q\" a"
+},
+{
+"input": "<p> </div><br>",
+"default": " ",
+"emails": "<p> </p><br>"
+},
+{
+"input": "é<i>&amp;<span style='a>b'></span>",
+"default": "é&amp;",
+"emails": "é<i>&amp;</i>"
+},
+{
+"input": " <ul><li> ",
+"default": "  ",
+"emails": " <ul><li> </li></ul>"
+},
+{
+"input": "<a href=\"x\"><br>é",
+"default": "é",
+"emails": "<br>é"
+},
+{
+"input": "5 < 6</li><li></div></li></ul>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "é<!-- c -->\n</li></ol></b>&lt;i&gt;",
+"default": "é\n&lt;i&gt;",
+"emails": "é\n&lt;i&gt;"
+},
+{
+"input": "<!-- c --><!-- c --></p><i>a",
+"default": "a",
+"emails": "<i>a</i>"
+},
+{
+"input": "a</span></p>",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "<i>\"q\"<a href=\"x\">5 < 6</i>",
+"default": "\"q\"5 &lt; 6",
+"emails": "<i>\"q\"5 &lt; 6</i>"
+},
+{
+"input": "<i><b>\n</div>",
+"default": "\n",
+"emails": "<i><b>\n</b></i>"
+},
+{
+"input": "a<b></a><b>",
+"default": "a",
+"emails": "a<b><b></b></b>"
+},
+{
+"input": "\n</span><span style='a>b'>&amp;</li></ol>",
+"default": "\n&amp;",
+"emails": "\n&amp;"
+},
+{
+"input": "<!-- c --><a href=\"x\">",
+"default": "",
+"emails": ""
+},
+{
+"input": "é</b> <i>",
+"default": "é ",
+"emails": "é <i></i>"
+},
+{
+"input": "<script>z</script><ul><li> </b><span style='a>b'>",
+"default": " ",
+"emails": "<ul><li> </li></ul>"
+},
+{
+"input": "</a>é<script>z</script>b cé",
+"default": "éb cé",
+"emails": "éb cé"
+},
+{
+"input": "b c</div>",
+"default": "b c",
+"emails": "b c"
+},
+{
+"input": "</li></ul><span style='a>b'>5 < 6&lt;i&gt;",
+"default": "5 &lt; 6&lt;i&gt;",
+"emails": "5 &lt; 6&lt;i&gt;"
+},
+{
+"input": "</i><br><b>&amp;",
+"default": "&amp;",
+"emails": "<br><b>&amp;</b>"
+},
+{
+"input": "<div></span></i><!-- c -->",
+"default": "",
+"emails": ""
+},
+{
+"input": "<div></a>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<span style='a>b'><!-- c --></span><br/><br/>",
+"default": "",
+"emails": "<br><br>"
+},
+{
+"input": "<a href=\"x\"> b c",
+"default": " b c",
+"emails": " b c"
+},
+{
+"input": "<p></li><li></a>5 < 6</li></ul>",
+"default": "5 &lt; 6",
+"emails": "<p></p>5 &lt; 6"
+},
+{
+"input": "</p>b c<span style='a>b'><span style='a>b'>",
+"default": "b c",
+"emails": "b c"
+},
+{
+"input": "5 < 6x & y</p></i><b>\"q\"",
+"default": "5 &lt; 6x &amp; y\"q\"",
+"emails": "5 &lt; 6x &amp; y<b>\"q\"</b>"
+},
+{
+"input": "é<a href=\"x\"><a href=\"x\"></li></ul>",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "<i></li></ul>&lt;i&gt;\"q\"",
+"default": "&lt;i&gt;\"q\"",
+"emails": "<i>&lt;i&gt;\"q\"</i>"
+},
+{
+"input": "<br/><ol><li><i>\nx & y",
+"default": "\nx &amp; y",
+"emails": "<br><ol><li><i>\nx &amp; y</i></li></ol>"
+},
+{
+"input": " &amp;<br>",
+"default": " &amp;",
+"emails": " &amp;<br>"
+},
+{
+"input": "<br/>&lt;i&gt;<p><span style='a>b'><b>",
+"default": "&lt;i&gt;",
+"emails": "<br>&lt;i&gt;<p><b></b></p>"
+},
+{
+"input": "</i>5 < 6<br/>&amp;&lt;i&gt;",
+"default": "5 &lt; 6&amp;&lt;i&gt;",
+"emails": "5 &lt; 6<br>&amp;&lt;i&gt;"
+},
+{
+"input": "x & y<b>",
+"default": "x &amp; y",
+"emails": "x &amp; y<b></b>"
+},
+{
+"input": " <b>&lt;i&gt;</b>é<div>",
+"default": " &lt;i&gt;é",
+"emails": " <b>&lt;i&gt;</b>é"
+},
+{
+"input": "&amp;<!-- c -->a<a href=\"x\"><script>z</script></i>",
+"default": "&amp;a",
+"emails": "&amp;a"
+},
+{
+"input": "</i><a href=\"x\"><br>&amp;<i>",
+"default": "&amp;",
+"emails": "<br>&amp;<i></i>"
+},
+{
+"input": "<b></a>b c</p>",
+"default": "b c",
+"emails": "<b>b c</b>"
+},
+{
+"input": "<ul><li></span></b>5 < 6",
+"default": "5 &lt; 6",
+"emails": "<ul><li>5 &lt; 6</li></ul>"
+},
+{
+"input": "<br></li></ul><div><script>z</script><script>z</script>&amp;",
+"default": "&amp;",
+"emails": "<br>&amp;"
+},
+{
+"input": "é<!-- c -->",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "<i><i></li></ul>",
+"default": "",
+"emails": "<i><i></i></i>"
+},
+{
+"input": "</i></span>\"q\"<script>z</script></div>",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "5 < 6b c",
+"default": "5 &lt; 6b c",
+"emails": "5 &lt; 6b c"
+},
+{
+"input": "</li></ol></a><!-- c --><div></p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</p>a <i><span style='a>b'><span style='a>b'>",
+"default": "a ",
+"emails": "a <i></i>"
+},
+{
+"input": "<script>z</script><p><p>&lt;i&gt;<div>\n",
+"default": "&lt;i&gt;\n",
+"emails": "<p></p><p>&lt;i&gt;</p>\n"
+},
+{
+"input": "5 < 65 < 6<br>",
+"default": "5 &lt; 65 &lt; 6",
+"emails": "5 &lt; 65 &lt; 6<br>"
+},
+{
+"input": "</span></div>",
+"default": "",
+"emails": ""
+},
+{
+"input": " <br/></a>b ca",
+"default": " b ca",
+"emails": " <br>b ca"
+},
+{
+"input": "&lt;i&gt;<ul><li><span style='a>b'>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;<ul><li></li></ul>"
+},
+{
+"input": "</li></ul></li></ol>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</span>5 < 6</li></ul>é",
+"default": "5 &lt; 6é",
+"emails": "5 &lt; 6é"
+},
+{
+"input": "</li></ul></i></li></ol></a>\n\n",
+"default": "\n\n",
+"emails": "\n\n"
+},
+{
+"input": "\"q\"<br>",
+"default": "\"q\"",
+"emails": "\"q\"<br>"
+},
+{
+"input": "&amp;<i>é&lt;i&gt;<div></li><li>",
+"default": "&amp;é&lt;i&gt;",
+"emails": "&amp;<i>é&lt;i&gt;</i>"
+},
+{
+"input": "a<br/>",
+"default": "a",
+"emails": "a<br>"
+},
+{
+"input": "<p>é</span><b>",
+"default": "é",
+"emails": "<p>é<b></b></p>"
+},
+{
+"input": "</p><br>&lt;i&gt;",
+"default": "&lt;i&gt;",
+"emails": "<br>&lt;i&gt;"
+},
+{
+"input": "&lt;i&gt;a</span></i></li></ol></li></ul>",
+"default": "&lt;i&gt;a",
+"emails": "&lt;i&gt;a"
+},
+{
+"input": "b ca&amp;</p>",
+"default": "b ca&amp;",
+"emails": "b ca&amp;"
+},
+{
+"input": " é&lt;i&gt;<ol><li></i>",
+"default": " é&lt;i&gt;",
+"emails": " é&lt;i&gt;<ol><li></li></ol>"
+},
+{
+"input": "&lt;i&gt;</p>b c</li></ol>",
+"default": "&lt;i&gt;b c",
+"emails": "&lt;i&gt;b c"
+},
+{
+"input": "</li></ol></i></b><ol><li>",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "&amp;a<div>\"q\"<a href=\"x\">",
+"default": "&amp;a\"q\"",
+"emails": "&amp;a\"q\""
+},
+{
+"input": " &amp;</p>&amp;\"q\"</a>",
+"default": " &amp;&amp;\"q\"",
+"emails": " &amp;&amp;\"q\""
+},
+{
+"input": "&lt;i&gt;<p>&lt;i&gt;",
+"default": "&lt;i&gt;&lt;i&gt;",
+"emails": "&lt;i&gt;<p>&lt;i&gt;</p>"
+},
+{
+"input": "</a><!-- c -->\"q\"\n",
+"default": "\"q\"\n",
+"emails": "\"q\"\n"
+},
+{
+"input": "</p></li><li>x & y<!-- c -->&lt;i&gt;</p>",
+"default": "x &amp; y&lt;i&gt;",
+"emails": "x &amp; y&lt;i&gt;"
+},
+{
+"input": "<span style='a>b'><ol><li>b c</span></li><li>",
+"default": "b c",
+"emails": "<ol><li>b c</li></ol>"
+},
+{
+"input": "<span style='a>b'><i>b c",
+"default": "b c",
+"emails": "<i>b c</i>"
+},
+{
+"input": "a</li><li>5 < 6",
+"default": "a5 &lt; 6",
+"emails": "a5 &lt; 6"
+},
+{
+"input": "b c</li></ol>b cx & y<i>",
+"default": "b cb cx &amp; y",
+"emails": "b cb cx &amp; y<i></i>"
+},
+{
+"input": "<!-- c --></li></ol><!-- c --><b><a href=\"x\">",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": " <span style='a>b'>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "<b>&amp;x & y",
+"default": "&amp;x &amp; y",
+"emails": "<b>&amp;x &amp; y</b>"
+},
+{
+"input": "<a href=\"x\"><p>b c\"q\"<ol><li><a href=\"x\">",
+"default": "b c\"q\"",
+"emails": "<p>b c\"q\"</p><ol><li></li></ol>"
+},
+{
+"input": "</div></b><b><p>x & y",
+"default": "x &amp; y",
+"emails": "<b></b><p>x &amp; y</p>"
+},
+{
+"input": "a ",
+"default": "a ",
+"emails": "a "
+},
+{
+"input": " </b></i></span>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "<br/></span>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "<i></b></a>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "</div><div></i> ",
+"default": " ",
+"emails": " "
+},
+{
+"input": "</li></ol></p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</b><br/><span style='a>b'>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "&amp;<b></b><a href=\"x\"><!-- c -->",
+"default": "&amp;",
+"emails": "&amp;<b></b>"
+},
+{
+"input": "a</li></ul></i>&lt;i&gt;<div>",
+"default": "a&lt;i&gt;",
+"emails": "a&lt;i&gt;"
+},
+{
+"input": "b c<i>b c<p> ",
+"default": "b cb c ",
+"emails": "b c<i>b c</i><p> </p>"
+},
+{
+"input": "é&amp;",
+"default": "é&amp;",
+"emails": "é&amp;"
+},
+{
+"input": "<!-- c --></li><li>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</b>é<b></span>",
+"default": "é",
+"emails": "é<b></b>"
+},
+{
+"input": "b cé<a href=\"x\"></li></ol></li></ol><b>",
+"default": "b cé",
+"emails": "b cé<b></b>"
+},
+{
+"input": "\"q\"a<a href=\"x\"></a>",
+"default": "\"q\"a",
+"emails": "\"q\"a"
+},
+{
+"input": "<span style='a>b'><div></li></ul></span></span> ",
+"default": " ",
+"emails": " "
+},
+{
+"input": "</div>&lt;i&gt;",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "</p></li></ol>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</span></a><i><div>é",
+"default": "é",
+"emails": "<i>é</i>"
+},
+{
+"input": "</div></p>5 < 6<span style='a>b'></p>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "a<div><span style='a>b'>",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "</div></li></ol></a>5 < 6",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "&lt;i&gt;<b><script>z</script><b><p></b>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;<b><b></b></b><p></p>"
+},
+{
+"input": " <br>&amp;<i></a>x & y",
+"default": " &amp;x &amp; y",
+"emails": " <br>&amp;<i>x &amp; y</i>"
+},
+{
+"input": "</i> </li></ul>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "</p><br/>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "<b>x & y</i><!-- c -->\n ",
+"default": "x &amp; y\n ",
+"emails": "<b>x &amp; y\n </b>"
+},
+{
+"input": "</li><li> &amp;\n",
+"default": " &amp;\n",
+"emails": " &amp;\n"
+},
+{
+"input": "</p></li></ol><p>x & y&lt;i&gt;",
+"default": "x &amp; y&lt;i&gt;",
+"emails": "<p>x &amp; y&lt;i&gt;</p>"
+},
+{
+"input": "</i><p></li><li>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "<a href=\"x\"><br/><script>z</script>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "</a></div>",
+"default": "",
+"emails": ""
+},
+{
+"input": "\"q\"é<ul><li>é",
+"default": "\"q\"éé",
+"emails": "\"q\"é<ul><li>é</li></ul>"
+},
+{
+"input": "é<a href=\"x\">é&amp;",
+"default": "éé&amp;",
+"emails": "éé&amp;"
+},
+{
+"input": "&lt;i&gt;x & y&lt;i&gt;&lt;i&gt;5 < 6",
+"default": "&lt;i&gt;x &amp; y&lt;i&gt;&lt;i&gt;5 &lt; 6",
+"emails": "&lt;i&gt;x &amp; y&lt;i&gt;&lt;i&gt;5 &lt; 6"
+},
+{
+"input": "<!-- c --><span style='a>b'><ul><li>&amp;",
+"default": "&amp;",
+"emails": "<ul><li>&amp;</li></ul>"
+},
+{
+"input": " <i>é&lt;i&gt;",
+"default": " é&lt;i&gt;",
+"emails": " <i>é&lt;i&gt;</i>"
+},
+{
+"input": "<br>&lt;i&gt;</li></ul><div>\n</li></ul>",
+"default": "&lt;i&gt;\n",
+"emails": "<br>&lt;i&gt;\n"
+},
+{
+"input": "b c\na</p><!-- c -->",
+"default": "b c\na",
+"emails": "b c\na"
+},
+{
+"input": "</div><p><span style='a>b'>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "b c<!-- c -->\"q\"&lt;i&gt;",
+"default": "b c\"q\"&lt;i&gt;",
+"emails": "b c\"q\"&lt;i&gt;"
+},
+{
+"input": "b c&amp;",
+"default": "b c&amp;",
+"emails": "b c&amp;"
+},
+{
+"input": "</div><ul><li>&amp;<span style='a>b'> </b>",
+"default": "&amp; ",
+"emails": "<ul><li>&amp; </li></ul>"
+},
+{
+"input": "<script>z</script>x & y<p></li><li>é</a>",
+"default": "x &amp; yé",
+"emails": "x &amp; y<p></p>é"
+},
+{
+"input": "\n</li></ul>",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "</li></ol></li><li></b>&amp;b c</b>",
+"default": "&amp;b c",
+"emails": "&amp;b c"
+},
+{
+"input": "5 < 6b c&amp;é",
+"default": "5 &lt; 6b c&amp;é",
+"emails": "5 &lt; 6b c&amp;é"
+},
+{
+"input": "</li><li><a href=\"x\">",
+"default": "",
+"emails": ""
+},
+{
+"input": "</div>a</div>",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "</i><ol><li></b>x & y",
+"default": "x &amp; y",
+"emails": "<ol><li>x &amp; y</li></ol>"
+},
+{
+"input": "\"q\" &amp;b c<div></p>",
+"default": "\"q\" &amp;b c",
+"emails": "\"q\" &amp;b c"
+},
+{
+"input": "</p> </i>\n<div><i>",
+"default": " \n",
+"emails": " \n<i></i>"
+},
+{
+"input": "5 < 6</li></ul><br/> </li></ul>x & y",
+"default": "5 &lt; 6 x &amp; y",
+"emails": "5 &lt; 6<br> x &amp; y"
+},
+{
+"input": "</li></ol>é</i>\"q\"<ol><li>",
+"default": "é\"q\"",
+"emails": "é\"q\"<ol><li></li></ol>"
+},
+{
+"input": "</i></span>b c\"q\"",
+"default": "b c\"q\"",
+"emails": "b c\"q\""
+},
+{
+"input": "<!-- c --></b></i></i>a<script>z</script>",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "</li></ul>&amp;<i><a href=\"x\">",
+"default": "&amp;",
+"emails": "&amp;<i></i>"
+},
+{
+"input": "&amp;</span>a</i><!-- c -->",
+"default": "&amp;a",
+"emails": "&amp;a"
+},
+{
+"input": "</i>\n</div>",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "<i><ul><li>",
+"default": "",
+"emails": "<i></i><i></i>"
+},
+{
+"input": "<p></a>x & y5 < 6",
+"default": "x &amp; y5 &lt; 6",
+"emails": "<p>x &amp; y5 &lt; 6</p>"
+},
+{
+"input": "b c<br/>",
+"default": "b c",
+"emails": "b c<br>"
+},
+{
+"input": "</li></ul><div><span style='a>b'>",
+"default": "",
+"emails": ""
+},
+{
+"input": " <ul><li></li><li><span style='a>b'></b>",
+"default": " ",
+"emails": " <ul><li></li><li></li></ul>"
+},
+{
+"input": "x & y5 < 6</b>\"q\"x & y<br>",
+"default": "x &amp; y5 &lt; 6\"q\"x &amp; y",
+"emails": "x &amp; y5 &lt; 6\"q\"x &amp; y<br>"
+},
+{
+"input": "<span style='a>b'> \n",
+"default": " \n",
+"emails": " \n"
+},
+{
+"input": "</p></a><div><div></span>",
+"default": "",
+"emails": ""
+},
+{
+"input": "\"q\"5 < 6</div>",
+"default": "\"q\"5 &lt; 6",
+"emails": "\"q\"5 &lt; 6"
+},
+{
+"input": "<span style='a>b'></p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "b c</li><li><span style='a>b'></li></ul>",
+"default": "b c",
+"emails": "b c"
+},
+{
+"input": " <!-- c --></li></ol></li><li></li></ol>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "</li></ul><div><script>z</script>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</li><li><i></li><li>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "</div></p>x & y",
+"default": "x &amp; y",
+"emails": "x &amp; y"
+},
+{
+"input": "&amp;b c<i></span><br>x & y",
+"default": "&amp;b cx &amp; y",
+"emails": "&amp;b c<i><br>x &amp; y</i>"
+},
+{
+"input": "</b>\n5 < 6&lt;i&gt;<a href=\"x\">",
+"default": "\n5 &lt; 6&lt;i&gt;",
+"emails": "\n5 &lt; 6&lt;i&gt;"
+},
+{
+"input": "b c<!-- c --><br/>",
+"default": "b c",
+"emails": "b c<br>"
+},
+{
+"input": "<ol><li></div>",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "\n<i></li><li><p>",
+"default": "\n",
+"emails": "\n<i></i><p><i></i></p><i></i>"
+},
+{
+"input": "<script>z</script></li></ul></a>\"q\"</li></ul></i>",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "<ul><li>&lt;i&gt;</i><i>",
+"default": "&lt;i&gt;",
+"emails": "<ul><li>&lt;i&gt;<i></i></li></ul>"
+},
+{
+"input": "<p><br><p>x & y",
+"default": "x &amp; y",
+"emails": "<p><br></p><p>x &amp; y</p>"
+},
+{
+"input": "a</li><li>",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "<p>&lt;i&gt;<p></a></li><li>",
+"default": "&lt;i&gt;",
+"emails": "<p>&lt;i&gt;</p><p></p>"
+},
+{
+"input": "</div>x & y<div></p><i>",
+"default": "x &amp; y",
+"emails": "x &amp; y<i></i>"
+},
+{
+"input": " 5 < 6",
+"default": " 5 &lt; 6",
+"emails": " 5 &lt; 6"
+},
+{
+"input": "</i></b> <div>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "<br><br><ol><li>b cb c",
+"default": "b cb c",
+"emails": "<br><br><ol><li>b cb c</li></ol>"
+},
+{
+"input": " <span style='a>b'><a href=\"x\">",
+"default": " ",
+"emails": " "
+},
+{
+"input": "</a><a href=\"x\"><br> ",
+"default": " ",
+"emails": "<br> "
+},
+{
+"input": "</a><br>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "</li></ul></span><div>5 < 6a",
+"default": "5 &lt; 6a",
+"emails": "5 &lt; 6a"
+},
+{
+"input": "&amp;5 < 6",
+"default": "&amp;5 &lt; 6",
+"emails": "&amp;5 &lt; 6"
+},
+{
+"input": "\"q\"</span><div><span style='a>b'><div>",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "<ol><li><div><a href=\"x\">",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": " </div></b>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "</a>éx & y<b><!-- c --></li><li>",
+"default": "éx &amp; y",
+"emails": "éx &amp; y<b></b>"
+},
+{
+"input": "<!-- c --></div><p>5 < 6",
+"default": "5 &lt; 6",
+"emails": "<p>5 &lt; 6</p>"
+},
+{
+"input": "<br></span><span style='a>b'></p>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "<ul><li>é</li><li>",
+"default": "é",
+"emails": "<ul><li>é</li><li></li></ul>"
+},
+{
+"input": "&lt;i&gt;<b></b>b c&amp;x & y",
+"default": "&lt;i&gt;b c&amp;x &amp; y",
+"emails": "&lt;i&gt;<b></b>b c&amp;x &amp; y"
+},
+{
+"input": "x & y</li></ul><span style='a>b'>é<ol><li>",
+"default": "x &amp; yé",
+"emails": "x &amp; yé<ol><li></li></ol>"
+},
+{
+"input": "<!-- c --><i>x & y<div>",
+"default": "x &amp; y",
+"emails": "<i>x &amp; y</i>"
+},
+{
+"input": "\n</a><br>b c",
+"default": "\nb c",
+"emails": "\n<br>b c"
+},
+{
+"input": "</span><script>z</script><p><br/>",
+"default": "",
+"emails": "<p><br></p>"
+},
+{
+"input": "<ul><li></li></ol><!-- c --><!-- c -->\né",
+"default": "\né",
+"emails": "<ul><li>\né</li></ul>"
+},
+{
+"input": "</li></ul><script>z</script><i><a href=\"x\"><div></b>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "<i></b><ul><li>5 < 6",
+"default": "5 &lt; 6",
+"emails": "<i></i><i>5 &lt; 6</i>"
+},
+{
+"input": "<b></a> <p>",
+"default": " ",
+"emails": "<b> </b><p></p>"
+},
+{
+"input": "x & y</li><li><a href=\"x\">",
+"default": "x &amp; y",
+"emails": "x &amp; y"
+},
+{
+"input": "\"q\"</div>",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "é\"q\"</li></ul></span><script>z</script><ul><li>",
+"default": "é\"q\"",
+"emails": "é\"q\"<ul><li></li></ul>"
+},
+{
+"input": "<a href=\"x\">a<a href=\"x\">b c",
+"default": "ab c",
+"emails": "ab c"
+},
+{
+"input": "5 < 6\"q\"</li><li>",
+"default": "5 &lt; 6\"q\"",
+"emails": "5 &lt; 6\"q\""
+},
+{
+"input": "</i><br></b><!-- c -->b c",
+"default": "b c",
+"emails": "<br>b c"
+},
+{
+"input": "</p>&lt;i&gt;</li><li>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "ab c",
+"default": "ab c",
+"emails": "ab c"
+},
+{
+"input": "<ul><li></b>",
+"default": "",
+"emails": "<ul><li></li></ul>"
+},
+{
+"input": "\n<br></b><br/>",
+"default": "\n",
+"emails": "\n<br><br>"
+},
+{
+"input": "</i><ul><li>\"q\"",
+"default": "\"q\"",
+"emails": "<ul><li>\"q\"</li></ul>"
+},
+{
+"input": "5 < 6&amp;</b></li><li></div></p>",
+"default": "5 &lt; 6&amp;",
+"emails": "5 &lt; 6&amp;"
+},
+{
+"input": "5 < 6a<span style='a>b'>",
+"default": "5 &lt; 6a",
+"emails": "5 &lt; 6a"
+},
+{
+"input": "</li></ol>5 < 6<p>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6<p></p>"
+},
+{
+"input": " </li></ul>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "<script>z</script><ol><li><div>",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "<i><div>é</span>",
+"default": "é",
+"emails": "<i>é</i>"
+},
+{
+"input": "b c</li></ul>",
+"default": "b c",
+"emails": "b c"
+},
+{
+"input": "<!-- c --></b></li><li></li></ul><ul><li><p>",
+"default": "",
+"emails": "<ul><li><p></p></li></ul>"
+},
+{
+"input": "<span style='a>b'><br><a href=\"x\"></p>&lt;i&gt;x & y",
+"default": "&lt;i&gt;x &amp; y",
+"emails": "<br>&lt;i&gt;x &amp; y"
+},
+{
+"input": "b cb c",
+"default": "b cb c",
+"emails": "b cb c"
+},
+{
+"input": "a<i>x & y&lt;i&gt;x & yb c",
+"default": "ax &amp; y&lt;i&gt;x &amp; yb c",
+"emails": "a<i>x &amp; y&lt;i&gt;x &amp; yb c</i>"
+},
+{
+"input": "<ol><li></span>&amp;5 < 6</i>&amp;",
+"default": "&amp;5 &lt; 6&amp;",
+"emails": "<ol><li>&amp;5 &lt; 6&amp;</li></ol>"
+},
+{
+"input": "</li><li></li></ul><br></li></ul></li></ul></i>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "x & y<br>\"q\" \"q\"</li></ul>",
+"default": "x &amp; y\"q\" \"q\"",
+"emails": "x &amp; y<br>\"q\" \"q\""
+},
+{
+"input": "</li></ol><br/>a<i><script>z</script>",
+"default": "a",
+"emails": "<br>a<i></i>"
+},
+{
+"input": "<a href=\"x\"><span style='a>b'><p> <a href=\"x\">",
+"default": " ",
+"emails": "<p> </p>"
+},
+{
+"input": "x & y&lt;i&gt;\né&lt;i&gt;",
+"default": "x &amp; y&lt;i&gt;\né&lt;i&gt;",
+"emails": "x &amp; y&lt;i&gt;\né&lt;i&gt;"
+},
+{
+"input": "\n<b>",
+"default": "\n",
+"emails": "\n<b></b>"
+},
+{
+"input": "</li></ol>b cé</li></ul>",
+"default": "b cé",
+"emails": "b cé"
+},
+{
+"input": "</<div></li></ol><span style='a>b'>&lt",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "</b>&amp< b>",
+"default": "&amp;amp&lt; b&gt;",
+"emails": "&amp;amp&lt; b&gt;"
+},
+{
+"input": "&euro;</b>=<div><a \"x><script>z</script>",
+"default": "€=",
+"emails": "€="
+},
+{
+"input": "< b><script>z</script></li><li><!DOCTYPE html>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "\u0007<b>&AMP;",
+"default": "&amp;AMP;",
+"emails": "<b>&amp;AMP;</b>"
+},
+{
+"input": "<?php x ?>&&lt;",
+"default": "&lt;?php x ?&gt;&amp;&lt;",
+"emails": "&lt;?php x ?&gt;&amp;&lt;"
+},
+{
+"input": "x & y&#x3c;a<SCRIPT>q</Script ></div>",
+"default": "x &amp; y&lt;a",
+"emails": "x &amp; y&lt;a"
+},
+{
+"input": "&euro;<b><!DOCTYPE html>&apos;",
+"default": "€'",
+"emails": "€<b>'</b>"
+},
+{
+"input": "<!DOCTYPE html>&amp;￾",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "<script>z</script></li></ul></style>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</li></ol></br></li></ol>5 < 6<p> ",
+"default": "5 &lt; 6 ",
+"emails": "5 &lt; 6<p> </p>"
+},
+{
+"input": "<?php x ?><a \"x><b>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;<b></b>"
+},
+{
+"input": "</b><ul><li>&a</",
+"default": "&amp;a",
+"emails": "<ul><li>&amp;a</li></ul>"
+},
+{
+"input": "<br/>&apos;<B><div>",
+"default": "'",
+"emails": "<br>'<b></b>"
+},
+{
+"input": "<script>z</script></style>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<B><br>￾<?php x ?>",
+"default": "&lt;?php x ?&gt;",
+"emails": "<b><br>&lt;?php x ?&gt;</b>"
+},
+{
+"input": "<br></li><li>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "<a b='>'></p><i></p><ul><li>&#99999999;",
+"default": "",
+"emails": "<i></i><i></i>"
+},
+{
+"input": "</li></ol><a b='>'><ul><li>",
+"default": "",
+"emails": "<ul><li></li></ul>"
+},
+{
+"input": "&&lt;/><span style='a>b'>",
+"default": "&amp;&lt;/&gt;",
+"emails": "&amp;&lt;/&gt;"
+},
+{
+"input": "</p>😀<a href=\"x\">\"q\"",
+"default": "😀\"q\"",
+"emails": "😀\"q\""
+},
+{
+"input": "&#xD800;b c&amp;\u0007<script>z</script></",
+"default": "b c&amp;",
+"emails": "b c&amp;"
+},
+{
+"input": "\u0007<B>< b><a \"x><",
+"default": "&lt; b&gt;",
+"emails": "<b>&lt; b&gt;</b>"
+},
+{
+"input": "</b><a href=\"x\">5 < 6<<B></style>",
+"default": "5 &lt; 6&lt;",
+"emails": "5 &lt; 6&lt;<b></b>"
+},
+{
+"input": "&<!-- c -->&",
+"default": "&amp;&amp;",
+"emails": "&amp;&amp;"
+},
+{
+"input": "&&lt;<script>z</script>",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "< b>&#99999999;</style>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "</style><a \"x>",
+"default": "",
+"emails": ""
+},
+{
+"input": "é</br>&#99999999;&amp;lt;",
+"default": "é&amp;lt;",
+"emails": "é&amp;lt;"
+},
+{
+"input": "&euro;<br>&amp<style>&#99999999;",
+"default": "€&amp;amp",
+"emails": "€<br>&amp;amp"
+},
+{
+"input": "</li></ul>&#xD800;</</style></a>",
+"default": "",
+"emails": ""
+},
+{
+"input": "\u0007<div>​a￾",
+"default": "​a",
+"emails": "​a"
+},
+{
+"input": "</a><ol><li>&#0;<a \"x>",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "<a b='>'>​<B>",
+"default": "​",
+"emails": "​<b></b>"
+},
+{
+"input": "<p></br>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "<div>a&apos;&<ol><li></p>",
+"default": "a'&amp;",
+"emails": "a'&amp;<ol><li></li></ol>"
+},
+{
+"input": "</div>&#0;<a \"x><!DOCTYPE html>&AMP;",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "&#xD800;<div> </i>&\"q\"",
+"default": " &amp;\"q\"",
+"emails": " &amp;\"q\""
+},
+{
+"input": "5 < 6&lt;i&gt;<a \"x>&hellip;<&#99999999;",
+"default": "5 &lt; 6&lt;i&gt;…&lt;",
+"emails": "5 &lt; 6&lt;i&gt;…&lt;"
+},
+{
+"input": "<i><b/><B>",
+"default": "",
+"emails": "<i><b></b><b></b></i>"
+},
+{
+"input": "&#0;<title>t</title>\u0000",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "<br><textarea>< b>",
+"default": "&lt; b&gt;",
+"emails": "<br>&lt; b&gt;"
+},
+{
+"input": "</li></ol>😀&amp</div>&#128;",
+"default": "😀&amp;amp",
+"emails": "😀&amp;amp"
+},
+{
+"input": "</<a href=\"x\"><![CDATA[z]]><?php x ?><ol><li>",
+"default": "z&lt;?php x ?&gt;",
+"emails": "z&lt;?php x ?&gt;<ol><li></li></ol>"
+},
+{
+"input": "&euro;</span>",
+"default": "€",
+"emails": "€"
+},
+{
+"input": "&apos;b c<p>\u0000/>",
+"default": "'b c/&gt;",
+"emails": "'b c<p>/&gt;</p>"
+},
+{
+"input": "\u0000a",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "&euro;&#128;b c&&lt;<a b='>'>&#0;",
+"default": "€b c&amp;&lt;",
+"emails": "€b c&amp;&lt;"
+},
+{
+"input": "<br/>&amp;<b/>",
+"default": "&amp;",
+"emails": "<br>&amp;<b></b>"
+},
+{
+"input": "&amp;\u0007",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "<span style='a>b'>&#99999999;</li></ul></style>&lt;i&gt;<a \"x>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "</a><p>=",
+"default": "=",
+"emails": "<p>=</p>"
+},
+{
+"input": "&#x3c;&#128;😀",
+"default": "&lt;😀",
+"emails": "&lt;😀"
+},
+{
+"input": "&euro;<b><p><br>",
+"default": "€",
+"emails": "€<b></b><p><br></p>"
+},
+{
+"input": "</li><li></b>5 < 6",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "</<ol><li>￾<span style='a>b'></li></ul>\u0007",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "\u0007<style>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&</li></ol><p>",
+"default": "&amp;",
+"emails": "&amp;<p></p>"
+},
+{
+"input": "/>&apos;b c",
+"default": "/&gt;'b c",
+"emails": "/&gt;'b c"
+},
+{
+"input": "</<i></span>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "</style><b></li></ul><ol><li></style><",
+"default": "",
+"emails": "<b></b><b></b>"
+},
+{
+"input": "&&lt;x & y<b/> ",
+"default": "&amp;&lt;x &amp; y ",
+"emails": "&amp;&lt;x &amp; y<b></b> "
+},
+{
+"input": "</li></ul><br>b c&#xD800;",
+"default": "b c",
+"emails": "<br>b c"
+},
+{
+"input": "&#99999999;&#99999999;</p>/><SCRIPT>q</Script >\"q\"",
+"default": "/&gt;\"q\"",
+"emails": "/&gt;\"q\""
+},
+{
+"input": "￾</li></ul>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&&lt;\u0000&amp;lt;5 < 6</&#x3c;",
+"default": "&amp;&lt;&amp;lt;5 &lt; 6&lt;",
+"emails": "&amp;&lt;&amp;lt;5 &lt; 6&lt;"
+},
+{
+"input": "<span style='a>b'></li><li> &#xD800;<B><a \"x>",
+"default": " ",
+"emails": " <b></b>"
+},
+{
+"input": "<span style='a>b'></li></ol>&AMP;<a b='>'>&amp;<script>z</script>",
+"default": "&amp;AMP;&amp;",
+"emails": "&amp;AMP;&amp;"
+},
+{
+"input": "&#0;</li></ul><i>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "a\n<div><br><a href=\"x\">",
+"default": "a\n",
+"emails": "a\n<br>"
+},
+{
+"input": "&lt;i&gt;&amp<a href=\"x\"><style>",
+"default": "&lt;i&gt;&amp;amp",
+"emails": "&lt;i&gt;&amp;amp"
+},
+{
+"input": "a5 < 6</br>",
+"default": "a5 &lt; 6",
+"emails": "a5 &lt; 6"
+},
+{
+"input": "<textarea>\"q\"<ol><li><span style='a>b'>\u0007",
+"default": "\"q\"",
+"emails": "\"q\"<ol><li></li></ol>"
+},
+{
+"input": "<br><![CDATA[z]]></b><</br>",
+"default": "z&lt;",
+"emails": "<br>z&lt;"
+},
+{
+"input": "<span style='a>b'>=</div>",
+"default": "=",
+"emails": "="
+},
+{
+"input": "<style><div>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<br/><?php x ?>&lt",
+"default": "&lt;?php x ?&gt;&amp;lt",
+"emails": "<br>&lt;?php x ?&gt;&amp;lt"
+},
+{
+"input": "&amp<ol><li>&apos;",
+"default": "&amp;amp'",
+"emails": "&amp;amp<ol><li>'</li></ol>"
+},
+{
+"input": "\"q\"</span></span>&AMP;<span style='a>b'><a \"x>",
+"default": "\"q\"&amp;AMP;",
+"emails": "\"q\"&amp;AMP;"
+},
+{
+"input": "&AMP;\"q\"</span>&amp&amp;lt;",
+"default": "&amp;AMP;\"q\"&amp;amp&amp;lt;",
+"emails": "&amp;AMP;\"q\"&amp;amp&amp;lt;"
+},
+{
+"input": "\u0000/></a><i>\n5 < 6",
+"default": "/&gt;\n5 &lt; 6",
+"emails": "/&gt;<i>\n5 &lt; 6</i>"
+},
+{
+"input": "&lt;i&gt;&&lt;</a>&amp;&#99999999;",
+"default": "&lt;i&gt;&amp;&lt;&amp;",
+"emails": "&lt;i&gt;&amp;&lt;&amp;"
+},
+{
+"input": "&#x3c;&ampb c",
+"default": "&lt;&amp;ampb c",
+"emails": "&lt;&amp;ampb c"
+},
+{
+"input": "&AMP;&#99999999;<div>😀<p></li></ul>",
+"default": "&amp;AMP;😀",
+"emails": "&amp;AMP;😀<p></p>"
+},
+{
+"input": "< b><ul><li>&&AMP;",
+"default": "&lt; b&gt;&amp;&amp;AMP;",
+"emails": "&lt; b&gt;<ul><li>&amp;&amp;AMP;</li></ul>"
+},
+{
+"input": "<div><textarea>&lt;i&gt;\n",
+"default": "&lt;i&gt;\n",
+"emails": "&lt;i&gt;\n"
+},
+{
+"input": "<span style='a>b'><ul><li><b></",
+"default": "",
+"emails": "<ul><li><b></b></li></ul>"
+},
+{
+"input": "￾&&lt;",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "&lt&euro;</li><li>\"q\" ",
+"default": "&amp;lt€\"q\" ",
+"emails": "&amp;lt€\"q\" "
+},
+{
+"input": "</li></ol><script>z</script>",
+"default": "",
+"emails": ""
+},
+{
+"input": "\u0007&amp\"q\"",
+"default": "&amp;amp\"q\"",
+"emails": "&amp;amp\"q\""
+},
+{
+"input": "<style><p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<b></><SCRIPT>q</Script ></",
+"default": "&gt;",
+"emails": "<b>&gt;</b>"
+},
+{
+"input": "&#0;&amp;lt;​<p>&#x3c;&AMP;",
+"default": "&amp;lt;​&lt;&amp;AMP;",
+"emails": "&amp;lt;​<p>&lt;&amp;AMP;</p>"
+},
+{
+"input": "é5 < 6<!-- c -->",
+"default": "é5 &lt; 6",
+"emails": "é5 &lt; 6"
+},
+{
+"input": "&amp;lt;</i>&#x3c;&",
+"default": "&amp;lt;&lt;&amp;",
+"emails": "&amp;lt;&lt;&amp;"
+},
+{
+"input": "&lt<script>z</script></style></style>&apos; ",
+"default": "&amp;lt' ",
+"emails": "&amp;lt' "
+},
+{
+"input": "&#0;\"q\"< b></p> &#xD800;",
+"default": "\"q\"&lt; b&gt; ",
+"emails": "\"q\"&lt; b&gt; "
+},
+{
+"input": "</style><SCRIPT>q</Script >&amp;lt;</p></span>",
+"default": "&amp;lt;",
+"emails": "&amp;lt;"
+},
+{
+"input": "&euro;</i>&#xD800;<b/></div>é",
+"default": "€é",
+"emails": "€<b></b>é"
+},
+{
+"input": "&#128;<title>t</title>=\u0007<b> ",
+"default": "t= ",
+"emails": "t=<b> </b>"
+},
+{
+"input": "<b><br>",
+"default": "",
+"emails": "<b><br></b>"
+},
+{
+"input": "</a><SCRIPT>q</Script >  </p>",
+"default": "  ",
+"emails": "  "
+},
+{
+"input": "<script>z</script></div></i>b c",
+"default": "b c",
+"emails": "b c"
+},
+{
+"input": "&#xD800;<a href=\"x\"><br/>&#xD800;</li></ol>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "</i>&<a href=\"x\"><a \"x>< b>",
+"default": "&amp;&lt; b&gt;",
+"emails": "&amp;&lt; b&gt;"
+},
+{
+"input": "\"q\"&#x3c;",
+"default": "\"q\"&lt;",
+"emails": "\"q\"&lt;"
+},
+{
+"input": "&hellip;&amp</li></ul>&#128;</p>5 < 6",
+"default": "…&amp;amp5 &lt; 6",
+"emails": "…&amp;amp5 &lt; 6"
+},
+{
+"input": "é&amp<?php x ?><b/><br>&#99999999;",
+"default": "é&amp;amp&lt;?php x ?&gt;",
+"emails": "é&amp;amp&lt;?php x ?&gt;<b></b><br>"
+},
+{
+"input": "<![CDATA[z]]><script>z</script></br>&<textarea>&amp",
+"default": "z&amp;&amp;amp",
+"emails": "z&amp;&amp;amp"
+},
+{
+"input": "&amp<a href=\"x\"><title>t</title>&#xD800;</li><li></a>",
+"default": "&amp;ampt",
+"emails": "&amp;ampt"
+},
+{
+"input": "</p><br></br><span style='a>b'>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "￾&apos;\"q\"<span style='a>b'><style><ul><li>",
+"default": "'\"q\"",
+"emails": "'\"q\""
+},
+{
+"input": "a\u0007<B><b>b c<SCRIPT>q</Script >",
+"default": "ab c",
+"emails": "a<b><b>b c</b></b>"
+},
+{
+"input": "<SCRIPT>q</Script ><title>t</title>",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "<b>a",
+"default": "a",
+"emails": "<b>a</b>"
+},
+{
+"input": "</b></span>&hellip;",
+"default": "…",
+"emails": "…"
+},
+{
+"input": "<p><ul><li>&#0;",
+"default": "",
+"emails": "<p></p><ul><li></li></ul>"
+},
+{
+"input": "</li></ol></a></b><p>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "\n<script>z</script>&hellip;<B>",
+"default": "\n…",
+"emails": "\n…<b></b>"
+},
+{
+"input": "</br>x & y</style>&amp",
+"default": "x &amp; y&amp;amp",
+"emails": "x &amp; y&amp;amp"
+},
+{
+"input": "​<script>z</script>​<br>x & y",
+"default": "​​x &amp; y",
+"emails": "​​<br>x &amp; y"
+},
+{
+"input": "<span style='a>b'></div>&apos;<SCRIPT>q</Script >",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "</li></ul>​</li></ol>&apos;&euro;",
+"default": "​'€",
+"emails": "​'€"
+},
+{
+"input": "  ​</li><li>",
+"default": "  ​",
+"emails": "  ​"
+},
+{
+"input": "<style>x & yé",
+"default": "",
+"emails": ""
+},
+{
+"input": "&&lt;&#99999999;😀</li></ol>\u0000<i>",
+"default": "&amp;&lt;😀",
+"emails": "&amp;&lt;😀<i></i>"
+},
+{
+"input": "&#99999999;5 < 6\u0007<SCRIPT>q</Script ><div></li></ul>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "</li></ol></b>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<b/><SCRIPT>q</Script ></<</",
+"default": "&lt;",
+"emails": "<b></b>&lt;"
+},
+{
+"input": "</i></div>￾<br/>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "&#0;<i>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "<< b>",
+"default": "&lt;&lt; b&gt;",
+"emails": "&lt;&lt; b&gt;"
+},
+{
+"input": "</span></p>&#99999999;&#128;",
+"default": "",
+"emails": ""
+},
+{
+"input": "<br><br/><br>&#xD800;\n",
+"default": "\n",
+"emails": "<br><br><br>\n"
+},
+{
+"input": "</p>&euro;&#0;<ul><li>&lt<a b='>'>",
+"default": "€&amp;lt",
+"emails": "€<ul><li>&amp;lt</li></ul>"
+},
+{
+"input": "<br>&#0;&hellip;<style>< b></b>",
+"default": "…",
+"emails": "<br>…"
+},
+{
+"input": "\n=<span style='a>b'><![CDATA[z]]>",
+"default": "\n=z",
+"emails": "\n=z"
+},
+{
+"input": "/>&hellip;",
+"default": "/&gt;…",
+"emails": "/&gt;…"
+},
+{
+"input": "</br>5 < 6<br>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6<br>"
+},
+{
+"input": "é￾<br>￾&euro;",
+"default": "é€",
+"emails": "é<br>€"
+},
+{
+"input": "b c<textarea><div>",
+"default": "b c",
+"emails": "b c"
+},
+{
+"input": "<title>t</title>/>a<script>z</script>x & y<!-- c -->",
+"default": "t/&gt;ax &amp; y",
+"emails": "t/&gt;ax &amp; y"
+},
+{
+"input": "<style><a href=\"x\"><br>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<title>t</title>&#xD800; 5 < 6&hellip;&lt;i&gt;",
+"default": "t 5 &lt; 6…&lt;i&gt;",
+"emails": "t 5 &lt; 6…&lt;i&gt;"
+},
+{
+"input": "&lt<b/>",
+"default": "&amp;lt",
+"emails": "&amp;lt<b></b>"
+},
+{
+"input": "/><br/>&#xD800;​",
+"default": "/&gt;​",
+"emails": "/&gt;<br>​"
+},
+{
+"input": "5 < 6\u0000<",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "<div><a \"x>&#0;</li></ol></p>&amp",
+"default": "&amp;amp",
+"emails": "&amp;amp"
+},
+{
+"input": "<b>< b><a b='>'>&#0;&hellip;",
+"default": "&lt; b&gt;…",
+"emails": "<b>&lt; b&gt;…</b>"
+},
+{
+"input": "a</li></ol>\n&amp<span style='a>b'>",
+"default": "a\n&amp;amp",
+"emails": "a\n&amp;amp"
+},
+{
+"input": " </li></ul>&AMP;",
+"default": " &amp;AMP;",
+"emails": " &amp;AMP;"
+},
+{
+"input": "&hellip;&amp&amp;lt;",
+"default": "…&amp;amp&amp;lt;",
+"emails": "…&amp;amp&amp;lt;"
+},
+{
+"input": "￾<B></li></ul>&#0;<",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "a</li><li><!DOCTYPE html>",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "&#128;<![CDATA[z]]>&&lt;</li></ol>&amp;lt;",
+"default": "z&amp;&lt;&amp;lt;",
+"emails": "z&amp;&lt;&amp;lt;"
+},
+{
+"input": "<ul><li>&amp;</br><B></li><li><!DOCTYPE html>",
+"default": "&amp;",
+"emails": "<ul><li>&amp;<b></b></li><li></li></ul>"
+},
+{
+"input": "</br></p><b/>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "<SCRIPT>q</Script >&euro;&&lt;\u0000",
+"default": "€&amp;&lt;",
+"emails": "€&amp;&lt;"
+},
+{
+"input": "é</b><!-- c -->",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "< b></li></ul>&lt",
+"default": "&lt; b&gt;&amp;lt",
+"emails": "&lt; b&gt;&amp;lt"
+},
+{
+"input": "<span style='a>b'>\u0007<b><a href=\"x\">&lt;i&gt;",
+"default": "&lt;i&gt;",
+"emails": "<b>&lt;i&gt;</b>"
+},
+{
+"input": "</b><?php x ?>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;"
+},
+{
+"input": "<script>z</script>&#0;</style>\u0007</br>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<a href=\"x\"><SCRIPT>q</Script >",
+"default": "",
+"emails": ""
+},
+{
+"input": "<style>&&lt;&#128;<ol><li><ul><li><![CDATA[z]]>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<<br/><![CDATA[z]]></style><!DOCTYPE html><a href=\"x\">",
+"default": "&lt;z",
+"emails": "&lt;<br>z"
+},
+{
+"input": "&apos;=&hellip;&euro;<textarea>",
+"default": "'=…€",
+"emails": "'=…€"
+},
+{
+"input": "<!DOCTYPE html><i><![CDATA[z]]>5 < 6<title>t</title></a>",
+"default": "z5 &lt; 6t",
+"emails": "<i>z5 &lt; 6t</i>"
+},
+{
+"input": "​=",
+"default": "​=",
+"emails": "​="
+},
+{
+"input": "</<style>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&lt;i&gt;<div><br></p>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;<br>"
+},
+{
+"input": "<SCRIPT>q</Script >a<p><br></a><br/>",
+"default": "a",
+"emails": "a<p><br><br></p>"
+},
+{
+"input": "&amp ​",
+"default": "&amp;amp ​",
+"emails": "&amp;amp ​"
+},
+{
+"input": "x & y<div>",
+"default": "x &amp; y",
+"emails": "x &amp; y"
+},
+{
+"input": "</a><!-- c -->",
+"default": "",
+"emails": ""
+},
+{
+"input": "</div><script>z</script>&apos;a<a href=\"x\"><!DOCTYPE html>",
+"default": "'a",
+"emails": "'a"
+},
+{
+"input": "<?php x ?>￾😀​",
+"default": "&lt;?php x ?&gt;😀​",
+"emails": "&lt;?php x ?&gt;😀​"
+},
+{
+"input": "&lt&#99999999; <textarea>",
+"default": "&amp;lt ",
+"emails": "&amp;lt "
+},
+{
+"input": "<ol><li>x & y",
+"default": "x &amp; y",
+"emails": "<ol><li>x &amp; y</li></ol>"
+},
+{
+"input": "<B>&#xD800;<",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "<a href=\"x\"><?php x ?>\u0000&hellip;",
+"default": "&lt;?php x ?&gt;…",
+"emails": "&lt;?php x ?&gt;…"
+},
+{
+"input": "/>b c<?php x ?>\n&amp",
+"default": "/&gt;b c&lt;?php x ?&gt;\n&amp;amp",
+"emails": "/&gt;b c&lt;?php x ?&gt;\n&amp;amp"
+},
+{
+"input": "</b>\u0000</i>\n<SCRIPT>q</Script ><",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "</li></ol><",
+"default": "",
+"emails": ""
+},
+{
+"input": "😀\u0007&#x3c;&&lt;",
+"default": "😀&lt;&amp;&lt;",
+"emails": "😀&lt;&amp;&lt;"
+},
+{
+"input": "< b><ol><li><span style='a>b'>&",
+"default": "&lt; b&gt;&amp;",
+"emails": "&lt; b&gt;<ol><li>&amp;</li></ol>"
+},
+{
+"input": "<b></b><![CDATA[z]]>\"q\"<b><div>",
+"default": "z\"q\"",
+"emails": "<b></b>z\"q\"<b></b>"
+},
+{
+"input": "​< b>",
+"default": "​&lt; b&gt;",
+"emails": "​&lt; b&gt;"
+},
+{
+"input": "<!-- c -->&lt&amp;<br>",
+"default": "&amp;lt&amp;",
+"emails": "&amp;lt&amp;<br>"
+},
+{
+"input": "&amp<b/><ol><li>a\u0007&&lt;",
+"default": "&amp;ampa&amp;&lt;",
+"emails": "&amp;amp<b></b><ol><li>a&amp;&lt;</li></ol>"
+},
+{
+"input": "</&#x3c;/>",
+"default": "&lt;/&gt;",
+"emails": "&lt;/&gt;"
+},
+{
+"input": "<ol><li> &lt;i&gt;",
+"default": " &lt;i&gt;",
+"emails": "<ol><li> &lt;i&gt;</li></ol>"
+},
+{
+"input": "5 < 6&￾",
+"default": "5 &lt; 6&amp;",
+"emails": "5 &lt; 6&amp;"
+},
+{
+"input": "<ul><li>&lt;i&gt;<br/>&#xD800;￾",
+"default": "&lt;i&gt;",
+"emails": "<ul><li>&lt;i&gt;<br></li></ul>"
+},
+{
+"input": "&#0;&lt&&lt;</span>&lt;i&gt;&lt",
+"default": "&amp;lt&amp;&lt;&lt;i&gt;&amp;lt",
+"emails": "&amp;lt&amp;&lt;&lt;i&gt;&amp;lt"
+},
+{
+"input": "<style><p><b></li></ol>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</a>&&lt;",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "< b>😀<br/><span style='a>b'><script>z</script>",
+"default": "&lt; b&gt;😀",
+"emails": "&lt; b&gt;😀<br>"
+},
+{
+"input": "</p><title>t</title>&#128;<a \"x><div>",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "<span style='a>b'>&#xD800;&apos;5 < 6<script>z</script>",
+"default": "'5 &lt; 6",
+"emails": "'5 &lt; 6"
+},
+{
+"input": "<!DOCTYPE html></div><i>5 < 6",
+"default": "5 &lt; 6",
+"emails": "<i>5 &lt; 6</i>"
+},
+{
+"input": "5 < 6<div>&#x3c;",
+"default": "5 &lt; 6&lt;",
+"emails": "5 &lt; 6&lt;"
+},
+{
+"input": "b c\"q\"</b><ol><li> ",
+"default": "b c\"q\" ",
+"emails": "b c\"q\"<ol><li> </li></ol>"
+},
+{
+"input": "</b></p>\"q\"",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "<b> ",
+"default": " ",
+"emails": "<b> </b>"
+},
+{
+"input": "<<</li></ol></style>",
+"default": "&lt;&lt;",
+"emails": "&lt;&lt;"
+},
+{
+"input": "&amp;<SCRIPT>q</Script ><a href=\"x\"><?php x ?><div>",
+"default": "&amp;&lt;?php x ?&gt;",
+"emails": "&amp;&lt;?php x ?&gt;"
+},
+{
+"input": "<!DOCTYPE html>&amp;lt;\"q\"￾</li></ol>&",
+"default": "&amp;lt;\"q\"&amp;",
+"emails": "&amp;lt;\"q\"&amp;"
+},
+{
+"input": "x & y<script>z</script><div>x & y",
+"default": "x &amp; yx &amp; y",
+"emails": "x &amp; yx &amp; y"
+},
+{
+"input": "&&lt;</span><!DOCTYPE html><p>&#x3c;<a \"x>",
+"default": "&amp;&lt;&lt;",
+"emails": "&amp;&lt;<p>&lt;</p>"
+},
+{
+"input": "</p>5 < 6</li></ul>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "</p><a href=\"x\"><div><br><ol><li>",
+"default": "",
+"emails": "<br><ol><li></li></ol>"
+},
+{
+"input": "\"q\"&#0;<b></span></div>",
+"default": "\"q\"",
+"emails": "\"q\"<b></b>"
+},
+{
+"input": "&euro; </style><title>t</title>&#x3c;&amp",
+"default": "€ t&lt;&amp;amp",
+"emails": "€ t&lt;&amp;amp"
+},
+{
+"input": "</style><br><!DOCTYPE html>&euro;​<![CDATA[z]]>",
+"default": "€​z",
+"emails": "<br>€​z"
+},
+{
+"input": "</p></i><br/>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "é<ol><li>",
+"default": "é",
+"emails": "é<ol><li></li></ol>"
+},
+{
+"input": "</span>&AMP;<br>&AMP;<a \"x>&#99999999;",
+"default": "&amp;AMP;&amp;AMP;",
+"emails": "&amp;AMP;<br>&amp;AMP;"
+},
+{
+"input": "&#xD800;< b>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "😀&amp;\"q\"",
+"default": "😀&amp;\"q\"",
+"emails": "😀&amp;\"q\""
+},
+{
+"input": "<div></p>&amp😀<br></li><li>",
+"default": "&amp;amp😀",
+"emails": "&amp;amp😀<br>"
+},
+{
+"input": "​<!DOCTYPE html><ol><li>\u0007<",
+"default": "​",
+"emails": "​<ol><li></li></ol>"
+},
+{
+"input": "</div>&#128;&#128;",
+"default": "",
+"emails": ""
+},
+{
+"input": "</br></i><![CDATA[z]]>",
+"default": "z",
+"emails": "z"
+},
+{
+"input": "<br><?php x ?>&#128;&amp<title>t</title></li></ol>",
+"default": "&lt;?php x ?&gt;&amp;ampt",
+"emails": "<br>&lt;?php x ?&gt;&amp;ampt"
+},
+{
+"input": "&hellip;\n&apos;",
+"default": "…\n'",
+"emails": "…\n'"
+},
+{
+"input": "&#128; 😀b c</",
+"default": " 😀b c",
+"emails": " 😀b c"
+},
+{
+"input": "&euro;&#x3c;</b>",
+"default": "€&lt;",
+"emails": "€&lt;"
+},
+{
+"input": "< b></p><a href=\"x\">",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "<</a></li><li>\n</p></i>",
+"default": "&lt;\n",
+"emails": "&lt;\n"
+},
+{
+"input": "</i><style>&</br><B>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&apos;=a<b><title>t</title><",
+"default": "'=at",
+"emails": "'=a<b>t</b>"
+},
+{
+"input": "​&amp;lt;</i>",
+"default": "​&amp;lt;",
+"emails": "​&amp;lt;"
+},
+{
+"input": "</p></li></ul>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#xD800;</div><span style='a>b'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<![CDATA[z]]>x & y&<script>z</script></<!DOCTYPE html>",
+"default": "zx &amp; y&amp;",
+"emails": "zx &amp; y&amp;"
+},
+{
+"input": "&lt;i&gt;</li></ol></div></b>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "</<a href=\"x\">",
+"default": "",
+"emails": ""
+},
+{
+"input": "<style><ul><li></div><SCRIPT>q</Script >&hellip;</i>",
+"default": "…",
+"emails": "…"
+},
+{
+"input": "é\u0000",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "<ul><li><span style='a>b'></br>\"q\"é",
+"default": "\"q\"é",
+"emails": "<ul><li>\"q\"é</li></ul>"
+},
+{
+"input": "&lt</p>&#99999999;<?php x ?><div>",
+"default": "&amp;lt&lt;?php x ?&gt;",
+"emails": "&amp;lt&lt;?php x ?&gt;"
+},
+{
+"input": "\u0000<style>&amp;lt;<ol><li><textarea><br/>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<ul><li><a b='>'><!DOCTYPE html>",
+"default": "",
+"emails": "<ul><li></li></ul>"
+},
+{
+"input": "&amp<</​\"q\"",
+"default": "&amp;amp&lt;​\"q\"",
+"emails": "&amp;amp&lt;​\"q\""
+},
+{
+"input": "</p>x & y<script>z</script>=&apos;&euro;",
+"default": "x &amp; y='€",
+"emails": "x &amp; y='€"
+},
+{
+"input": "</style><SCRIPT>q</Script >",
+"default": "",
+"emails": ""
+},
+{
+"input": "&lt;i&gt;<script>z</script></b></style><a b='>'><![CDATA[z]]>",
+"default": "&lt;i&gt;z",
+"emails": "&lt;i&gt;z"
+},
+{
+"input": "&lt&euro;",
+"default": "&amp;lt€",
+"emails": "&amp;lt€"
+},
+{
+"input": "<ol><li><br/><!-- c -->&&lt;< b>",
+"default": "&amp;&lt;&lt; b&gt;",
+"emails": "<ol><li><br>&amp;&lt;&lt; b&gt;</li></ol>"
+},
+{
+"input": "é<![CDATA[z]]>5 < 6<div>",
+"default": "éz5 &lt; 6",
+"emails": "éz5 &lt; 6"
+},
+{
+"input": "<B><br/>b c&&lt;&euro;",
+"default": "b c&amp;&lt;€",
+"emails": "<b><br>b c&amp;&lt;€</b>"
+},
+{
+"input": "</a>&#x3c;😀</p>",
+"default": "&lt;😀",
+"emails": "&lt;😀"
+},
+{
+"input": "<?php x ?>&#99999999;<title>t</title>",
+"default": "&lt;?php x ?&gt;t",
+"emails": "&lt;?php x ?&gt;t"
+},
+{
+"input": "<b/></li></ul>\n\"q\"",
+"default": "\n\"q\"",
+"emails": "<b></b>\n\"q\""
+},
+{
+"input": "</p>x & y&apos;&&lt;</br>&#99999999;",
+"default": "x &amp; y'&amp;&lt;",
+"emails": "x &amp; y'&amp;&lt;"
+},
+{
+"input": "5 < 6x & y<?php x ?><a href=\"x\"></li></ul>",
+"default": "5 &lt; 6x &amp; y&lt;?php x ?&gt;",
+"emails": "5 &lt; 6x &amp; y&lt;?php x ?&gt;"
+},
+{
+"input": "</\u00005 < 6</a>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "<![CDATA[z]]><b/>5 < 6<div>",
+"default": "z5 &lt; 6",
+"emails": "z<b></b>5 &lt; 6"
+},
+{
+"input": "</b>/>&AMP;</li><li><script>z</script></li></ul>",
+"default": "/&gt;&amp;AMP;",
+"emails": "/&gt;&amp;AMP;"
+},
+{
+"input": "\u0000</p><?php x ?></br><p>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;<p></p>"
+},
+{
+"input": "<ul><li>&lt;i&gt;&AMP;</li><li><b/>",
+"default": "&lt;i&gt;&amp;AMP;",
+"emails": "<ul><li>&lt;i&gt;&amp;AMP;</li><li><b></b></li></ul>"
+},
+{
+"input": "<!-- c -->&amp<br/>",
+"default": "&amp;amp",
+"emails": "&amp;amp<br>"
+},
+{
+"input": " &amp&#128;",
+"default": " &amp;amp",
+"emails": " &amp;amp"
+},
+{
+"input": "<?php x ?><div></</style>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;"
+},
+{
+"input": "&<i>&apos;/>&amp;<",
+"default": "&amp;'/&gt;&amp;",
+"emails": "&amp;<i>'/&gt;&amp;</i>"
+},
+{
+"input": "<br>&&lt;b c",
+"default": "&amp;&lt;b c",
+"emails": "<br>&amp;&lt;b c"
+},
+{
+"input": "<br><style>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "b c\u0007&apos;<style></<",
+"default": "b c'",
+"emails": "b c'"
+},
+{
+"input": "é​<ol><li>",
+"default": "é​",
+"emails": "é​<ol><li></li></ol>"
+},
+{
+"input": "<ul><li></i>5 < 6￾<B>5 < 6",
+"default": "5 &lt; 65 &lt; 6",
+"emails": "<ul><li>5 &lt; 6<b>5 &lt; 6</b></li></ul>"
+},
+{
+"input": "&#99999999;&amp<ul><li>\"q\"",
+"default": "&amp;amp\"q\"",
+"emails": "&amp;amp<ul><li>\"q\"</li></ul>"
+},
+{
+"input": "&amp;&#xD800;<i>",
+"default": "&amp;",
+"emails": "&amp;<i></i>"
+},
+{
+"input": "<b><style>&apos;</i>&hellip;</br>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "<!DOCTYPE html><!-- c -->",
+"default": "",
+"emails": ""
+},
+{
+"input": "<br/>😀</i>",
+"default": "😀",
+"emails": "<br>😀"
+},
+{
+"input": "</p>&#0;<style>\"q\"",
+"default": "",
+"emails": ""
+},
+{
+"input": "=<a href=\"x\">​",
+"default": "=​",
+"emails": "=​"
+},
+{
+"input": "&#x3c;=</p>b c</li></ul>x & y",
+"default": "&lt;=b cx &amp; y",
+"emails": "&lt;=b cx &amp; y"
+},
+{
+"input": "<span style='a>b'>​",
+"default": "​",
+"emails": "​"
+},
+{
+"input": "<textarea>&AMP;<script>z</script>< b><textarea></li></ol>",
+"default": "&amp;AMP;&lt; b&gt;",
+"emails": "&amp;AMP;&lt; b&gt;"
+},
+{
+"input": "/>\u0007&",
+"default": "/&gt;&amp;",
+"emails": "/&gt;&amp;"
+},
+{
+"input": "</p>a&amp;\u0007<b/>",
+"default": "a&amp;",
+"emails": "a&amp;<b></b>"
+},
+{
+"input": "</span>&hellip;&hellip;</b>",
+"default": "……",
+"emails": "……"
+},
+{
+"input": "&amp;\"q\"&amp;lt;",
+"default": "&amp;\"q\"&amp;lt;",
+"emails": "&amp;\"q\"&amp;lt;"
+},
+{
+"input": "\u0007</a><a href=\"x\"><span style='a>b'><style></li></ol>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&amp;x & ya",
+"default": "&amp;x &amp; ya",
+"emails": "&amp;x &amp; ya"
+},
+{
+"input": "\n<style><textarea>&#0;",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "</a>&euro;<!-- c --><a \"x>",
+"default": "€",
+"emails": "€"
+},
+{
+"input": "&#128;<span style='a>b'></i>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&amp;a<b>\"q\"",
+"default": "&amp;a\"q\"",
+"emails": "&amp;a<b>\"q\"</b>"
+},
+{
+"input": "&amp;<b/><a href=\"x\"><!-- c --></b>&lt",
+"default": "&amp;&amp;lt",
+"emails": "&amp;<b></b>&amp;lt"
+},
+{
+"input": "</style><a b='>'><br>&amp",
+"default": "&amp;amp",
+"emails": "<br>&amp;amp"
+},
+{
+"input": "<div><textarea>&< b><title>t</title>",
+"default": "&amp;&lt; b&gt;t",
+"emails": "&amp;&lt; b&gt;t"
+},
+{
+"input": "​=&apos;<!-- c -->",
+"default": "​='",
+"emails": "​='"
+},
+{
+"input": "<br/><<script>z</script><a \"x>&#0;",
+"default": "&lt;",
+"emails": "<br>&lt;"
+},
+{
+"input": "&apos;&#99999999;&hellip;&￾",
+"default": "'…&amp;",
+"emails": "'…&amp;"
+},
+{
+"input": "&#0;</li></ol>&#xD800;",
+"default": "",
+"emails": ""
+},
+{
+"input": "&hellip;&amp;",
+"default": "…&amp;",
+"emails": "…&amp;"
+},
+{
+"input": "<SCRIPT>q</Script ></a><textarea></p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</li></ol><b/><i><!DOCTYPE html><title>t</title>",
+"default": "t",
+"emails": "<b></b><i>t</i>"
+},
+{
+"input": "&amp;\n/>",
+"default": "&amp;\n/&gt;",
+"emails": "&amp;\n/&gt;"
+},
+{
+"input": "<script>z</script>5 < 6</i>&lt;i&gt;&&lt;=",
+"default": "5 &lt; 6&lt;i&gt;&amp;&lt;=",
+"emails": "5 &lt; 6&lt;i&gt;&amp;&lt;="
+},
+{
+"input": "<span style='a>b'>&</span>&#0;\u0000<b/>",
+"default": "&amp;",
+"emails": "&amp;<b></b>"
+},
+{
+"input": "<i></p>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "</li></ol></div></a>a<ul><li>",
+"default": "a",
+"emails": "a<ul><li></li></ul>"
+},
+{
+"input": "&euro;</br><script>z</script>​</li><li>&#99999999;",
+"default": "€​",
+"emails": "€​"
+},
+{
+"input": "\n😀\u0007",
+"default": "\n😀",
+"emails": "\n😀"
+},
+{
+"input": "<p>é</a>&AMP;",
+"default": "é&amp;AMP;",
+"emails": "<p>é&amp;AMP;</p>"
+},
+{
+"input": "&#99999999;<B></a>&amp;lt;",
+"default": "&amp;lt;",
+"emails": "<b>&amp;lt;</b>"
+},
+{
+"input": "< b>&#x3c;&euro;</b>",
+"default": "&lt; b&gt;&lt;€",
+"emails": "&lt; b&gt;&lt;€"
+},
+{
+"input": "<B><i>\u0000a/></i>",
+"default": "a/&gt;",
+"emails": "<b><i>a/&gt;</i></b>"
+},
+{
+"input": "<br/><a href=\"x\"><style><!DOCTYPE html>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "é<B><a href=\"x\"><![CDATA[z]]>",
+"default": "éz",
+"emails": "é<b>z</b>"
+},
+{
+"input": "< b>&amp;lt;<textarea><style></a>",
+"default": "&lt; b&gt;&amp;lt;",
+"emails": "&lt; b&gt;&amp;lt;"
+},
+{
+"input": "<![CDATA[z]]>&#0;</p></p></li><li>/>",
+"default": "z/&gt;",
+"emails": "z/&gt;"
+},
+{
+"input": "<ol><li></style>&euro;< b>",
+"default": "€&lt; b&gt;",
+"emails": "<ol><li>€&lt; b&gt;</li></ol>"
+},
+{
+"input": "b c&",
+"default": "b c&amp;",
+"emails": "b c&amp;"
+},
+{
+"input": "aé",
+"default": "aé",
+"emails": "aé"
+},
+{
+"input": "a&amp;<SCRIPT>q</Script ></&&amp;lt;",
+"default": "a&amp;&amp;&amp;lt;",
+"emails": "a&amp;&amp;&amp;lt;"
+},
+{
+"input": "</p>&euro;<ul><li></style></p>",
+"default": "€",
+"emails": "€<ul><li></li></ul>"
+},
+{
+"input": "<textarea><script>z</script><br>&lt;i&gt;<![CDATA[z]]>",
+"default": "&lt;i&gt;z",
+"emails": "<br>&lt;i&gt;z"
+},
+{
+"input": "&#0;5 < 6",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "&amp;<b/>",
+"default": "&amp;",
+"emails": "&amp;<b></b>"
+},
+{
+"input": "5 < 6<B>é",
+"default": "5 &lt; 6é",
+"emails": "5 &lt; 6<b>é</b>"
+},
+{
+"input": "<script>z</script><!-- c -->￾</p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</p>&apos;&amp ",
+"default": "'&amp;amp ",
+"emails": "'&amp;amp "
+},
+{
+"input": "\u0000<br/>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "a<textarea><?php x ?><a href=\"x\">",
+"default": "a&lt;?php x ?&gt;",
+"emails": "a&lt;?php x ?&gt;"
+},
+{
+"input": "<i><p>&amp;<b/>&#x3c;",
+"default": "&amp;&lt;",
+"emails": "<i></i><p>&amp;<b></b>&lt;</p>"
+},
+{
+"input": "\"q\"<title>t</title><b/>",
+"default": "\"q\"t",
+"emails": "\"q\"t<b></b>"
+},
+{
+"input": "​&amp;lt;\n",
+"default": "​&amp;lt;\n",
+"emails": "​&amp;lt;\n"
+},
+{
+"input": "&hellip;&lt< b>",
+"default": "…&amp;lt&lt; b&gt;",
+"emails": "…&amp;lt&lt; b&gt;"
+},
+{
+"input": "&lt;i&gt;<p>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;<p></p>"
+},
+{
+"input": "&&lt;b cx & y</li><li><&hellip;",
+"default": "&amp;&lt;b cx &amp; y&lt;…",
+"emails": "&amp;&lt;b cx &amp; y&lt;…"
+},
+{
+"input": "</li></ol><\"q\"<i>",
+"default": "&lt;\"q\"",
+"emails": "&lt;\"q\"<i></i>"
+},
+{
+"input": "</&#128;<div>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<div>&#128;=</br>b c<br>",
+"default": "=b c",
+"emails": "=b c<br>"
+},
+{
+"input": "</li><li><a \"x>&hellip;&amp;lt;\n<b/>",
+"default": "…&amp;lt;\n",
+"emails": "…&amp;lt;\n<b></b>"
+},
+{
+"input": "</li></ol>&euro;</<b/>< b></a>",
+"default": "€&lt; b&gt;",
+"emails": "€<b></b>&lt; b&gt;"
+},
+{
+"input": "<br/>&#99999999;",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "&AMP;<a b='>'>&apos;<i>&lt",
+"default": "&amp;AMP;'&amp;lt",
+"emails": "&amp;AMP;'<i>&amp;lt</i>"
+},
+{
+"input": "<B>a</i>&#99999999;",
+"default": "a",
+"emails": "<b>a</b>"
+},
+{
+"input": "</span><b/><![CDATA[z]]>",
+"default": "z",
+"emails": "<b></b>z"
+},
+{
+"input": "<a \"x> </br>&AMP;&</div>",
+"default": " &amp;AMP;&amp;",
+"emails": " &amp;AMP;&amp;"
+},
+{
+"input": "<p><a href=\"x\">",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "</br>&&lt;",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "&&lt;</div>",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "<a b='>'></a><title>t</title><script>z</script>",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "</a>=",
+"default": "=",
+"emails": "="
+},
+{
+"input": "&lt<style>😀</br>",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "</span></li><li><br/> &#xD800;",
+"default": " ",
+"emails": "<br> "
+},
+{
+"input": "&amp<i></span>&#0; ",
+"default": "&amp;amp ",
+"emails": "&amp;amp<i> </i>"
+},
+{
+"input": "</span><b/>&lt<b><title>t</title><div>",
+"default": "&amp;ltt",
+"emails": "<b></b>&amp;lt<b>t</b>"
+},
+{
+"input": "<!DOCTYPE html><ul><li><p><span style='a>b'>&euro;</style>",
+"default": "€",
+"emails": "<ul><li><p>€</p></li></ul>"
+},
+{
+"input": "</</div>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<￾<title>t</title><p></b><ol><li>",
+"default": "&lt;t",
+"emails": "&lt;t<p></p><ol><li></li></ol>"
+},
+{
+"input": "&amp;lt; <textarea><textarea>",
+"default": "&amp;lt; ",
+"emails": "&amp;lt; "
+},
+{
+"input": "<span style='a>b'><a \"x>&lt</style>",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "< b><p>&#128;&euro;é",
+"default": "&lt; b&gt;€é",
+"emails": "&lt; b&gt;<p>€é</p>"
+},
+{
+"input": "\"q\"é<ul><li>",
+"default": "\"q\"é",
+"emails": "\"q\"é<ul><li></li></ul>"
+},
+{
+"input": "&&lt;​&lt;i&gt;\u0007",
+"default": "&amp;&lt;​&lt;i&gt;",
+"emails": "&amp;&lt;​&lt;i&gt;"
+},
+{
+"input": "</li><li>&apos;",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "</span>b cx & y",
+"default": "b cx &amp; y",
+"emails": "b cx &amp; y"
+},
+{
+"input": "<![CDATA[z]]><a b='>'><ol><li><SCRIPT>q</Script >",
+"default": "z",
+"emails": "z<ol><li></li></ol>"
+},
+{
+"input": "</a>&hellip;&#xD800;\"q\"&amp;",
+"default": "…\"q\"&amp;",
+"emails": "…\"q\"&amp;"
+},
+{
+"input": "&&lt; < b>< b>\n",
+"default": "&amp;&lt; &lt; b&gt;&lt; b&gt;\n",
+"emails": "&amp;&lt; &lt; b&gt;&lt; b&gt;\n"
+},
+{
+"input": "<x & y<SCRIPT>q</Script ><title>t</title>",
+"default": "qt",
+"emails": "qt"
+},
+{
+"input": "&#0;<a \"x>\u0000",
+"default": "",
+"emails": ""
+},
+{
+"input": "<a href=\"x\">&",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "<B><b/><br/><div>",
+"default": "",
+"emails": "<b><b></b><br></b>"
+},
+{
+"input": "<![CDATA[z]]>é&&lt;<style></style>",
+"default": "zé&amp;&lt;",
+"emails": "zé&amp;&lt;"
+},
+{
+"input": "&euro;​😀",
+"default": "€​😀",
+"emails": "€​😀"
+},
+{
+"input": "<a href=\"x\">5 < 6</li><li>5 < 6&amp;lt;",
+"default": "5 &lt; 65 &lt; 6&amp;lt;",
+"emails": "5 &lt; 65 &lt; 6&amp;lt;"
+},
+{
+"input": "<B><p>&",
+"default": "&amp;",
+"emails": "<b></b><p>&amp;</p>"
+},
+{
+"input": "￾&#0;",
+"default": "",
+"emails": ""
+},
+{
+"input": "5 < 6&#0;",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "&#x3c;&#0;<title>t</title>",
+"default": "&lt;t",
+"emails": "&lt;t"
+},
+{
+"input": "<textarea>&hellip;",
+"default": "…",
+"emails": "…"
+},
+{
+"input": "<b/>b c<br>",
+"default": "b c",
+"emails": "<b></b>b c<br>"
+},
+{
+"input": "<p>&lt&amp;",
+"default": "&amp;lt&amp;",
+"emails": "<p>&amp;lt&amp;</p>"
+},
+{
+"input": "b c&apos;<a href=\"x\">&#128;</b>",
+"default": "b c'",
+"emails": "b c'"
+},
+{
+"input": "<i>&&lt;",
+"default": "&amp;&lt;",
+"emails": "<i>&amp;&lt;</i>"
+},
+{
+"input": "<ol><li><script>z</script>&#99999999;</li></ol>",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "<i>&#0;<textarea>\n</a></br>",
+"default": "\n",
+"emails": "<i>\n</i>"
+},
+{
+"input": "&AMP;<ul><li>",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;<ul><li></li></ul>"
+},
+{
+"input": "😀x & y",
+"default": "😀x &amp; y",
+"emails": "😀x &amp; y"
+},
+{
+"input": "</b><a \"x>\n",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "<p>\u0007< b>\n<![CDATA[z]]><b>",
+"default": "&lt; b&gt;\nz",
+"emails": "<p>&lt; b&gt;\nz<b></b></p>"
+},
+{
+"input": "<i>&amp;<!DOCTYPE html></i>",
+"default": "&amp;",
+"emails": "<i>&amp;</i>"
+},
+{
+"input": "</span><!-- c -->​</a></li><li>",
+"default": "​",
+"emails": "​"
+},
+{
+"input": "b c&#99999999;&apos;<!-- c --></li></ol><![CDATA[z]]>",
+"default": "b c'z",
+"emails": "b c'z"
+},
+{
+"input": "<?php x ?></br>\n</p>​</div>",
+"default": "&lt;?php x ?&gt;\n​",
+"emails": "&lt;?php x ?&gt;\n​"
+},
+{
+"input": "​<a \"x><style>",
+"default": "​",
+"emails": "​"
+},
+{
+"input": "<p>a</p>",
+"default": "a",
+"emails": "<p>a</p>"
+},
+{
+"input": "</b>\u0000</li></ol>&apos;",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "&euro;😀&hellip;a",
+"default": "€😀…a",
+"emails": "€😀…a"
+},
+{
+"input": "<!-- c -->&amp;</a>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "​</span><i></a><b/><?php x ?>",
+"default": "​&lt;?php x ?&gt;",
+"emails": "​<i><b></b>&lt;?php x ?&gt;</i>"
+},
+{
+"input": "</br>\u0000&#xD800;/>",
+"default": "/&gt;",
+"emails": "/&gt;"
+},
+{
+"input": "<a \"x></style>\u0007&amp",
+"default": "&amp;amp",
+"emails": "&amp;amp"
+},
+{
+"input": "<script>z</script><!-- c -->&amp<style>&amp;=",
+"default": "&amp;amp",
+"emails": "&amp;amp"
+},
+{
+"input": "<B></style>b c<br>",
+"default": "b c",
+"emails": "<b>b c<br></b>"
+},
+{
+"input": "<span style='a>b'><a \"x><span style='a>b'>=</p>",
+"default": "=",
+"emails": "="
+},
+{
+"input": "😀<B><style>&amp",
+"default": "😀",
+"emails": "😀<b></b>"
+},
+{
+"input": "<br/></a><ul><li>&euro;",
+"default": "€",
+"emails": "<br><ul><li>€</li></ul>"
+},
+{
+"input": "<!DOCTYPE html>&apos;</li><li><textarea><p>",
+"default": "'",
+"emails": "'<p></p>"
+},
+{
+"input": "</style>&#99999999;</i>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&lt;i&gt;<a b='>'><B></style>&AMP;=",
+"default": "&lt;i&gt;&amp;AMP;=",
+"emails": "&lt;i&gt;<b>&amp;AMP;=</b>"
+},
+{
+"input": "</li></ol>&#x3c;",
+"default": "&lt;",
+"emails": "&lt;"
+},
+{
+"input": "<ul><li>&amp;lt;",
+"default": "&amp;lt;",
+"emails": "<ul><li>&amp;lt;</li></ul>"
+},
+{
+"input": "​</span> <script>z</script>",
+"default": "​ ",
+"emails": "​ "
+},
+{
+"input": "<a b='>'>&lt​",
+"default": "&amp;lt​",
+"emails": "&amp;lt​"
+},
+{
+"input": "</style>&apos;<a href=\"x\"></p>",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "<a b='>'><B>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "&#xD800;<br/>a<SCRIPT>q</Script >",
+"default": "a",
+"emails": "<br>a"
+},
+{
+"input": "<!-- c -->&lt;i&gt;&#x3c;&&lt;",
+"default": "&lt;i&gt;&lt;&amp;&lt;",
+"emails": "&lt;i&gt;&lt;&amp;&lt;"
+},
+{
+"input": " &#99999999;</li></ol>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "/><</li></ol></p>/><a href=\"x\">",
+"default": "/&gt;&lt;/&gt;",
+"emails": "/&gt;&lt;/&gt;"
+},
+{
+"input": "<a href=\"x\"><p>< b><B></b><a href=\"x\">",
+"default": "&lt; b&gt;",
+"emails": "<p>&lt; b&gt;<b></b></p>"
+},
+{
+"input": "/>\"q\"",
+"default": "/&gt;\"q\"",
+"emails": "/&gt;\"q\""
+},
+{
+"input": "<!DOCTYPE html>&apos;&#0;",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "&#xD800;&apos;&euro;<a \"x><style>😀",
+"default": "'€",
+"emails": "'€"
+},
+{
+"input": "<div></i><ul><li><!DOCTYPE html>&AMP;",
+"default": "&amp;AMP;",
+"emails": "<ul><li>&amp;AMP;</li></ul>"
+},
+{
+"input": "<p><!-- c --></p><span style='a>b'>￾&hellip;",
+"default": "…",
+"emails": "<p></p>…"
+},
+{
+"input": "<ol><li>&#99999999;<span style='a>b'>&AMP;<![CDATA[z]]>",
+"default": "&amp;AMP;z",
+"emails": "<ol><li>&amp;AMP;z</li></ol>"
+},
+{
+"input": "&&lt;5 < 6&#x3c;&lt<p>",
+"default": "&amp;&lt;5 &lt; 6&lt;&amp;lt",
+"emails": "&amp;&lt;5 &lt; 6&lt;&amp;lt<p></p>"
+},
+{
+"input": "</i></li></ul>< b></i></div>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "<a b='>'>&#0;5 < 6</div><?php x ?>",
+"default": "5 &lt; 6&lt;?php x ?&gt;",
+"emails": "5 &lt; 6&lt;?php x ?&gt;"
+},
+{
+"input": "<ul><li></li></ul>",
+"default": "",
+"emails": "<ul><li></li></ul>"
+},
+{
+"input": "&apos;<script>z</script>",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "&#0;&hellip;&amp;lt;",
+"default": "…&amp;lt;",
+"emails": "…&amp;lt;"
+},
+{
+"input": "<![CDATA[z]]>&#x3c;",
+"default": "z&lt;",
+"emails": "z&lt;"
+},
+{
+"input": "<title>t</title></li><li>/></li><li>",
+"default": "t/&gt;",
+"emails": "t/&gt;"
+},
+{
+"input": "</li></ol>&#x3c;<style></b>=&euro;",
+"default": "&lt;",
+"emails": "&lt;"
+},
+{
+"input": "</li><li></span>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#99999999;&AMP;&#99999999;</span><a b='>'>",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "/><div>",
+"default": "/&gt;",
+"emails": "/&gt;"
+},
+{
+"input": "&lt&amp;",
+"default": "&amp;lt&amp;",
+"emails": "&amp;lt&amp;"
+},
+{
+"input": " </i>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "<div><a b='>'><textarea>éé",
+"default": "éé",
+"emails": "éé"
+},
+{
+"input": "</i>é",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "&#128;&#x3c;=&\u0000",
+"default": "&lt;=&amp;",
+"emails": "&lt;=&amp;"
+},
+{
+"input": "&amp<a \"x></style>&x & y",
+"default": "&amp;amp&amp;x &amp; y",
+"emails": "&amp;amp&amp;x &amp; y"
+},
+{
+"input": "&amp;&#xD800;",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "</b><!DOCTYPE html><br/></div>b c",
+"default": "b c",
+"emails": "<br>b c"
+},
+{
+"input": "\"q\"<!-- c --><a \"x>&euro;<i>\u0000",
+"default": "\"q\"€",
+"emails": "\"q\"€<i></i>"
+},
+{
+"input": "​<?php x ?><p><br/>",
+"default": "​&lt;?php x ?&gt;",
+"emails": "​&lt;?php x ?&gt;<p><br></p>"
+},
+{
+"input": "\"q\"</<&euro;",
+"default": "\"q\"&lt;€",
+"emails": "\"q\"&lt;€"
+},
+{
+"input": "￾&AMP;<div><textarea>",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "<B>&hellip;",
+"default": "…",
+"emails": "<b>…</b>"
+},
+{
+"input": "\"q\"<ul><li><a href=\"x\">",
+"default": "\"q\"",
+"emails": "\"q\"<ul><li></li></ul>"
+},
+{
+"input": "<a b='>'>&lt;i&gt;",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "<b>&#99999999;<b/>/></i><span style='a>b'>",
+"default": "/&gt;",
+"emails": "<b><b></b>/&gt;</b>"
+},
+{
+"input": "é&AMP;",
+"default": "é&amp;AMP;",
+"emails": "é&amp;AMP;"
+},
+{
+"input": "￾</a>￾<div></p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "￾😀&hellip;</li></ol><style></li></ul>",
+"default": "😀…",
+"emails": "😀…"
+},
+{
+"input": "<br/><style>&amp;</div><a \"x><i>",
+"default": "",
+"emails": "<br><i></i>"
+},
+{
+"input": "\u0000&",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "&amp&amp;<!-- c -->",
+"default": "&amp;amp&amp;",
+"emails": "&amp;amp&amp;"
+},
+{
+"input": "<title>t</title>&#128;",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "<style><ol><li>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<i><a href=\"x\">",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": " </style>a\"q\"é😀",
+"default": " a\"q\"é😀",
+"emails": " a\"q\"é😀"
+},
+{
+"input": "b c<B>x & y<B></li></ol>&#0;",
+"default": "b cx &amp; y",
+"emails": "b c<b>x &amp; y<b></b></b>"
+},
+{
+"input": " <i>a",
+"default": " a",
+"emails": " <i>a</i>"
+},
+{
+"input": "<br/>é<title>t</title><?php x ?>",
+"default": "ét&lt;?php x ?&gt;",
+"emails": "<br>ét&lt;?php x ?&gt;"
+},
+{
+"input": "</span>&&lt;<div><title>t</title></li></ol>",
+"default": "&amp;&lt;t",
+"emails": "&amp;&lt;t"
+},
+{
+"input": "<?php x ?>&lt;i&gt;",
+"default": "&lt;?php x ?&gt;&lt;i&gt;",
+"emails": "&lt;?php x ?&gt;&lt;i&gt;"
+},
+{
+"input": "&hellip;</li></ol>",
+"default": "…",
+"emails": "…"
+},
+{
+"input": "​<!-- c -->é&#0;&AMP;<b/>",
+"default": "​é&amp;AMP;",
+"emails": "​é&amp;AMP;<b></b>"
+},
+{
+"input": "</li></ol>😀<script>z</script>&#99999999;</p>&amp;",
+"default": "😀&amp;",
+"emails": "😀&amp;"
+},
+{
+"input": "<!DOCTYPE html></style>a",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "\"q\"</li></ul>",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "<textarea>é&#xD800;&#128;",
+"default": "é",
+"emails": "é"
+},
+{
+"input": " </li></ol>&apos;",
+"default": " '",
+"emails": " '"
+},
+{
+"input": "</style></li><li><textarea><div></style></span>",
+"default": "",
+"emails": ""
+},
+{
+"input": "x & y&#0;<a href=\"x\">&amp;",
+"default": "x &amp; y&amp;",
+"emails": "x &amp; y&amp;"
+},
+{
+"input": "<a \"x></br>&amp;lt;</li></ul>",
+"default": "&amp;lt;",
+"emails": "&amp;lt;"
+},
+{
+"input": "é<textarea><br>=</a>",
+"default": "é=",
+"emails": "é<br>="
+},
+{
+"input": "&amp;lt;</style>",
+"default": "&amp;lt;",
+"emails": "&amp;lt;"
+},
+{
+"input": "<?php x ?><script>z</script>x & y<!DOCTYPE html><br>",
+"default": "&lt;?php x ?&gt;x &amp; y",
+"emails": "&lt;?php x ?&gt;x &amp; y<br>"
+},
+{
+"input": "&lt😀&euro;",
+"default": "&amp;lt😀€",
+"emails": "&amp;lt😀€"
+},
+{
+"input": "</li></ol>&lt<style><?php x ?>&euro;</a>",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "&lt;i&gt;</a>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "<p>é<ol><li></",
+"default": "é",
+"emails": "<p>é</p><ol><li></li></ol>"
+},
+{
+"input": "<a b='>'>b c&euro;</i></br>\u0000",
+"default": "b c€",
+"emails": "b c€"
+},
+{
+"input": "&AMP;<b>",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;<b></b>"
+},
+{
+"input": "&hellip;<a \"x></b>&&lt;</br> ",
+"default": "…&amp;&lt; ",
+"emails": "…&amp;&lt; "
+},
+{
+"input": "&apos;<textarea>&&lt;&#99999999;",
+"default": "'&amp;&lt;",
+"emails": "'&amp;&lt;"
+},
+{
+"input": "é<B> &AMP;",
+"default": "é &amp;AMP;",
+"emails": "é<b> &amp;AMP;</b>"
+},
+{
+"input": "<br><é",
+"default": "&lt;é",
+"emails": "<br>&lt;é"
+},
+{
+"input": "\n< b>",
+"default": "\n&lt; b&gt;",
+"emails": "\n&lt; b&gt;"
+},
+{
+"input": "&lt;i&gt;<style>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "b c<&",
+"default": "b c&lt;&amp;",
+"emails": "b c&lt;&amp;"
+},
+{
+"input": "<a \"x>b c <B>&",
+"default": "b c &amp;",
+"emails": "b c <b>&amp;</b>"
+},
+{
+"input": "</span><b>&amp;lt;",
+"default": "&amp;lt;",
+"emails": "<b>&amp;lt;</b>"
+},
+{
+"input": "</li><li></p> </br>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "&#x3c;<div></a>&#0;<SCRIPT>q</Script ><ol><li>",
+"default": "&lt;",
+"emails": "&lt;<ol><li></li></ol>"
+},
+{
+"input": "&apos;<a href=\"x\"><div></p>&&lt;",
+"default": "'&amp;&lt;",
+"emails": "'&amp;&lt;"
+},
+{
+"input": "</style><![CDATA[z]]>\u0000&AMP;a<![CDATA[z]]>",
+"default": "z&amp;AMP;az",
+"emails": "z&amp;AMP;az"
+},
+{
+"input": "<title>t</title><b/><p>",
+"default": "t",
+"emails": "t<b></b><p></p>"
+},
+{
+"input": "&euro;&lt;i&gt;",
+"default": "€&lt;i&gt;",
+"emails": "€&lt;i&gt;"
+},
+{
+"input": "/><span style='a>b'>",
+"default": "/&gt;",
+"emails": "/&gt;"
+},
+{
+"input": "&hellip;x & y&apos;</p>&amp",
+"default": "…x &amp; y'&amp;amp",
+"emails": "…x &amp; y'&amp;amp"
+},
+{
+"input": "</li></ul></li></ul>￾",
+"default": "",
+"emails": ""
+},
+{
+"input": "\u0007< b></",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "&#99999999;&😀&lt<![CDATA[z]]>&apos;",
+"default": "&amp;😀&amp;ltz'",
+"emails": "&amp;😀&amp;ltz'"
+},
+{
+"input": "&#xD800; <textarea>/>",
+"default": " /&gt;",
+"emails": " /&gt;"
+},
+{
+"input": "</\u0000<ol><li>é< b>",
+"default": "é&lt; b&gt;",
+"emails": "<ol><li>é&lt; b&gt;</li></ol>"
+},
+{
+"input": "​x & y< b><a b='>'>",
+"default": "​x &amp; y&lt; b&gt;",
+"emails": "​x &amp; y&lt; b&gt;"
+},
+{
+"input": "&&lt;<style>&#99999999;&hellip;",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "<textarea>&#128;<span style='a>b'><</p> ",
+"default": "&lt; ",
+"emails": "&lt; "
+},
+{
+"input": "&lt<!-- c -->",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "<b/><a b='>'>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "<style></<title>t</title>&#128;<",
+"default": "",
+"emails": ""
+},
+{
+"input": "</br>=<![CDATA[z]]>",
+"default": "=z",
+"emails": "=z"
+},
+{
+"input": "</li><li>a<a b='>'>",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "</li></ol></p><p>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "<div>&euro;&euro;&hellip;&<SCRIPT>q</Script >",
+"default": "€€…&amp;",
+"emails": "€€…&amp;"
+},
+{
+"input": "&amp;b ca&&lt;<div></style>",
+"default": "&amp;b ca&amp;&lt;",
+"emails": "&amp;b ca&amp;&lt;"
+},
+{
+"input": "</div></span>\u0000<SCRIPT>q</Script >\u0007",
+"default": "",
+"emails": ""
+},
+{
+"input": "&AMP;\"q\"",
+"default": "&amp;AMP;\"q\"",
+"emails": "&amp;AMP;\"q\""
+},
+{
+"input": "<SCRIPT>q</Script ></li><li>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</&#x3c;&#x3c;</i></i>\u0007",
+"default": "&lt;&lt;",
+"emails": "&lt;&lt;"
+},
+{
+"input": "</b><a href=\"x\">&#128;</li></ul><a b='>'><B>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "/></li><li><a b='>'><p><div>&apos;",
+"default": "/&gt;'",
+"emails": "/&gt;<p></p>'"
+},
+{
+"input": "&apos;/></span>&#99999999; <!DOCTYPE html>",
+"default": "'/&gt; ",
+"emails": "'/&gt; "
+},
+{
+"input": "</style>&amp;</div>😀x & y",
+"default": "&amp;😀x &amp; y",
+"emails": "&amp;😀x &amp; y"
+},
+{
+"input": "</li></ol></style></span>\u0000/>",
+"default": "/&gt;",
+"emails": "/&gt;"
+},
+{
+"input": "</p>&#99999999;</div></li></ol></p></li></ul>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</i></span>",
+"default": "",
+"emails": ""
+},
+{
+"input": "\u0007<b/>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "</li><li>&&lt;</p>\"q\"</p><br/>",
+"default": "&amp;&lt;\"q\"",
+"emails": "&amp;&lt;\"q\"<br>"
+},
+{
+"input": "&#99999999;\u0000<ul><li><br/>&apos;&#xD800;",
+"default": "'",
+"emails": "<ul><li><br>'</li></ul>"
+},
+{
+"input": "&#x3c;=<i>< b>&ampb c",
+"default": "&lt;=&lt; b&gt;&amp;ampb c",
+"emails": "&lt;=<i>&lt; b&gt;&amp;ampb c</i>"
+},
+{
+"input": "</li></ul><textarea>&hellip; &#xD800;b c",
+"default": "… b c",
+"emails": "… b c"
+},
+{
+"input": "<!DOCTYPE html></i>&#128;&#99999999;<ul><li></style>",
+"default": "",
+"emails": "<ul><li></li></ul>"
+},
+{
+"input": " &euro; < b>",
+"default": " € &lt; b&gt;",
+"emails": " € &lt; b&gt;"
+},
+{
+"input": "5 < 65 < 6<div>",
+"default": "5 &lt; 65 &lt; 6",
+"emails": "5 &lt; 65 &lt; 6"
+},
+{
+"input": "\u0000</a><b>&",
+"default": "&amp;",
+"emails": "<b>&amp;</b>"
+},
+{
+"input": "</p>&#128;<br>\"q\"",
+"default": "\"q\"",
+"emails": "<br>\"q\""
+},
+{
+"input": "</br></br>\u0007</li></ol><ol><li><![CDATA[z]]>",
+"default": "z",
+"emails": "<ol><li>z</li></ol>"
+},
+{
+"input": "&#0;</i>&AMP;</div>￾",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "<ol><li></< b>&#99999999;\u0000<b/>",
+"default": "&lt; b&gt;",
+"emails": "<ol><li>&lt; b&gt;<b></b></li></ol>"
+},
+{
+"input": "<script>z</script>é😀￾</b>x & y",
+"default": "é😀x &amp; y",
+"emails": "é😀x &amp; y"
+},
+{
+"input": "<a \"x></p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "x & y&&lt;</li></ol>",
+"default": "x &amp; y&amp;&lt;",
+"emails": "x &amp; y&amp;&lt;"
+},
+{
+"input": "&#128;5 < 6",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "&apos;</style>b c￾</p>",
+"default": "'b c",
+"emails": "'b c"
+},
+{
+"input": "<a b='>'></style>&AMP;<",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "<a \"x></li><li></style><p>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "<textarea><ul><li>&<&amp;",
+"default": "&amp;&lt;&amp;",
+"emails": "<ul><li>&amp;&lt;&amp;</li></ul>"
+},
+{
+"input": "<span style='a>b'>&lt",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "5 < 6</br>😀",
+"default": "5 &lt; 6😀",
+"emails": "5 &lt; 6😀"
+},
+{
+"input": "😀</style><script>z</script>&<a b='>'>",
+"default": "😀&amp;",
+"emails": "😀&amp;"
+},
+{
+"input": "​<?php x ?><!-- c -->&euro;",
+"default": "​&lt;?php x ?&gt;€",
+"emails": "​&lt;?php x ?&gt;€"
+},
+{
+"input": "<span style='a>b'>&apos;/><i></li></ul>",
+"default": "'/&gt;",
+"emails": "'/&gt;<i></i>"
+},
+{
+"input": "<style>​&amp;&#0;</div>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<![CDATA[z]]><span style='a>b'>&euro;<a b='>'>",
+"default": "z€",
+"emails": "z€"
+},
+{
+"input": "<script>z</script><a b='>'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "5 < 6</p>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "<!-- c --><style></",
+"default": "",
+"emails": ""
+},
+{
+"input": "<style><title>t</title>\u0007&amp= ",
+"default": "",
+"emails": ""
+},
+{
+"input": "&amp;<textarea>=\n<br/>",
+"default": "&amp;=\n",
+"emails": "&amp;=\n<br>"
+},
+{
+"input": "\u0000&amp;&amp;lt;&lt&lt;i&gt;<script>z</script>",
+"default": "&amp;&amp;lt;&amp;lt&lt;i&gt;",
+"emails": "&amp;&amp;lt;&amp;lt&lt;i&gt;"
+},
+{
+"input": "<b/><script>z</script><script>z</script>&#0;<ul><li>",
+"default": "",
+"emails": "<b></b><ul><li></li></ul>"
+},
+{
+"input": "&hellip;&lt",
+"default": "…&amp;lt",
+"emails": "…&amp;lt"
+},
+{
+"input": "<p><br/>",
+"default": "",
+"emails": "<p><br></p>"
+},
+{
+"input": "<&amp</br></p>&#x3c;",
+"default": "&lt;&amp;amp&lt;",
+"emails": "&lt;&amp;amp&lt;"
+},
+{
+"input": "<SCRIPT>q</Script ></p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<p>é",
+"default": "é",
+"emails": "<p>é</p>"
+},
+{
+"input": " &<b/>",
+"default": " &amp;",
+"emails": " &amp;<b></b>"
+},
+{
+"input": "<div></span></p>&\"q\"<?php x ?>",
+"default": "&amp;\"q\"&lt;?php x ?&gt;",
+"emails": "&amp;\"q\"&lt;?php x ?&gt;"
+},
+{
+"input": "<title>t</title>\"q\"</i>&lt;i&gt;&#128;<script>z</script>",
+"default": "t\"q\"&lt;i&gt;",
+"emails": "t\"q\"&lt;i&gt;"
+},
+{
+"input": "\u0000<b>&AMP;b c",
+"default": "&amp;AMP;b c",
+"emails": "<b>&amp;AMP;b c</b>"
+},
+{
+"input": "&amp;lt;<a b='>'>&amp;😀",
+"default": "&amp;lt;&amp;😀",
+"emails": "&amp;lt;&amp;😀"
+},
+{
+"input": "<?php x ?><?php x ?>",
+"default": "&lt;?php x ?&gt;&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;&lt;?php x ?&gt;"
+},
+{
+"input": "​&#xD800;&#0;<p></li><li>",
+"default": "​",
+"emails": "​<p></p>"
+},
+{
+"input": "&#x3c;&euro;<B>&#128;​/>",
+"default": "&lt;€​/&gt;",
+"emails": "&lt;€<b>​/&gt;</b>"
+},
+{
+"input": "</i></style>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<a href=\"x\"></li></ul><textarea><ol><li>😀</p>",
+"default": "😀",
+"emails": "<ol><li>😀</li></ol>"
+},
+{
+"input": "</p></span></i>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<style><a \"x><![CDATA[z]]><",
+"default": "",
+"emails": ""
+},
+{
+"input": "&lt;i&gt;</p>=<ol><li><a b='>'><a href=\"x\">",
+"default": "&lt;i&gt;=",
+"emails": "&lt;i&gt;=<ol><li></li></ol>"
+},
+{
+"input": "<div><br/><ul><li>/>&lt;i&gt;",
+"default": "/&gt;&lt;i&gt;",
+"emails": "<br><ul><li>/&gt;&lt;i&gt;</li></ul>"
+},
+{
+"input": "&#0;</a>/>&#x3c;&apos;\"q\"",
+"default": "/&gt;&lt;'\"q\"",
+"emails": "/&gt;&lt;'\"q\""
+},
+{
+"input": "<b/><p><span style='a>b'>",
+"default": "",
+"emails": "<b></b><p></p>"
+},
+{
+"input": "<B><ul><li><span style='a>b'><ol><li>",
+"default": "",
+"emails": "<b></b><b></b><b></b>"
+},
+{
+"input": "😀<br/>",
+"default": "😀",
+"emails": "😀<br>"
+},
+{
+"input": "&#x3c;&#xD800;</li></ol><title>t</title>",
+"default": "&lt;t",
+"emails": "&lt;t"
+},
+{
+"input": "&#x3c;</\u0000<script>z</script><B></style>",
+"default": "&lt;",
+"emails": "&lt;<b></b>"
+},
+{
+"input": "</b>\n</a></b>",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "&amp;&&lt;&amp;lt;&apos;<",
+"default": "&amp;&amp;&lt;&amp;lt;'",
+"emails": "&amp;&amp;&lt;&amp;lt;'"
+},
+{
+"input": "&amp<textarea></i>​",
+"default": "&amp;amp​",
+"emails": "&amp;amp​"
+},
+{
+"input": "<script>z</script><i>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "&amp&#0;<",
+"default": "&amp;amp",
+"emails": "&amp;amp"
+},
+{
+"input": "<?php x ?><span style='a>b'>&amp&&apos;&&lt;",
+"default": "&lt;?php x ?&gt;&amp;amp&amp;'&amp;&lt;",
+"emails": "&lt;?php x ?&gt;&amp;amp&amp;'&amp;&lt;"
+},
+{
+"input": "<=<!-- c -->&&lt;",
+"default": "&lt;=&amp;&lt;",
+"emails": "&lt;=&amp;&lt;"
+},
+{
+"input": "<SCRIPT>q</Script >&#xD800;&#99999999;&#0;<b>&#0;",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "<!-- c --><SCRIPT>q</Script >5 < 6<?php x ?>￾",
+"default": "5 &lt; 6&lt;?php x ?&gt;",
+"emails": "5 &lt; 6&lt;?php x ?&gt;"
+},
+{
+"input": "</style><script>z</script><SCRIPT>q</Script >&amp&hellip;<a href=\"x\">",
+"default": "&amp;amp…",
+"emails": "&amp;amp…"
+},
+{
+"input": "5 < 6<div></a><?php x ?>b c",
+"default": "5 &lt; 6&lt;?php x ?&gt;b c",
+"emails": "5 &lt; 6&lt;?php x ?&gt;b c"
+},
+{
+"input": "<style>​&amp;&apos;< b><br/>",
+"default": "",
+"emails": ""
+},
+{
+"input": "é&#0;< b><ul><li>",
+"default": "é&lt; b&gt;",
+"emails": "é&lt; b&gt;<ul><li></li></ul>"
+},
+{
+"input": "<![CDATA[z]]><ol><li> ",
+"default": "z ",
+"emails": "z<ol><li> </li></ol>"
+},
+{
+"input": "b c<![CDATA[z]]><p><p>x & y​",
+"default": "b czx &amp; y​",
+"emails": "b cz<p></p><p>x &amp; y​</p>"
+},
+{
+"input": "&apos;&apos;<textarea><a b='>'>&#xD800;",
+"default": "''",
+"emails": "''"
+},
+{
+"input": "<script>z</script></style><title>t</title></p><a \"x>",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "<p>< b>",
+"default": "&lt; b&gt;",
+"emails": "<p>&lt; b&gt;</p>"
+},
+{
+"input": "&AMP;</style><B><a href=\"x\">",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;<b></b>"
+},
+{
+"input": "b c</&#0;\n<script>z</script>",
+"default": "b c\n",
+"emails": "b c\n"
+},
+{
+"input": "&amp😀",
+"default": "&amp;amp😀",
+"emails": "&amp;amp😀"
+},
+{
+"input": "</li></ol><SCRIPT>q</Script ><span style='a>b'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "a<![CDATA[z]]>&hellip;</p>&AMP;<div>",
+"default": "az…&amp;AMP;",
+"emails": "az…&amp;AMP;"
+},
+{
+"input": "</br>&#99999999;&#0;",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#128;</li></ol>\u0007",
+"default": "",
+"emails": ""
+},
+{
+"input": "b c<ol><li>&apos;",
+"default": "b c'",
+"emails": "b c<ol><li>'</li></ol>"
+},
+{
+"input": "\u0000<a \"x>&hellip;&#x3c;&amp;&apos;",
+"default": "…&lt;&amp;'",
+"emails": "…&lt;&amp;'"
+},
+{
+"input": "</li><li><b/>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "&AMP;</b>x & y</div><!-- c -->",
+"default": "&amp;AMP;x &amp; y",
+"emails": "&amp;AMP;x &amp; y"
+},
+{
+"input": "<ul><li><!-- c --><![CDATA[z]]>&#128;a</p>",
+"default": "za",
+"emails": "<ul><li>za</li></ul>"
+},
+{
+"input": "😀&&lt;&amp<ol><li>",
+"default": "😀&amp;&lt;&amp;amp",
+"emails": "😀&amp;&lt;&amp;amp<ol><li></li></ol>"
+},
+{
+"input": "</<span style='a>b'>&&lt;&lt</div>",
+"default": "&amp;&lt;&amp;lt",
+"emails": "&amp;&lt;&amp;lt"
+},
+{
+"input": "&#xD800;\u0000",
+"default": "",
+"emails": ""
+},
+{
+"input": "</br>\u0000",
+"default": "",
+"emails": ""
+},
+{
+"input": "&lt=<!DOCTYPE html>😀&&#xD800;",
+"default": "&amp;lt=😀&amp;",
+"emails": "&amp;lt=😀&amp;"
+},
+{
+"input": "<<i></li></ul>",
+"default": "&lt;",
+"emails": "&lt;<i></i>"
+},
+{
+"input": "<textarea>/><![CDATA[z]]></li><li><textarea>",
+"default": "/&gt;z",
+"emails": "/&gt;z"
+},
+{
+"input": "<ul><li>&amp;lt;<a \"x><ol><li>&lt;i&gt; ",
+"default": "&amp;lt;&lt;i&gt; ",
+"emails": "<ul><li>&amp;lt;<ol><li>&lt;i&gt; </li></ol></li></ul>"
+},
+{
+"input": "&euro;</&#0;",
+"default": "€",
+"emails": "€"
+},
+{
+"input": "<a href=\"x\">é<!DOCTYPE html><![CDATA[z]]>",
+"default": "éz",
+"emails": "éz"
+},
+{
+"input": "<textarea></li></ol>​ </li><li>&euro;",
+"default": "​ €",
+"emails": "​ €"
+},
+{
+"input": "<![CDATA[z]]></li><li><br/><ol><li>\u0000",
+"default": "z",
+"emails": "z<br><ol><li></li></ol>"
+},
+{
+"input": "&#0;<!-- c -->b c</li><li>",
+"default": "b c",
+"emails": "b c"
+},
+{
+"input": "=&amp​&&apos;<br>",
+"default": "=&amp;amp​&amp;'",
+"emails": "=&amp;amp​&amp;'<br>"
+},
+{
+"input": "</b c\n<i><a b='>'>&amp;lt;",
+"default": "&amp;lt;",
+"emails": "&amp;lt;"
+},
+{
+"input": "&&lt;<!-- c -->",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "</li></ol><div><?php x ?><ol><li>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;<ol><li></li></ol>"
+},
+{
+"input": "</i>&#xD800;<a b='>'>&amp￾",
+"default": "&amp;amp",
+"emails": "&amp;amp"
+},
+{
+"input": "/><b></a>\"q\"￾",
+"default": "/&gt;\"q\"",
+"emails": "/&gt;<b>\"q\"</b>"
+},
+{
+"input": "ab c</i>&hellip;<B>",
+"default": "ab c…",
+"emails": "ab c…<b></b>"
+},
+{
+"input": "&amp;<b><?php x ?>",
+"default": "&amp;&lt;?php x ?&gt;",
+"emails": "&amp;<b>&lt;?php x ?&gt;</b>"
+},
+{
+"input": "<i>\"q\"",
+"default": "\"q\"",
+"emails": "<i>\"q\"</i>"
+},
+{
+"input": "</br>\"q\"",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "<a \"x>😀​",
+"default": "😀​",
+"emails": "😀​"
+},
+{
+"input": "😀</div>",
+"default": "😀",
+"emails": "😀"
+},
+{
+"input": "&&lt\u0007<B>",
+"default": "&amp;&amp;lt",
+"emails": "&amp;&amp;lt<b></b>"
+},
+{
+"input": "5 < 6b c<div><a href=\"x\"><br>",
+"default": "5 &lt; 6b c",
+"emails": "5 &lt; 6b c<br>"
+},
+{
+"input": "😀<",
+"default": "😀",
+"emails": "😀"
+},
+{
+"input": "<B><!-- c --><?php x ?>&#128;</a><?php x ?>",
+"default": "&lt;?php x ?&gt;&lt;?php x ?&gt;",
+"emails": "<b>&lt;?php x ?&gt;&lt;?php x ?&gt;</b>"
+},
+{
+"input": "<b/>&hellip;",
+"default": "…",
+"emails": "<b></b>…"
+},
+{
+"input": "x & y&#0;<?php x ?>",
+"default": "x &amp; y&lt;?php x ?&gt;",
+"emails": "x &amp; y&lt;?php x ?&gt;"
+},
+{
+"input": "</style><a href=\"x\">",
+"default": "",
+"emails": ""
+},
+{
+"input": "&amp<B></i>b c",
+"default": "&amp;ampb c",
+"emails": "&amp;amp<b>b c</b>"
+},
+{
+"input": "&amp😀= \"q\"<b>",
+"default": "&amp;amp😀= \"q\"",
+"emails": "&amp;amp😀= \"q\"<b></b>"
+},
+{
+"input": "/><!DOCTYPE html>&<![CDATA[z]]><script>z</script><b/>",
+"default": "/&gt;&amp;z",
+"emails": "/&gt;&amp;z<b></b>"
+},
+{
+"input": "</li></ul><textarea>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&hellip;</p>&lt;i&gt;",
+"default": "…&lt;i&gt;",
+"emails": "…&lt;i&gt;"
+},
+{
+"input": "<br/>&lt<b/>&euro;</style></span>",
+"default": "&amp;lt€",
+"emails": "<br>&amp;lt<b></b>€"
+},
+{
+"input": "a😀",
+"default": "a😀",
+"emails": "a😀"
+},
+{
+"input": " </p></span><ul><li>",
+"default": " ",
+"emails": " <ul><li></li></ul>"
+},
+{
+"input": "< b>\u0007<&#xD800;",
+"default": "&lt; b&gt;&lt;",
+"emails": "&lt; b&gt;&lt;"
+},
+{
+"input": "</li></ul>&euro;/><i><b/>",
+"default": "€/&gt;",
+"emails": "€/&gt;<i><b></b></i>"
+},
+{
+"input": "</li></ol></li><li> <style>",
+"default": " ",
+"emails": " "
+},
+{
+"input": " <b/><&lt",
+"default": " &lt;&amp;lt",
+"emails": " <b></b>&lt;&amp;lt"
+},
+{
+"input": "<!-- c -->&#128;</style><br/><a href=\"x\">",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "&lt;i&gt;<br>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;<br>"
+},
+{
+"input": "<title>t</title><!-- c --></",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "<ol><li><script>z</script>",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "</li></ul><br/>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "</li><li></div></br><!DOCTYPE html>",
+"default": "",
+"emails": ""
+},
+{
+"input": "￾&AMP;</span>",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "</i></br>&apos;&#99999999;😀",
+"default": "'😀",
+"emails": "'😀"
+},
+{
+"input": "<script>z</script></span>&#xD800;​</li></ol>\"q\"",
+"default": "​\"q\"",
+"emails": "​\"q\""
+},
+{
+"input": "&hellip;&amp&hellip;",
+"default": "…&amp;amp…",
+"emails": "…&amp;amp…"
+},
+{
+"input": "/></li></ul><b/>\u0000<B>",
+"default": "/&gt;",
+"emails": "/&gt;<b></b><b></b>"
+},
+{
+"input": "<a href=\"x\"><?php x ?><span style='a>b'>5 < 6<SCRIPT>q</Script >",
+"default": "&lt;?php x ?&gt;5 &lt; 6",
+"emails": "&lt;?php x ?&gt;5 &lt; 6"
+},
+{
+"input": "</div>&#128;</li></ul>",
+"default": "",
+"emails": ""
+},
+{
+"input": "x & y<!-- c --><p>&#128;&#xD800;",
+"default": "x &amp; y",
+"emails": "x &amp; y<p></p>"
+},
+{
+"input": "=<br>",
+"default": "=",
+"emails": "=<br>"
+},
+{
+"input": "<![CDATA[z]]></style><ul><li><p></p>",
+"default": "z",
+"emails": "z<ul><li><p></p></li></ul>"
+},
+{
+"input": "&#99999999;<a href=\"x\"></br>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<!-- c --><![CDATA[z]]>/>&euro;&amp",
+"default": "z/&gt;€&amp;amp",
+"emails": "z/&gt;€&amp;amp"
+},
+{
+"input": "&amp;lt;&amp<a b='>'><br/>",
+"default": "&amp;lt;&amp;amp",
+"emails": "&amp;lt;&amp;amp<br>"
+},
+{
+"input": "&apos;<a b='>'></li></ol>&hellip;",
+"default": "'…",
+"emails": "'…"
+},
+{
+"input": "</p></b>&#99999999;<a \"x>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<!DOCTYPE html>x & y<a b='>'></div>5 < 6",
+"default": "x &amp; y5 &lt; 6",
+"emails": "x &amp; y5 &lt; 6"
+},
+{
+"input": "<div>b c<![CDATA[z]]>",
+"default": "b cz",
+"emails": "b cz"
+},
+{
+"input": "😀<a \"x></li></ul><div>&lt&lt;i&gt;",
+"default": "😀&amp;lt&lt;i&gt;",
+"emails": "😀&amp;lt&lt;i&gt;"
+},
+{
+"input": " <script>z</script><![CDATA[z]]>&&lt;",
+"default": " z&amp;&lt;",
+"emails": " z&amp;&lt;"
+},
+{
+"input": "​&amp;",
+"default": "​&amp;",
+"emails": "​&amp;"
+},
+{
+"input": "&hellip;&&lt;\u0007",
+"default": "…&amp;&lt;",
+"emails": "…&amp;&lt;"
+},
+{
+"input": "<&hellip;\"q\"<SCRIPT>q</Script ><i>",
+"default": "&lt;…\"q\"",
+"emails": "&lt;…\"q\"<i></i>"
+},
+{
+"input": "&amp;lt;&amp;lt;</<textarea></li><li><textarea>",
+"default": "&amp;lt;&amp;lt;",
+"emails": "&amp;lt;&amp;lt;"
+},
+{
+"input": "&lt;i&gt;<textarea>/>",
+"default": "&lt;i&gt;/&gt;",
+"emails": "&lt;i&gt;/&gt;"
+},
+{
+"input": "&#x3c;&hellip;<textarea>&#x3c;=\u0007",
+"default": "&lt;…&lt;=",
+"emails": "&lt;…&lt;="
+},
+{
+"input": "😀&&lt;&lt<br></",
+"default": "😀&amp;&lt;&amp;lt",
+"emails": "😀&amp;&lt;&amp;lt<br>"
+},
+{
+"input": "</div><!DOCTYPE html>< b>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "<br>&lt&#xD800;<B>",
+"default": "&amp;lt",
+"emails": "<br>&amp;lt<b></b>"
+},
+{
+"input": "</li></ul>a</i><",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "&#x3c;</b>",
+"default": "&lt;",
+"emails": "&lt;"
+},
+{
+"input": "<textarea></b></p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<span style='a>b'>a&amp;",
+"default": "a&amp;",
+"emails": "a&amp;"
+},
+{
+"input": "<span style='a>b'><b/>\"q\"",
+"default": "\"q\"",
+"emails": "<b></b>\"q\""
+},
+{
+"input": "</é",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "=&euro;​</b>",
+"default": "=€​",
+"emails": "=€​"
+},
+{
+"input": "<div>< b><",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "</li></ol>x & y",
+"default": "x &amp; y",
+"emails": "x &amp; y"
+},
+{
+"input": "</a>&#0;<?php x ?><style>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;"
+},
+{
+"input": "é/><style><ol><li>/>",
+"default": "é/&gt;",
+"emails": "é/&gt;"
+},
+{
+"input": "<script>z</script>￾<a href=\"x\">&#x3c;&hellip;",
+"default": "&lt;…",
+"emails": "&lt;…"
+},
+{
+"input": "\u0000<span style='a>b'>&apos;</",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "<ol><li></b>&#x3c; &#xD800;",
+"default": "&lt; ",
+"emails": "<ol><li>&lt; </li></ol>"
+},
+{
+"input": "<!-- c -->​/>&lt",
+"default": "​/&gt;&amp;lt",
+"emails": "​/&gt;&amp;lt"
+},
+{
+"input": "&AMP;<div><div>&&lt;<br>\"q\"",
+"default": "&amp;AMP;&amp;&lt;\"q\"",
+"emails": "&amp;AMP;&amp;&lt;<br>\"q\""
+},
+{
+"input": "￾<!-- c -->&#99999999;b c<ol><li>",
+"default": "b c",
+"emails": "b c<ol><li></li></ol>"
+},
+{
+"input": "&lt<a b='>'><ol><li>",
+"default": "&amp;lt",
+"emails": "&amp;lt<ol><li></li></ol>"
+},
+{
+"input": "\u0000<div><br>&#xD800;<br>&#128;",
+"default": "",
+"emails": "<br><br>"
+},
+{
+"input": "</span>😀&#xD800;<div>\u0007&&lt;",
+"default": "😀&amp;&lt;",
+"emails": "😀&amp;&lt;"
+},
+{
+"input": "<a b='>'><style><i>&#128;\"q\"",
+"default": "",
+"emails": ""
+},
+{
+"input": "</<script>z</script>&&lt;<ol><li></i>",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;<ol><li></li></ol>"
+},
+{
+"input": "</i>\u0007&lt</b>😀",
+"default": "&amp;lt😀",
+"emails": "&amp;lt😀"
+},
+{
+"input": "&#0;<script>z</script>=</li></ol>",
+"default": "=",
+"emails": "="
+},
+{
+"input": "<a \"x></br><br/></style>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "&amp;&#128;<span style='a>b'>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "&#xD800;<br><div>a</div></li><li>",
+"default": "a",
+"emails": "<br>a"
+},
+{
+"input": "&amp\"q\"<style>",
+"default": "&amp;amp\"q\"",
+"emails": "&amp;amp\"q\""
+},
+{
+"input": "<style>x & y<textarea><title>t</title>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</b c&#0;<title>t</title><i>&#0;",
+"default": "t",
+"emails": "t<i></i>"
+},
+{
+"input": "<br></a><i>",
+"default": "",
+"emails": "<br><i></i>"
+},
+{
+"input": "/>a<</a>",
+"default": "/&gt;a&lt;",
+"emails": "/&gt;a&lt;"
+},
+{
+"input": "&AMP;&</li></ul>",
+"default": "&amp;AMP;&amp;",
+"emails": "&amp;AMP;&amp;"
+},
+{
+"input": "</li></ol>\"q\"</a>",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "&amp&&lt;",
+"default": "&amp;amp&amp;&lt;",
+"emails": "&amp;amp&amp;&lt;"
+},
+{
+"input": "&euro;\u0007&amp;lt;",
+"default": "€&amp;lt;",
+"emails": "€&amp;lt;"
+},
+{
+"input": "<p>&&hellip;",
+"default": "&amp;…",
+"emails": "<p>&amp;…</p>"
+},
+{
+"input": " <p><br>",
+"default": " ",
+"emails": " <p><br></p>"
+},
+{
+"input": "<div>&#x3c;</i>😀​",
+"default": "&lt;😀​",
+"emails": "&lt;😀​"
+},
+{
+"input": "é😀&&lt;😀",
+"default": "é😀&amp;&lt;😀",
+"emails": "é😀&amp;&lt;😀"
+},
+{
+"input": "</a></li></ul>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#0;&amp;<p></div><div>",
+"default": "&amp;",
+"emails": "&amp;<p></p>"
+},
+{
+"input": "&#0;/>b c",
+"default": "/&gt;b c",
+"emails": "/&gt;b c"
+},
+{
+"input": "<br/></br>\u0007",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "\u0007</a>&apos;",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "é<ol><li></p>=",
+"default": "é=",
+"emails": "é<ol><li>=</li></ol>"
+},
+{
+"input": "<script>z</script><textarea></li></ul>😀",
+"default": "😀",
+"emails": "😀"
+},
+{
+"input": "&AMP;&hellip;&amp;lt;<B>",
+"default": "&amp;AMP;…&amp;lt;",
+"emails": "&amp;AMP;…&amp;lt;<b></b>"
+},
+{
+"input": "<a \"x>&amp;lt;",
+"default": "&amp;lt;",
+"emails": "&amp;lt;"
+},
+{
+"input": "<!DOCTYPE html>&euro;&lt;i&gt;b c&#xD800;",
+"default": "€&lt;i&gt;b c",
+"emails": "€&lt;i&gt;b c"
+},
+{
+"input": "=&#99999999;&#xD800;",
+"default": "=",
+"emails": "="
+},
+{
+"input": "<br>\u0000",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "<div><",
+"default": "",
+"emails": ""
+},
+{
+"input": "<textarea><!-- c -->&AMP;\u0007",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "<ol><li>&lt</b>&#128;\n</li></ol>",
+"default": "&amp;lt\n",
+"emails": "<ol><li>&amp;lt\n</li></ol>"
+},
+{
+"input": "<B></style><title>t</title>",
+"default": "t",
+"emails": "<b>t</b>"
+},
+{
+"input": "<ol><li><br/>&#128;",
+"default": "",
+"emails": "<ol><li><br></li></ol>"
+},
+{
+"input": "</a>&amp;</div>&#x3c;",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "&AMP;<textarea></p>&hellip;&<p>",
+"default": "&amp;AMP;…&amp;",
+"emails": "&amp;AMP;…&amp;<p></p>"
+},
+{
+"input": "</style>&lt;i&gt;&&lt;</span> ",
+"default": "&lt;i&gt;&amp;&lt; ",
+"emails": "&lt;i&gt;&amp;&lt; "
+},
+{
+"input": "<!DOCTYPE html></div></div><a \"x></b>",
+"default": "",
+"emails": ""
+},
+{
+"input": "< b>&euro;<a \"x><ul><li>",
+"default": "&lt; b&gt;€",
+"emails": "&lt; b&gt;€<ul><li></li></ul>"
+},
+{
+"input": "\"q\"</li></ol>&#xD800;",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "</i>&#128;<a b='>'></li></ol>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<br>< b>",
+"default": "&lt; b&gt;",
+"emails": "<br>&lt; b&gt;"
+},
+{
+"input": "\n<p><textarea>",
+"default": "\n",
+"emails": "\n<p></p>"
+},
+{
+"input": "￾<<br>",
+"default": "&lt;",
+"emails": "&lt;<br>"
+},
+{
+"input": "<style>😀<b/>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&AMP;<a \"x>&ampé",
+"default": "&amp;AMP;&amp;ampé",
+"emails": "&amp;AMP;&amp;ampé"
+},
+{
+"input": "a​￾&#x3c;",
+"default": "a​&lt;",
+"emails": "a​&lt;"
+},
+{
+"input": "</div>\u0007</a>&amp￾<p>",
+"default": "&amp;amp",
+"emails": "&amp;amp<p></p>"
+},
+{
+"input": "​ &amp;lt;<< b>",
+"default": "​ &amp;lt;&lt;&lt; b&gt;",
+"emails": "​ &amp;lt;&lt;&lt; b&gt;"
+},
+{
+"input": "&euro;</div>",
+"default": "€",
+"emails": "€"
+},
+{
+"input": "&&lt;&#99999999;",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "<div>a<!DOCTYPE html>&",
+"default": "a&amp;",
+"emails": "a&amp;"
+},
+{
+"input": "\u0000<style>&AMP;<B>&#99999999;",
+"default": "",
+"emails": ""
+},
+{
+"input": "</i>&amp &#x3c;<br><B>",
+"default": "&amp;amp &lt;",
+"emails": "&amp;amp &lt;<br><b></b>"
+},
+{
+"input": "&amp<br/><div></li><li>&#xD800;</",
+"default": "&amp;amp",
+"emails": "&amp;amp<br>"
+},
+{
+"input": "</div><style><p></style>​",
+"default": "​",
+"emails": "​"
+},
+{
+"input": "<![CDATA[z]]>é<br>&#99999999;<script>z</script>&#xD800;",
+"default": "zé",
+"emails": "zé<br>"
+},
+{
+"input": "&apos;<!DOCTYPE html><!-- c -->&amp;",
+"default": "'&amp;",
+"emails": "'&amp;"
+},
+{
+"input": "</li></ul>😀&amp5 < 6<!-- c -->",
+"default": "😀&amp;amp5 &lt; 6",
+"emails": "😀&amp;amp5 &lt; 6"
+},
+{
+"input": "a</li></ul> &amp;",
+"default": "a &amp;",
+"emails": "a &amp;"
+},
+{
+"input": "&#128;< b>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "\u0007</div>=<br>",
+"default": "=",
+"emails": "=<br>"
+},
+{
+"input": "x & y&AMP;\u0007</li></ul><b>",
+"default": "x &amp; y&amp;AMP;",
+"emails": "x &amp; y&amp;AMP;<b></b>"
+},
+{
+"input": "&amp&#0;",
+"default": "&amp;amp",
+"emails": "&amp;amp"
+},
+{
+"input": "​<!-- c --></li></ul></b><ol><li>",
+"default": "​",
+"emails": "​<ol><li></li></ol>"
+},
+{
+"input": "&&lt;</li></ul>",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "<title>t</title>&#128;&amp;lt;<a href=\"x\"><ul><li>",
+"default": "t&amp;lt;",
+"emails": "t&amp;lt;<ul><li></li></ul>"
+},
+{
+"input": "\"q\"</div>\u0007<textarea>&#x3c;",
+"default": "\"q\"&lt;",
+"emails": "\"q\"&lt;"
+},
+{
+"input": "&</div>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "&AMP;5 < 6<script>z</script><a b='>'><style><a href=\"x\">",
+"default": "&amp;AMP;5 &lt; 6",
+"emails": "&amp;AMP;5 &lt; 6"
+},
+{
+"input": "</i><",
+"default": "",
+"emails": ""
+},
+{
+"input": "</li><li>&<!-- c -->",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "<a href=\"x\"></a><SCRIPT>q</Script >&#128;",
+"default": "",
+"emails": ""
+},
+{
+"input": "\n=",
+"default": "\n=",
+"emails": "\n="
+},
+{
+"input": "<br/>&#xD800;<!-- c --></div>&apos;",
+"default": "'",
+"emails": "<br>'"
+},
+{
+"input": "</i></b>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<!DOCTYPE html>&#0;</i></b>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&AMP;<b/><B> <ol><li>",
+"default": "&amp;AMP; ",
+"emails": "&amp;AMP;<b></b><b> </b><b></b>"
+},
+{
+"input": "</i>5 < 6\u0007&amp;lt;",
+"default": "5 &lt; 6&amp;lt;",
+"emails": "5 &lt; 6&amp;lt;"
+},
+{
+"input": "<ul><li><br></li><li>",
+"default": "",
+"emails": "<ul><li><br></li><li></li></ul>"
+},
+{
+"input": "</b>😀&euro;<i>",
+"default": "😀€",
+"emails": "😀€<i></i>"
+},
+{
+"input": " </p></b>😀<span style='a>b'>&amp;lt;",
+"default": " 😀&amp;lt;",
+"emails": " 😀&amp;lt;"
+},
+{
+"input": "\u0007<p>&amp;",
+"default": "&amp;",
+"emails": "<p>&amp;</p>"
+},
+{
+"input": "<SCRIPT>q</Script ><a href=\"x\">=",
+"default": "=",
+"emails": "="
+},
+{
+"input": "<b><textarea>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "</span>&#xD800;<a b='>'><div>&#128;&&lt;",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "<b/><script>z</script></li></ol>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "\n<a href=\"x\">",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "a&amp<i>a&&amp;",
+"default": "a&amp;ampa&amp;&amp;",
+"emails": "a&amp;amp<i>a&amp;&amp;</i>"
+},
+{
+"input": "&<br></br>&apos;</i><script>z</script>",
+"default": "&amp;'",
+"emails": "&amp;<br>'"
+},
+{
+"input": "&lt;i&gt;&amp<ol><li><b/>",
+"default": "&lt;i&gt;&amp;amp",
+"emails": "&lt;i&gt;&amp;amp<ol><li><b></b></li></ol>"
+},
+{
+"input": "&euro;\n&AMP;😀<![CDATA[z]]>&#0;",
+"default": "€\n&amp;AMP;😀z",
+"emails": "€\n&amp;AMP;😀z"
+},
+{
+"input": "<textarea>\u0000<br/>< b>😀\"q\"",
+"default": "&lt; b&gt;😀\"q\"",
+"emails": "<br>&lt; b&gt;😀\"q\""
+},
+{
+"input": "&#0;&amp;lt;</a><script>z</script>😀",
+"default": "&amp;lt;😀",
+"emails": "&amp;lt;😀"
+},
+{
+"input": "</div><ul><li></span> &#128;😀",
+"default": " 😀",
+"emails": "<ul><li> 😀</li></ul>"
+},
+{
+"input": "a<?php x ?>&euro;",
+"default": "a&lt;?php x ?&gt;€",
+"emails": "a&lt;?php x ?&gt;€"
+},
+{
+"input": "</span></p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<!DOCTYPE html>​</span>",
+"default": "​",
+"emails": "​"
+},
+{
+"input": "&#0;</style><a b='>'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</a>&AMP;&#xD800;&#x3c;😀\u0007",
+"default": "&amp;AMP;&lt;😀",
+"emails": "&amp;AMP;&lt;😀"
+},
+{
+"input": "<a href=\"x\">&&apos;",
+"default": "&amp;'",
+"emails": "&amp;'"
+},
+{
+"input": "<br/><![CDATA[z]]><?php x ?>",
+"default": "z&lt;?php x ?&gt;",
+"emails": "<br>z&lt;?php x ?&gt;"
+},
+{
+"input": "<a href=\"x\"></i></div>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</span>\u0007<style>​</style>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<i>￾</i>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "<!-- c --><span style='a>b'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<SCRIPT>q</Script ></b>&#xD800;",
+"default": "",
+"emails": ""
+},
+{
+"input": "&<a href=\"x\">",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "<!-- c --><b/></li><li>😀",
+"default": "😀",
+"emails": "<b></b>😀"
+},
+{
+"input": "<p>￾&hellip;",
+"default": "…",
+"emails": "<p>…</p>"
+},
+{
+"input": "&apos;<p>",
+"default": "'",
+"emails": "'<p></p>"
+},
+{
+"input": "\"q\"😀</br><style>",
+"default": "\"q\"😀",
+"emails": "\"q\"😀"
+},
+{
+"input": "&#128;<i><!-- c -->",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "<i>&AMP;</a>=",
+"default": "&amp;AMP;=",
+"emails": "<i>&amp;AMP;=</i>"
+},
+{
+"input": "<b/><a \"x><title>t</title>￾",
+"default": "t",
+"emails": "<b></b>t"
+},
+{
+"input": "<b/>a<script>z</script>",
+"default": "a",
+"emails": "<b></b>a"
+},
+{
+"input": "<i></style>&&lt;<br>&amp;lt;",
+"default": "&amp;&lt;&amp;lt;",
+"emails": "<i>&amp;&lt;<br>&amp;lt;</i>"
+},
+{
+"input": "&euro;<![CDATA[z]]>&lt",
+"default": "€z&amp;lt",
+"emails": "€z&amp;lt"
+},
+{
+"input": "<SCRIPT>q</Script ></b>\u0007\u0000",
+"default": "",
+"emails": ""
+},
+{
+"input": "<div>&#99999999;\n<SCRIPT>q</Script ></div><a b='>'>",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "​<a \"x><ul><li>&amp;lt;",
+"default": "​&amp;lt;",
+"emails": "​<ul><li>&amp;lt;</li></ul>"
+},
+{
+"input": "￾&#x3c;<br/></li></ul><?php x ?>",
+"default": "&lt;&lt;?php x ?&gt;",
+"emails": "&lt;<br>&lt;?php x ?&gt;"
+},
+{
+"input": "&AMP;<title>t</title></li></ul>😀",
+"default": "&amp;AMP;t😀",
+"emails": "&amp;AMP;t😀"
+},
+{
+"input": "<p></span>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "&#xD800;</div>&<a \"x>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "<i><textarea>&<title>t</title><i>&AMP;",
+"default": "&amp;t&amp;AMP;",
+"emails": "<i>&amp;t<i>&amp;AMP;</i></i>"
+},
+{
+"input": "&#99999999;😀",
+"default": "😀",
+"emails": "😀"
+},
+{
+"input": "</p><b><style>￾</i>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "&#128;<a href=\"x\">&amp;lt;<![CDATA[z]]>",
+"default": "&amp;lt;z",
+"emails": "&amp;lt;z"
+},
+{
+"input": "</p>\u0000&lt&amp;",
+"default": "&amp;lt&amp;",
+"emails": "&amp;lt&amp;"
+},
+{
+"input": "a</li></ol>&#128;￾</a><b>",
+"default": "a",
+"emails": "a<b></b>"
+},
+{
+"input": "/></li><li><ul><li></a><title>t</title>",
+"default": "/&gt;t",
+"emails": "/&gt;<ul><li>t</li></ul>"
+},
+{
+"input": "</span></p>\u0007&amp;",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "\u0000&ampb c",
+"default": "&amp;ampb c",
+"emails": "&amp;ampb c"
+},
+{
+"input": "￾</p>​</p>",
+"default": "​",
+"emails": "​"
+},
+{
+"input": "​<br></li><li>\u0007",
+"default": "​",
+"emails": "​<br>"
+},
+{
+"input": "&amp;lt;&apos;",
+"default": "&amp;lt;'",
+"emails": "&amp;lt;'"
+},
+{
+"input": "\"q\"&#xD800;",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "&#x3c;</li></ol>",
+"default": "&lt;",
+"emails": "&lt;"
+},
+{
+"input": "😀<!DOCTYPE html><title>t</title><?php x ?>&&lt;\u0007",
+"default": "😀t&lt;?php x ?&gt;&amp;&lt;",
+"emails": "😀t&lt;?php x ?&gt;&amp;&lt;"
+},
+{
+"input": "</a><?php x ?>&#x3c;<style>",
+"default": "&lt;?php x ?&gt;&lt;",
+"emails": "&lt;?php x ?&gt;&lt;"
+},
+{
+"input": "</&#128;",
+"default": "",
+"emails": ""
+},
+{
+"input": " x & y<i><a \"x>",
+"default": " x &amp; y",
+"emails": " x &amp; y<i></i>"
+},
+{
+"input": "</li></ul>&#xD800;",
+"default": "",
+"emails": ""
+},
+{
+"input": "\"q\"&lt</b><a href=\"x\">",
+"default": "\"q\"&amp;lt",
+"emails": "\"q\"&amp;lt"
+},
+{
+"input": "<SCRIPT>q</Script >​​&#99999999;</",
+"default": "​​",
+"emails": "​​"
+},
+{
+"input": "&amp<B>\u0007é",
+"default": "&amp;ampé",
+"emails": "&amp;amp<b>é</b>"
+},
+{
+"input": "&amp</span></&apos;<b>",
+"default": "&amp;amp'",
+"emails": "&amp;amp'<b></b>"
+},
+{
+"input": "&&#0;&amp",
+"default": "&amp;&amp;amp",
+"emails": "&amp;&amp;amp"
+},
+{
+"input": "\"q\"&#99999999;",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "\n</li></ol>",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "&amp;lt;/></&amp&#99999999;<span style='a>b'>",
+"default": "&amp;lt;/&gt;&amp;amp",
+"emails": "&amp;lt;/&gt;&amp;amp"
+},
+{
+"input": "</a></p>b c</",
+"default": "b c",
+"emails": "b c"
+},
+{
+"input": "<br><style><SCRIPT>q</Script ><a \"x>&lt",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "</li><li>&&lt;<ul><li>",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;<ul><li></li></ul>"
+},
+{
+"input": "</p></br>\u0007<span style='a>b'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<ul><li></p>5 < 6<style>",
+"default": "5 &lt; 6",
+"emails": "<ul><li>5 &lt; 6</li></ul>"
+},
+{
+"input": "5 < 6&#x3c;&<a \"x>",
+"default": "5 &lt; 6&lt;&amp;",
+"emails": "5 &lt; 6&lt;&amp;"
+},
+{
+"input": "<ol><li>/>",
+"default": "/&gt;",
+"emails": "<ol><li>/&gt;</li></ol>"
+},
+{
+"input": "&AMP;x & y&amp;lt;<style>",
+"default": "&amp;AMP;x &amp; y&amp;lt;",
+"emails": "&amp;AMP;x &amp; y&amp;lt;"
+},
+{
+"input": "<!DOCTYPE html>b c</li><li>\"q\"",
+"default": "b c\"q\"",
+"emails": "b c\"q\""
+},
+{
+"input": "<textarea>😀a&apos;",
+"default": "😀a'",
+"emails": "😀a'"
+},
+{
+"input": "</style>&amp;😀</p><span style='a>b'>é",
+"default": "&amp;😀é",
+"emails": "&amp;😀é"
+},
+{
+"input": "<ul><li><script>z</script><br/>",
+"default": "",
+"emails": "<ul><li><br></li></ul>"
+},
+{
+"input": "&apos;<script>z</script></p>😀</style>",
+"default": "'😀",
+"emails": "'😀"
+},
+{
+"input": "<br></li><li><a \"x>< b></li><li>",
+"default": "&lt; b&gt;",
+"emails": "<br>&lt; b&gt;"
+},
+{
+"input": "&#x3c;</div></div>",
+"default": "&lt;",
+"emails": "&lt;"
+},
+{
+"input": "😀<?php x ?>< b><i>",
+"default": "😀&lt;?php x ?&gt;&lt; b&gt;",
+"emails": "😀&lt;?php x ?&gt;&lt; b&gt;<i></i>"
+},
+{
+"input": "5 < 6</a>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "<ul><li>&amp<B><span style='a>b'></i>&amp;lt;",
+"default": "&amp;amp&amp;lt;",
+"emails": "<ul><li>&amp;amp<b>&amp;lt;</b></li></ul>"
+},
+{
+"input": "<ul><li>​<div>\n=<a \"x>",
+"default": "​\n=",
+"emails": "<ul><li>​\n=</li></ul>"
+},
+{
+"input": "</b>&lt;i&gt;\u0007</p>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "</a><!-- c -->x & y<a b='>'>&lt<i>",
+"default": "x &amp; y&amp;lt",
+"emails": "x &amp; y&amp;lt<i></i>"
+},
+{
+"input": "&lt;i&gt;<ul><li>&#128;",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;<ul><li></li></ul>"
+},
+{
+"input": "<?php x ?>😀<textarea>&hellip;&#0;&euro;",
+"default": "&lt;?php x ?&gt;😀…€",
+"emails": "&lt;?php x ?&gt;😀…€"
+},
+{
+"input": "<!DOCTYPE html>&#99999999;</span></style>&apos;",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "&#xD800;</span>&#x3c;=",
+"default": "&lt;=",
+"emails": "&lt;="
+},
+{
+"input": "😀</p>",
+"default": "😀",
+"emails": "😀"
+},
+{
+"input": "\u0000&&lt&amp;lt;",
+"default": "&amp;&amp;lt&amp;lt;",
+"emails": "&amp;&amp;lt&amp;lt;"
+},
+{
+"input": "</li><li><p>&#128;",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "<br><script>z</script>&lt<![CDATA[z]]>￾<a href=\"x\">",
+"default": "&amp;ltz",
+"emails": "<br>&amp;ltz"
+},
+{
+"input": "<b/>\n< b>",
+"default": "\n&lt; b&gt;",
+"emails": "<b></b>\n&lt; b&gt;"
+},
+{
+"input": " </&amp;lt;&amp;",
+"default": " &amp;lt;&amp;",
+"emails": " &amp;lt;&amp;"
+},
+{
+"input": "&&lt;</b><style>\n",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "</b></p>\u0000<ul><li>b c<SCRIPT>q</Script >",
+"default": "b c",
+"emails": "<ul><li>b c</li></ul>"
+},
+{
+"input": "&lt&#99999999;<a \"x><span style='a>b'><SCRIPT>q</Script >",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "<![CDATA[z]]></li></ol></p>",
+"default": "z",
+"emails": "z"
+},
+{
+"input": "</b><i>b c5 < 6 <?php x ?>",
+"default": "b c5 &lt; 6 &lt;?php x ?&gt;",
+"emails": "<i>b c5 &lt; 6 &lt;?php x ?&gt;</i>"
+},
+{
+"input": "&apos;😀</b>&#0;<SCRIPT>q</Script >&hellip;",
+"default": "'😀…",
+"emails": "'😀…"
+},
+{
+"input": "\u0007</a><br> \"q\"",
+"default": " \"q\"",
+"emails": "<br> \"q\""
+},
+{
+"input": "</b>< b>&#0;</li></ul>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "<span style='a>b'>é\"q\"<\u0000",
+"default": "é\"q\"",
+"emails": "é\"q\""
+},
+{
+"input": "< b><b></li></ul><a b='>'>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;<b></b>"
+},
+{
+"input": "&#99999999;\u0007</style>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<a href=\"x\"><B><ol><li>&amp;lt;&AMP;",
+"default": "&amp;lt;&amp;AMP;",
+"emails": "<b></b><b>&amp;lt;&amp;AMP;</b>"
+},
+{
+"input": "</p>&AMP;</br></li><li><!-- c -->",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "</style><span style='a>b'><a \"x><br/>&AMP;< b>",
+"default": "&amp;AMP;&lt; b&gt;",
+"emails": "<br>&amp;AMP;&lt; b&gt;"
+},
+{
+"input": "&#x3c;<B>",
+"default": "&lt;",
+"emails": "&lt;<b></b>"
+},
+{
+"input": "<p>​</style>",
+"default": "​",
+"emails": "<p>​</p>"
+},
+{
+"input": "&#0;<div>&#0;",
+"default": "",
+"emails": ""
+},
+{
+"input": "<ul><li>=&AMP;",
+"default": "=&amp;AMP;",
+"emails": "<ul><li>=&amp;AMP;</li></ul>"
+},
+{
+"input": "</div><a b='>'>&<!-- c -->&#0;<span style='a>b'>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "b c&#99999999;<p>\n<title>t</title>&apos;",
+"default": "b c\nt'",
+"emails": "b c<p>\n</p>t'"
+},
+{
+"input": "<br></style><br>\n",
+"default": "\n",
+"emails": "<br><br>\n"
+},
+{
+"input": "&apos;</i>&#128;<b/>",
+"default": "'",
+"emails": "'<b></b>"
+},
+{
+"input": "</b>&lt;i&gt;</a>b c< b></span>",
+"default": "&lt;i&gt;b c&lt; b&gt;",
+"emails": "&lt;i&gt;b c&lt; b&gt;"
+},
+{
+"input": "</</b>&#128;</div><br>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": " &amp;lt;",
+"default": " &amp;lt;",
+"emails": " &amp;lt;"
+},
+{
+"input": "&euro;</li></ol>😀&lt;i&gt;",
+"default": "€😀&lt;i&gt;",
+"emails": "€😀&lt;i&gt;"
+},
+{
+"input": "​\n<p>&euro;&lt;i&gt;",
+"default": "​\n€&lt;i&gt;",
+"emails": "​\n<p>€&lt;i&gt;</p>"
+},
+{
+"input": "\u0000&euro;<!DOCTYPE html></a>",
+"default": "€",
+"emails": "€"
+},
+{
+"input": "x & y </li></ul>é</div>",
+"default": "x &amp; y é",
+"emails": "x &amp; y é"
+},
+{
+"input": "&#99999999;&amp;lt;x & y&&lt;",
+"default": "&amp;lt;x &amp; y&amp;&lt;",
+"emails": "&amp;lt;x &amp; y&amp;&lt;"
+},
+{
+"input": "<p><b>=",
+"default": "=",
+"emails": "<p><b>=</b></p>"
+},
+{
+"input": "</span><&#x3c;/>",
+"default": "&lt;&lt;/&gt;",
+"emails": "&lt;&lt;/&gt;"
+},
+{
+"input": "</style></li></ul><br/>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "&amp;b c<B></b>",
+"default": "&amp;b c",
+"emails": "&amp;b c<b></b>"
+},
+{
+"input": "</li><li><a \"x>&#xD800;",
+"default": "",
+"emails": ""
+},
+{
+"input": "x & y\n< b></li></ol><ol><li>",
+"default": "x &amp; y\n&lt; b&gt;",
+"emails": "x &amp; y\n&lt; b&gt;<ol><li></li></ol>"
+},
+{
+"input": "é<textarea>5 < 6",
+"default": "é5 &lt; 6",
+"emails": "é5 &lt; 6"
+},
+{
+"input": "&#128;</br>&#xD800;<&lt;i&gt;",
+"default": "&lt;&lt;i&gt;",
+"emails": "&lt;&lt;i&gt;"
+},
+{
+"input": "&lt<style></div>",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "</span><b>😀​",
+"default": "😀​",
+"emails": "<b>😀​</b>"
+},
+{
+"input": "</b>&lt;i&gt;<",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "5 < 6&#128;￾</style></span>",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "<!DOCTYPE html></p>&amp;",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "/>&&#128;a&hellip;",
+"default": "/&gt;&amp;a…",
+"emails": "/&gt;&amp;a…"
+},
+{
+"input": "&<script>z</script><br/>",
+"default": "&amp;",
+"emails": "&amp;<br>"
+},
+{
+"input": "<i>&#0;<a \"x>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "<i><span style='a>b'></li></ul><</p>",
+"default": "&lt;",
+"emails": "<i>&lt;</i>"
+},
+{
+"input": "&lt<br>&#xD800; ",
+"default": "&amp;lt ",
+"emails": "&amp;lt<br> "
+},
+{
+"input": "/>😀</span><B>",
+"default": "/&gt;😀",
+"emails": "/&gt;😀<b></b>"
+},
+{
+"input": "&lt;i&gt;</li></ul>\u0007&#0;​<span style='a>b'>",
+"default": "&lt;i&gt;​",
+"emails": "&lt;i&gt;​"
+},
+{
+"input": "</li><li>&euro;",
+"default": "€",
+"emails": "€"
+},
+{
+"input": "<div>&AMP;\u0000/><a b='>'>",
+"default": "&amp;AMP;/&gt;",
+"emails": "&amp;AMP;/&gt;"
+},
+{
+"input": "\u0007<a \"x>a\u0000",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "😀&amp;lt;\u0000</li></ul></p>",
+"default": "😀&amp;lt;",
+"emails": "😀&amp;lt;"
+},
+{
+"input": "<b/></a><!-- c -->&lt<a b='>'> ",
+"default": "&amp;lt ",
+"emails": "<b></b>&amp;lt "
+},
+{
+"input": "&#128;<b/>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "</div>&#x3c;&&lt;</span>​<br>",
+"default": "&lt;&amp;&lt;​",
+"emails": "&lt;&amp;&lt;​<br>"
+},
+{
+"input": "<style></span>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#xD800;<title>t</title></p>",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "&lt</li></ul><a \"x> &amp",
+"default": "&amp;lt &amp;amp",
+"emails": "&amp;lt &amp;amp"
+},
+{
+"input": "< b><SCRIPT>q</Script ><title>t</title>",
+"default": "&lt; b&gt;t",
+"emails": "&lt; b&gt;t"
+},
+{
+"input": "&euro;\n",
+"default": "€\n",
+"emails": "€\n"
+},
+{
+"input": "b c<b/>",
+"default": "b c",
+"emails": "b c<b></b>"
+},
+{
+"input": "</b><B><span style='a>b'></li></ul>&amp/>",
+"default": "&amp;amp/&gt;",
+"emails": "<b>&amp;amp/&gt;</b>"
+},
+{
+"input": "&amp;lt;5 < 6&lt;i&gt;b c&&lt;",
+"default": "&amp;lt;5 &lt; 6&lt;i&gt;b c&amp;&lt;",
+"emails": "&amp;lt;5 &lt; 6&lt;i&gt;b c&amp;&lt;"
+},
+{
+"input": "a<title>t</title>",
+"default": "at",
+"emails": "at"
+},
+{
+"input": "<style>=<!-- c -->/>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&AMP;<b>￾<!DOCTYPE html>",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;<b></b>"
+},
+{
+"input": "</style><ul><li>&#99999999;",
+"default": "",
+"emails": "<ul><li></li></ul>"
+},
+{
+"input": "<ul><li>< b>b c",
+"default": "&lt; b&gt;b c",
+"emails": "<ul><li>&lt; b&gt;b c</li></ul>"
+},
+{
+"input": "&euro;<style>￾</i>",
+"default": "€",
+"emails": "€"
+},
+{
+"input": "x & y​",
+"default": "x &amp; y​",
+"emails": "x &amp; y​"
+},
+{
+"input": "<br/> \n",
+"default": " \n",
+"emails": "<br> \n"
+},
+{
+"input": "<?php x ?><br></a>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;<br>"
+},
+{
+"input": "<style><B><b/>￾&#128;</i>",
+"default": "",
+"emails": ""
+},
+{
+"input": "=<title>t</title><!DOCTYPE html></p>&#0;",
+"default": "=t",
+"emails": "=t"
+},
+{
+"input": "<div>x & y< b></br><i>",
+"default": "x &amp; y&lt; b&gt;",
+"emails": "x &amp; y&lt; b&gt;<i></i>"
+},
+{
+"input": "</div>/><!-- c -->&&lt;",
+"default": "/&gt;&amp;&lt;",
+"emails": "/&gt;&amp;&lt;"
+},
+{
+"input": "</p></i>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</</b></li></ol>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#128;</i>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#x3c;<i>&hellip;</li><li></li><li><title>t</title>",
+"default": "&lt;…t",
+"emails": "&lt;<i>…t</i>"
+},
+{
+"input": "​</=😀",
+"default": "​=😀",
+"emails": "​=😀"
+},
+{
+"input": "</b>&hellip;\"q\"<a \"x>&apos;",
+"default": "…\"q\"'",
+"emails": "…\"q\"'"
+},
+{
+"input": "<?php x ?>&#x3c;",
+"default": "&lt;?php x ?&gt;&lt;",
+"emails": "&lt;?php x ?&gt;&lt;"
+},
+{
+"input": "<b>&amp",
+"default": "&amp;amp",
+"emails": "<b>&amp;amp</b>"
+},
+{
+"input": "<title>t</title>\u0007&amp/>",
+"default": "t&amp;amp/&gt;",
+"emails": "t&amp;amp/&gt;"
+},
+{
+"input": "<B>/><!-- c -->x & y<![CDATA[z]]>",
+"default": "/&gt;x &amp; yz",
+"emails": "<b>/&gt;x &amp; yz</b>"
+},
+{
+"input": "é\n&#x3c;&AMP;",
+"default": "é\n&lt;&amp;AMP;",
+"emails": "é\n&lt;&amp;AMP;"
+},
+{
+"input": "<script>z</script>\"q\"<span style='a>b'>",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "&apos;</a><a \"x><title>t</title>",
+"default": "'t",
+"emails": "'t"
+},
+{
+"input": "<title>t</title>😀<a b='>'></span><a href=\"x\"><?php x ?>",
+"default": "t😀&lt;?php x ?&gt;",
+"emails": "t😀&lt;?php x ?&gt;"
+},
+{
+"input": "&#x3c;&#x3c;&#x3c;",
+"default": "&lt;&lt;&lt;",
+"emails": "&lt;&lt;&lt;"
+},
+{
+"input": "&apos;&#128;",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "é< b><span style='a>b'></li></ol><style>x & y",
+"default": "é&lt; b&gt;",
+"emails": "é&lt; b&gt;"
+},
+{
+"input": "<B><br/><!-- c --><style></li><li><?php x ?>",
+"default": "",
+"emails": "<b><br></b>"
+},
+{
+"input": "</style>&#128;",
+"default": "",
+"emails": ""
+},
+{
+"input": "<<br/>",
+"default": "&lt;",
+"emails": "&lt;<br>"
+},
+{
+"input": "​&ampé&#128;<i></div>",
+"default": "​&amp;ampé",
+"emails": "​&amp;ampé<i></i>"
+},
+{
+"input": "&amp&amp/></p>￾",
+"default": "&amp;amp&amp;amp/&gt;",
+"emails": "&amp;amp&amp;amp/&gt;"
+},
+{
+"input": "<\u0000\"q\"b c",
+"default": "&lt;\"q\"b c",
+"emails": "&lt;\"q\"b c"
+},
+{
+"input": "</style><span style='a>b'><style>&apos;<?php x ?></div>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<i>&&lt;</a>\n<!-- c -->",
+"default": "&amp;&lt;\n",
+"emails": "<i>&amp;&lt;\n</i>"
+},
+{
+"input": "<a href=\"x\"><script>z</script><ol><li><a href=\"x\">",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "<span style='a>b'></span><?php x ?></a><i><textarea>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;<i></i>"
+},
+{
+"input": "<!-- c --><b><p>=&#xD800;",
+"default": "=",
+"emails": "<b></b><p>=</p>"
+},
+{
+"input": "</a> <script>z</script>&AMP;&lt",
+"default": " &amp;AMP;&amp;lt",
+"emails": " &amp;AMP;&amp;lt"
+},
+{
+"input": "&#99999999;</li><li> <!-- c --><p>",
+"default": " ",
+"emails": " <p></p>"
+},
+{
+"input": "&amp;lt;&#99999999;</p></a>\"q\"<title>t</title>",
+"default": "&amp;lt;\"q\"t",
+"emails": "&amp;lt;\"q\"t"
+},
+{
+"input": "</br>\u0007\u0007",
+"default": "",
+"emails": ""
+},
+{
+"input": "<p><ul><li><a href=\"x\"></i>",
+"default": "",
+"emails": "<p></p><ul><li></li></ul>"
+},
+{
+"input": "&amp<textarea>",
+"default": "&amp;amp",
+"emails": "&amp;amp"
+},
+{
+"input": "a\"q\"&euro;",
+"default": "a\"q\"€",
+"emails": "a\"q\"€"
+},
+{
+"input": "​&&lt;=<![CDATA[z]]><a href=\"x\">&&lt;",
+"default": "​&amp;&lt;=z&amp;&lt;",
+"emails": "​&amp;&lt;=z&amp;&lt;"
+},
+{
+"input": "\u0007&lt",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "5 < 6é=<span style='a>b'><b></div>",
+"default": "5 &lt; 6é=",
+"emails": "5 &lt; 6é=<b></b>"
+},
+{
+"input": "<b><ul><li>\u0007",
+"default": "",
+"emails": "<b></b><b></b>"
+},
+{
+"input": "<!DOCTYPE html>&<span style='a>b'>&#99999999;",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "&apos;&apos;<p><script>z</script>",
+"default": "''",
+"emails": "''<p></p>"
+},
+{
+"input": "&lt;i&gt;é",
+"default": "&lt;i&gt;é",
+"emails": "&lt;i&gt;é"
+},
+{
+"input": "<span style='a>b'>&euro;<a b='>'>< b><b/>",
+"default": "€&lt; b&gt;",
+"emails": "€&lt; b&gt;<b></b>"
+},
+{
+"input": "=</style><SCRIPT>q</Script ><SCRIPT>q</Script >",
+"default": "=",
+"emails": "="
+},
+{
+"input": "<B>&euro;</li></ol><a \"x>",
+"default": "€",
+"emails": "<b>€</b>"
+},
+{
+"input": "&#x3c;</br>< b>< b>",
+"default": "&lt;&lt; b&gt;&lt; b&gt;",
+"emails": "&lt;&lt; b&gt;&lt; b&gt;"
+},
+{
+"input": "&hellip;<script>z</script></b>",
+"default": "…",
+"emails": "…"
+},
+{
+"input": "<style><b/>",
+"default": "",
+"emails": ""
+},
+{
+"input": "a&lt<br/></b><p></",
+"default": "a&amp;lt",
+"emails": "a&amp;lt<br><p></p>"
+},
+{
+"input": "/>&#xD800;&amp;lt;&#xD800;<p>",
+"default": "/&gt;&amp;lt;",
+"emails": "/&gt;&amp;lt;<p></p>"
+},
+{
+"input": "￾<a href=\"x\">\"q\"<br/>&amp;",
+"default": "\"q\"&amp;",
+"emails": "\"q\"<br>&amp;"
+},
+{
+"input": "&&lt;<div>\u0000<!DOCTYPE html>&lt",
+"default": "&amp;&lt;&amp;lt",
+"emails": "&amp;&lt;&amp;lt"
+},
+{
+"input": "\"q\"<!-- c --><style><![CDATA[z]]></",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "😀</a><![CDATA[z]]>ax & y",
+"default": "😀zax &amp; y",
+"emails": "😀zax &amp; y"
+},
+{
+"input": "<b>< b>&AMP;&#128;</br>\"q\"",
+"default": "&lt; b&gt;&amp;AMP;\"q\"",
+"emails": "<b>&lt; b&gt;&amp;AMP;\"q\"</b>"
+},
+{
+"input": "<ol><li>😀<a \"x> ",
+"default": "😀 ",
+"emails": "<ol><li>😀 </li></ol>"
+},
+{
+"input": "</ <i></span>&#99999999;<br>",
+"default": " ",
+"emails": " <i><br></i>"
+},
+{
+"input": "a&&lt;=é&AMP;&#xD800;",
+"default": "a&amp;&lt;=é&amp;AMP;",
+"emails": "a&amp;&lt;=é&amp;AMP;"
+},
+{
+"input": "<B>&apos;&euro;<b/>",
+"default": "'€",
+"emails": "<b>'€<b></b></b>"
+},
+{
+"input": "</<a b='>'><a \"x>&amp;<![CDATA[z]]><style>",
+"default": "&amp;z",
+"emails": "&amp;z"
+},
+{
+"input": "<i></li></ul></li></ul>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "<span style='a>b'><textarea>&amp</style></div><style>",
+"default": "&amp;amp",
+"emails": "&amp;amp"
+},
+{
+"input": "&#99999999;<a b='>'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&hellip;<p>",
+"default": "…",
+"emails": "…<p></p>"
+},
+{
+"input": "<?php x ?>&#xD800;<a b='>'>😀<script>z</script>",
+"default": "&lt;?php x ?&gt;😀",
+"emails": "&lt;?php x ?&gt;😀"
+},
+{
+"input": "<title>t</title><B><style>",
+"default": "t",
+"emails": "t<b></b>"
+},
+{
+"input": "<</li></ol>&amp;lt;<ul><li>\u0000&#99999999;",
+"default": "&lt;&amp;lt;",
+"emails": "&lt;&amp;lt;<ul><li></li></ul>"
+},
+{
+"input": "&&lt;&#128;",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "&<a \"x>\u0000&lt",
+"default": "&amp;&amp;lt",
+"emails": "&amp;&amp;lt"
+},
+{
+"input": "<a b='>'></p><!DOCTYPE html>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<b>​b c</a>",
+"default": "​b c",
+"emails": "<b>​b c</b>"
+},
+{
+"input": "<![CDATA[z]]>&lt<![CDATA[z]]>",
+"default": "z&amp;ltz",
+"emails": "z&amp;ltz"
+},
+{
+"input": "b c<a b='>'>",
+"default": "b c",
+"emails": "b c"
+},
+{
+"input": "&amp;lt;<a \"x>&amp</b>",
+"default": "&amp;lt;&amp;amp",
+"emails": "&amp;lt;&amp;amp"
+},
+{
+"input": "<</li></ul>5 < 6\u0007&apos;",
+"default": "&lt;5 &lt; 6'",
+"emails": "&lt;5 &lt; 6'"
+},
+{
+"input": "&#xD800;<title>t</title><SCRIPT>q</Script ></li></ol>￾<ol><li>",
+"default": "t",
+"emails": "t<ol><li></li></ol>"
+},
+{
+"input": "<p>< b></div>",
+"default": "&lt; b&gt;",
+"emails": "<p>&lt; b&gt;</p>"
+},
+{
+"input": "<span style='a>b'>&&lt;&AMP;</i>é</",
+"default": "&amp;&lt;&amp;AMP;é",
+"emails": "&amp;&lt;&amp;AMP;é"
+},
+{
+"input": "<?php x ?>a<textarea>",
+"default": "&lt;?php x ?&gt;a",
+"emails": "&lt;?php x ?&gt;a"
+},
+{
+"input": "<br/>&apos;&&lt;&apos;\u0007&lt",
+"default": "'&amp;&lt;'&amp;lt",
+"emails": "<br>'&amp;&lt;'&amp;lt"
+},
+{
+"input": "&#0;<br><i>&#99999999;&lt;i&gt;",
+"default": "&lt;i&gt;",
+"emails": "<br><i>&lt;i&gt;</i>"
+},
+{
+"input": " ￾\u0000&&lt;<&euro;",
+"default": " &amp;&lt;&lt;€",
+"emails": " &amp;&lt;&lt;€"
+},
+{
+"input": "&#xD800;&apos;</span>&amp;lt;",
+"default": "'&amp;lt;",
+"emails": "'&amp;lt;"
+},
+{
+"input": "</div></p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<a href=\"x\">&apos;</p><?php x ?>",
+"default": "'&lt;?php x ?&gt;",
+"emails": "'&lt;?php x ?&gt;"
+},
+{
+"input": "é😀😀<![CDATA[z]]>",
+"default": "é😀😀z",
+"emails": "é😀😀z"
+},
+{
+"input": "<\u0007</a><!DOCTYPE html>/>",
+"default": "&lt;/&gt;",
+"emails": "&lt;/&gt;"
+},
+{
+"input": "b c<textarea> &&apos;&#128;",
+"default": "b c &amp;'",
+"emails": "b c &amp;'"
+},
+{
+"input": "</li><li>&</i>&euro;",
+"default": "&amp;€",
+"emails": "&amp;€"
+},
+{
+"input": "<b/>=<?php x ?>",
+"default": "=&lt;?php x ?&gt;",
+"emails": "<b></b>=&lt;?php x ?&gt;"
+},
+{
+"input": "\u0000/>5 < 6",
+"default": "/&gt;5 &lt; 6",
+"emails": "/&gt;5 &lt; 6"
+},
+{
+"input": "&#128;&AMP;\u0007",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "&</br>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "</i><textarea>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</span><\u0007\u0000</div>",
+"default": "&lt;",
+"emails": "&lt;"
+},
+{
+"input": "\"q\"<b/><ol><li><B>&#x3c;",
+"default": "\"q\"&lt;",
+"emails": "\"q\"<b></b><ol><li><b>&lt;</b></li></ol>"
+},
+{
+"input": "&apos; &</li></ul>&euro;<SCRIPT>q</Script >",
+"default": "' &amp;€",
+"emails": "' &amp;€"
+},
+{
+"input": "<ol><li></b>&lt;i&gt;",
+"default": "&lt;i&gt;",
+"emails": "<ol><li>&lt;i&gt;</li></ol>"
+},
+{
+"input": "<p>b cé</p> <span style='a>b'>",
+"default": "b cé ",
+"emails": "<p>b cé</p> "
+},
+{
+"input": "<&lt",
+"default": "&lt;&amp;lt",
+"emails": "&lt;&amp;lt"
+},
+{
+"input": "<SCRIPT>q</Script ><i><!-- c -->=<script>z</script>&#x3c;",
+"default": "=&lt;",
+"emails": "<i>=&lt;</i>"
+},
+{
+"input": "<br/><style>&hellip;</li><li></a>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "<!DOCTYPE html><?php x ?><a \"x></br>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;"
+},
+{
+"input": "😀é",
+"default": "😀é",
+"emails": "😀é"
+},
+{
+"input": "</style><br/>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "&#xD800;< b>​=",
+"default": "&lt; b&gt;​=",
+"emails": "&lt; b&gt;​="
+},
+{
+"input": "<!-- c --><b><span style='a>b'>a=</",
+"default": "a=",
+"emails": "<b>a=</b>"
+},
+{
+"input": "&hellip;/></span><div></li></ol><",
+"default": "…/&gt;",
+"emails": "…/&gt;"
+},
+{
+"input": "x & y<style></li></ol>￾",
+"default": "x &amp; y",
+"emails": "x &amp; y"
+},
+{
+"input": "\"q\"<a \"x>é&#x3c;&euro;",
+"default": "\"q\"é&lt;€",
+"emails": "\"q\"é&lt;€"
+},
+{
+"input": "x & y<script>z</script>5 < 6<![CDATA[z]]>\n",
+"default": "x &amp; y5 &lt; 6z\n",
+"emails": "x &amp; y5 &lt; 6z\n"
+},
+{
+"input": "&#x3c;é<a b='>'><b/><textarea>",
+"default": "&lt;é",
+"emails": "&lt;é<b></b>"
+},
+{
+"input": "&hellip;&amp;lt;",
+"default": "…&amp;lt;",
+"emails": "…&amp;lt;"
+},
+{
+"input": "&amp;&euro;",
+"default": "&amp;€",
+"emails": "&amp;€"
+},
+{
+"input": "&amp;</div>\"q\"&lt;i&gt;<",
+"default": "&amp;\"q\"&lt;i&gt;",
+"emails": "&amp;\"q\"&lt;i&gt;"
+},
+{
+"input": "<title>t</title></br>",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "\u0000<!DOCTYPE html>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&euro;&<&amp\"q\"&amp;lt;",
+"default": "€&amp;&lt;&amp;amp\"q\"&amp;lt;",
+"emails": "€&amp;&lt;&amp;amp\"q\"&amp;lt;"
+},
+{
+"input": "</li></ol></&AMP;/>",
+"default": "&amp;AMP;/&gt;",
+"emails": "&amp;AMP;/&gt;"
+},
+{
+"input": "&euro;</b><SCRIPT>q</Script >",
+"default": "€",
+"emails": "€"
+},
+{
+"input": "\u0000&#0;<ul><li>&amp;&#99999999;",
+"default": "&amp;",
+"emails": "<ul><li>&amp;</li></ul>"
+},
+{
+"input": "😀<br></i>/><b/>",
+"default": "😀/&gt;",
+"emails": "😀<br>/&gt;<b></b>"
+},
+{
+"input": "&euro;&lt&amp;",
+"default": "€&amp;lt&amp;",
+"emails": "€&amp;lt&amp;"
+},
+{
+"input": "&#99999999;<script>z</script>&",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "&#xD800;<a href=\"x\">",
+"default": "",
+"emails": ""
+},
+{
+"input": "&=<b>< b>​",
+"default": "&amp;=&lt; b&gt;​",
+"emails": "&amp;=<b>&lt; b&gt;​</b>"
+},
+{
+"input": "&#x3c;</i>",
+"default": "&lt;",
+"emails": "&lt;"
+},
+{
+"input": "<![CDATA[z]]><style><a href=\"x\"></a>",
+"default": "z",
+"emails": "z"
+},
+{
+"input": "<ol><li><!-- c -->&&lt;",
+"default": "&amp;&lt;",
+"emails": "<ol><li>&amp;&lt;</li></ol>"
+},
+{
+"input": "<B><script>z</script><ol><li>< b>",
+"default": "&lt; b&gt;",
+"emails": "<b></b><b>&lt; b&gt;</b>"
+},
+{
+"input": "<B></div>\u0007​<b/>",
+"default": "​",
+"emails": "<b></b>​<b></b>"
+},
+{
+"input": "</li><li>\u0007😀&apos;<a b='>'>",
+"default": "😀'",
+"emails": "😀'"
+},
+{
+"input": "<b/><i><a \"x><style>​<?php x ?>",
+"default": "",
+"emails": "<b></b><i></i>"
+},
+{
+"input": "<?php x ?>b c<!DOCTYPE html><SCRIPT>q</Script >\u0000\u0000",
+"default": "&lt;?php x ?&gt;b c",
+"emails": "&lt;?php x ?&gt;b c"
+},
+{
+"input": "</div><style><B>​&amp;<i>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#128;<ul><li><div><style>&#99999999;",
+"default": "",
+"emails": "<ul><li></li></ul>"
+},
+{
+"input": "\"q\"😀<title>t</title>",
+"default": "\"q\"😀t",
+"emails": "\"q\"😀t"
+},
+{
+"input": "&#x3c;&amp;lt;<div><ul><li>",
+"default": "&lt;&amp;lt;",
+"emails": "&lt;&amp;lt;<ul><li></li></ul>"
+},
+{
+"input": "</i></b>\"q\"/>",
+"default": "\"q\"/&gt;",
+"emails": "\"q\"/&gt;"
+},
+{
+"input": "&#0;&#128;</p>b c</p>5 < 6",
+"default": "b c5 &lt; 6",
+"emails": "b c5 &lt; 6"
+},
+{
+"input": "é&apos;<br>",
+"default": "é'",
+"emails": "é'<br>"
+},
+{
+"input": "</p>&AMP;<</style>",
+"default": "&amp;AMP;&lt;",
+"emails": "&amp;AMP;&lt;"
+},
+{
+"input": "\u0007</style> <?php x ?>",
+"default": " &lt;?php x ?&gt;",
+"emails": " &lt;?php x ?&gt;"
+},
+{
+"input": "<SCRIPT>q</Script ></a>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<b/></b>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "\u0007<script>z</script>&apos;&lt\"q\"",
+"default": "'&amp;lt\"q\"",
+"emails": "'&amp;lt\"q\""
+},
+{
+"input": "&apos;<a b='>'><a \"x><B></p>",
+"default": "'",
+"emails": "'<b></b>"
+},
+{
+"input": "<br>x & y<b>",
+"default": "x &amp; y",
+"emails": "<br>x &amp; y<b></b>"
+},
+{
+"input": "x & y<i>\u0000",
+"default": "x &amp; y",
+"emails": "x &amp; y<i></i>"
+},
+{
+"input": "&hellip;<span style='a>b'>",
+"default": "…",
+"emails": "…"
+},
+{
+"input": "< b>\u0007<ol><li></</span>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;<ol><li></li></ol>"
+},
+{
+"input": "<?php x ?><title>t</title>=\"q\"</span>/>",
+"default": "&lt;?php x ?&gt;t=\"q\"/&gt;",
+"emails": "&lt;?php x ?&gt;t=\"q\"/&gt;"
+},
+{
+"input": "<textarea></p>&#x3c;<a href=\"x\">",
+"default": "&lt;",
+"emails": "&lt;"
+},
+{
+"input": "&hellip;</br>",
+"default": "…",
+"emails": "…"
+},
+{
+"input": "&euro;</div>&é😀</",
+"default": "€&amp;é😀",
+"emails": "€&amp;é😀"
+},
+{
+"input": "</a>&lt<?php x ?>\"q\"",
+"default": "&amp;lt&lt;?php x ?&gt;\"q\"",
+"emails": "&amp;lt&lt;?php x ?&gt;\"q\""
+},
+{
+"input": "&#xD800;&euro;b c ",
+"default": "€b c ",
+"emails": "€b c "
+},
+{
+"input": "</b><SCRIPT>q</Script >\n</li></ol>\u0007é",
+"default": "\né",
+"emails": "\né"
+},
+{
+"input": "&hellip;<ol><li>&apos;",
+"default": "…'",
+"emails": "…<ol><li>'</li></ol>"
+},
+{
+"input": "</div><SCRIPT>q</Script ><br/>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "&amp;<p>\"q\"",
+"default": "&amp;\"q\"",
+"emails": "&amp;<p>\"q\"</p>"
+},
+{
+"input": "\u0007<span style='a>b'>&#99999999;&amp;</b>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "<script>z</script>é<!-- c --><br>",
+"default": "é",
+"emails": "é<br>"
+},
+{
+"input": "<ol><li><ul><li>",
+"default": "",
+"emails": "<ol><li><ul><li></li></ul></li></ol>"
+},
+{
+"input": "\u0007</span>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</li></ul><script>z</script>&#128;</div></p><!-- c -->",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#xD800;<b><span style='a>b'>b c<br>5 < 6",
+"default": "b c5 &lt; 6",
+"emails": "<b>b c<br>5 &lt; 6</b>"
+},
+{
+"input": "</p>&lt",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "<a b='>'>b cé</span>",
+"default": "b cé",
+"emails": "b cé"
+},
+{
+"input": "&&lt;</p>\u0007",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "<ul><li></li><li><ul><li></li></ol>&&lt;",
+"default": "&amp;&lt;",
+"emails": "<ul><li></li><li><ul><li>&amp;&lt;</li></ul></li></ul>"
+},
+{
+"input": "5 < 6<ul><li><!-- c --><ol><li>a",
+"default": "5 &lt; 6a",
+"emails": "5 &lt; 6<ul><li><ol><li>a</li></ol></li></ul>"
+},
+{
+"input": "</li><li>&#0;<p><SCRIPT>q</Script ><ul><li>x & y",
+"default": "x &amp; y",
+"emails": "<p></p><ul><li>x &amp; y</li></ul>"
+},
+{
+"input": "<script>z</script>&#128;",
+"default": "",
+"emails": ""
+},
+{
+"input": "<script>z</script>￾<a \"x> </style>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "/>&#0;<![CDATA[z]]><span style='a>b'>/>&&lt;",
+"default": "/&gt;z/&gt;&amp;&lt;",
+"emails": "/&gt;z/&gt;&amp;&lt;"
+},
+{
+"input": "<i></br></b><br></i>",
+"default": "",
+"emails": "<i><br></i>"
+},
+{
+"input": "<div></p><a \"x>b c<a b='>'>&apos;",
+"default": "b c'",
+"emails": "b c'"
+},
+{
+"input": "\"q\"x & y&hellip;<a href=\"x\"></div>",
+"default": "\"q\"x &amp; y…",
+"emails": "\"q\"x &amp; y…"
+},
+{
+"input": "<!DOCTYPE html><!DOCTYPE html>&#128;<span style='a>b'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</p>a&#x3c; ",
+"default": "a&lt; ",
+"emails": "a&lt; "
+},
+{
+"input": "<p>&apos;",
+"default": "'",
+"emails": "<p>'</p>"
+},
+{
+"input": "&#99999999;&lt;i&gt;<< b><span style='a>b'>&#x3c;",
+"default": "&lt;i&gt;&lt;&lt; b&gt;&lt;",
+"emails": "&lt;i&gt;&lt;&lt; b&gt;&lt;"
+},
+{
+"input": "&#xD800;a\u0007</b>",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "=5 < 6<b><B>x & y</li></ol>",
+"default": "=5 &lt; 6x &amp; y",
+"emails": "=5 &lt; 6<b><b>x &amp; y</b></b>"
+},
+{
+"input": "<!DOCTYPE html>&#128;</p>&&lt;<b/><span style='a>b'>",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;<b></b>"
+},
+{
+"input": "\n</p>",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "&#0;&lt",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "</a><a \"x></a>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#128;</p>=<&lt",
+"default": "=&lt;&amp;lt",
+"emails": "=&lt;&amp;lt"
+},
+{
+"input": "<a \"x></style><a href=\"x\">",
+"default": "",
+"emails": ""
+},
+{
+"input": "&&lt;&=<p>",
+"default": "&amp;&lt;&amp;=",
+"emails": "&amp;&lt;&amp;=<p></p>"
+},
+{
+"input": "￾<a b='>'><a href=\"x\">=&AMP;",
+"default": "=&amp;AMP;",
+"emails": "=&amp;AMP;"
+},
+{
+"input": "</i> &AMP;&amp;&#xD800;",
+"default": " &amp;AMP;&amp;",
+"emails": " &amp;AMP;&amp;"
+},
+{
+"input": "&euro;x & y</div>&#x3c;\u0007</li><li>",
+"default": "€x &amp; y&lt;",
+"emails": "€x &amp; y&lt;"
+},
+{
+"input": "<SCRIPT>q</Script >x & y",
+"default": "x &amp; y",
+"emails": "x &amp; y"
+},
+{
+"input": "< b>&lt&amp;lt;<span style='a>b'>",
+"default": "&lt; b&gt;&amp;lt&amp;lt;",
+"emails": "&lt; b&gt;&amp;lt&amp;lt;"
+},
+{
+"input": " </b><style><",
+"default": " ",
+"emails": " "
+},
+{
+"input": "\n</br>\"q\"",
+"default": "\n\"q\"",
+"emails": "\n\"q\""
+},
+{
+"input": "&lt;i&gt;</span>&apos;​\n",
+"default": "&lt;i&gt;'​\n",
+"emails": "&lt;i&gt;'​\n"
+},
+{
+"input": "​</i><span style='a>b'>/><![CDATA[z]]>",
+"default": "​/&gt;z",
+"emails": "​/&gt;z"
+},
+{
+"input": "<script>z</script><span style='a>b'><br></p><?php x ?>b c",
+"default": "&lt;?php x ?&gt;b c",
+"emails": "<br>&lt;?php x ?&gt;b c"
+},
+{
+"input": "</b><p><<a \"x></i>",
+"default": "&lt;",
+"emails": "<p>&lt;</p>"
+},
+{
+"input": "</li></ol><style><",
+"default": "",
+"emails": ""
+},
+{
+"input": "&lt<ol><li>&#128;\u0000<!DOCTYPE html>",
+"default": "&amp;lt",
+"emails": "&amp;lt<ol><li></li></ol>"
+},
+{
+"input": "a\n",
+"default": "a\n",
+"emails": "a\n"
+},
+{
+"input": "<br>&lt;i&gt;&lt;i&gt;</i><p><a \"x>",
+"default": "&lt;i&gt;&lt;i&gt;",
+"emails": "<br>&lt;i&gt;&lt;i&gt;<p></p>"
+},
+{
+"input": "​</li><li><b/>",
+"default": "​",
+"emails": "​<b></b>"
+},
+{
+"input": "<script>z</script>\u0000",
+"default": "",
+"emails": ""
+},
+{
+"input": "<i>&hellip;<br/><b>",
+"default": "…",
+"emails": "<i>…<br><b></b></i>"
+},
+{
+"input": "<<br/><ol><li>&euro;",
+"default": "&lt;€",
+"emails": "&lt;<br><ol><li>€</li></ol>"
+},
+{
+"input": "<<title>t</title><b/>",
+"default": "&lt;t",
+"emails": "&lt;t<b></b>"
+},
+{
+"input": "</span>&lt;i&gt;<!-- c -->",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "&AMP;&apos;",
+"default": "&amp;AMP;'",
+"emails": "&amp;AMP;'"
+},
+{
+"input": "<b/> ",
+"default": " ",
+"emails": "<b></b> "
+},
+{
+"input": "&AMP;</b></\"q\"<i>",
+"default": "&amp;AMP;\"q\"",
+"emails": "&amp;AMP;\"q\"<i></i>"
+},
+{
+"input": "<i><b>&#99999999;<ol><li> 😀",
+"default": " 😀",
+"emails": "<i><b></b></i><i><b> 😀</b></i>"
+},
+{
+"input": "<B><div></div></li><li></i>&&lt;",
+"default": "&amp;&lt;",
+"emails": "<b>&amp;&lt;</b>"
+},
+{
+"input": "😀<br>",
+"default": "😀",
+"emails": "😀<br>"
+},
+{
+"input": "&lt</span>= </div>&lt",
+"default": "&amp;lt= &amp;lt",
+"emails": "&amp;lt= &amp;lt"
+},
+{
+"input": "<br>x & y<!DOCTYPE html>",
+"default": "x &amp; y",
+"emails": "<br>x &amp; y"
+},
+{
+"input": "&amp</br><title>t</title>é<a href=\"x\">",
+"default": "&amp;ampté",
+"emails": "&amp;ampté"
+},
+{
+"input": "<a href=\"x\"><p>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "<&lt;i&gt;&lt​x & y</i>",
+"default": "&lt;&lt;i&gt;&amp;lt​x &amp; y",
+"emails": "&lt;&lt;i&gt;&amp;lt​x &amp; y"
+},
+{
+"input": "&amp;<textarea>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "<i>&#99999999;",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "a<br>&#99999999;<span style='a>b'><textarea>\n",
+"default": "a\n",
+"emails": "a<br>\n"
+},
+{
+"input": "<!-- c --><![CDATA[z]]>",
+"default": "z",
+"emails": "z"
+},
+{
+"input": "<style><SCRIPT>q</Script ><textarea><ul><li>&<?php x ?>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</li><li><<title>t</title><!-- c -->",
+"default": "&lt;t",
+"emails": "&lt;t"
+},
+{
+"input": "<&&<b>&apos;&AMP;",
+"default": "&lt;&amp;&amp;'&amp;AMP;",
+"emails": "&lt;&amp;&amp;<b>'&amp;AMP;</b>"
+},
+{
+"input": "<SCRIPT>q</Script >​<￾</li></ul>",
+"default": "​&lt;",
+"emails": "​&lt;"
+},
+{
+"input": "<br>&apos;&#128;",
+"default": "'",
+"emails": "<br>'"
+},
+{
+"input": "</b></b></a><ol><li>",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "<?php x ?><i>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;<i></i>"
+},
+{
+"input": "&lt;i&gt;<br>\"q\"<p>&#xD800;",
+"default": "&lt;i&gt;\"q\"",
+"emails": "&lt;i&gt;<br>\"q\"<p></p>"
+},
+{
+"input": "<B></style><ul><li></br>",
+"default": "",
+"emails": "<b></b><b></b>"
+},
+{
+"input": "&&lt;</li><li>x & y&amp</b>",
+"default": "&amp;&lt;x &amp; y&amp;amp",
+"emails": "&amp;&lt;x &amp; y&amp;amp"
+},
+{
+"input": "<ol><li>&lt",
+"default": "&amp;lt",
+"emails": "<ol><li>&amp;lt</li></ol>"
+},
+{
+"input": "b c</span>😀",
+"default": "b c😀",
+"emails": "b c😀"
+},
+{
+"input": "5 < 6​<i><i></li></ol><ol><li>",
+"default": "5 &lt; 6​",
+"emails": "5 &lt; 6​<i><i></i></i><i><i></i></i>"
+},
+{
+"input": "</style>&lt<br>a&euro;< b>",
+"default": "&amp;lta€&lt; b&gt;",
+"emails": "&amp;lt<br>a€&lt; b&gt;"
+},
+{
+"input": "&AMP;</b>&#0;",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "</span>&#xD800;<span style='a>b'>&#0;</div>&apos;",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "é</p>",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "￾&&lt;&lté",
+"default": "&amp;&lt;&amp;lté",
+"emails": "&amp;&lt;&amp;lté"
+},
+{
+"input": "<script>z</script>&lt",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "<title>t</title>b c&<p>&AMP;\"q\"",
+"default": "tb c&amp;&amp;AMP;\"q\"",
+"emails": "tb c&amp;<p>&amp;AMP;\"q\"</p>"
+},
+{
+"input": "</span>< b>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "</li></ol><</li></ul></😀",
+"default": "&lt;😀",
+"emails": "&lt;😀"
+},
+{
+"input": "=<ul><li><B>",
+"default": "=",
+"emails": "=<ul><li><b></b></li></ul>"
+},
+{
+"input": "\u0007&#128;<br></li></ol><div>​",
+"default": "​",
+"emails": "<br>​"
+},
+{
+"input": "&</style><a \"x>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "&hellip;\"q\"",
+"default": "…\"q\"",
+"emails": "…\"q\""
+},
+{
+"input": "￾</p>&lt;i&gt;",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;"
+},
+{
+"input": "&#128;=x & y&#x3c;</p>=",
+"default": "=x &amp; y&lt;=",
+"emails": "=x &amp; y&lt;="
+},
+{
+"input": "</<br><br/></li><li></p>&amp;lt;",
+"default": "&amp;lt;",
+"emails": "<br><br>&amp;lt;"
+},
+{
+"input": "&&lt;<br><br/><ol><li><",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;<br><br><ol><li></li></ol>"
+},
+{
+"input": "<a \"x>5 < 6\"q\"😀</li><li><span style='a>b'>",
+"default": "5 &lt; 6\"q\"😀",
+"emails": "5 &lt; 6\"q\"😀"
+},
+{
+"input": "<SCRIPT>q</Script >aa😀&#0;",
+"default": "aa😀",
+"emails": "aa😀"
+},
+{
+"input": "<b>b c",
+"default": "b c",
+"emails": "<b>b c</b>"
+},
+{
+"input": "​\u0007&amp;<SCRIPT>q</Script ></a><?php x ?>",
+"default": "​&amp;&lt;?php x ?&gt;",
+"emails": "​&amp;&lt;?php x ?&gt;"
+},
+{
+"input": "&lt&#x3c;<ul><li><div><ol><li>",
+"default": "&amp;lt&lt;",
+"emails": "&amp;lt&lt;<ul><li><ol><li></li></ol></li></ul>"
+},
+{
+"input": "<B>&lt;i&gt;<div><title>t</title></br>&lt;i&gt;",
+"default": "&lt;i&gt;t&lt;i&gt;",
+"emails": "<b>&lt;i&gt;t&lt;i&gt;</b>"
+},
+{
+"input": "<br>&lt;i&gt;=<",
+"default": "&lt;i&gt;=",
+"emails": "<br>&lt;i&gt;="
+},
+{
+"input": "<a b='>'></b><ol><li><b/>",
+"default": "",
+"emails": "<ol><li><b></b></li></ol>"
+},
+{
+"input": "</b>\u0000</",
+"default": "",
+"emails": ""
+},
+{
+"input": "<B>&lt</p><!DOCTYPE html></li></ul>\"q\"",
+"default": "&amp;lt\"q\"",
+"emails": "<b>&amp;lt\"q\"</b>"
+},
+{
+"input": "&hellip;&amp</p>",
+"default": "…&amp;amp",
+"emails": "…&amp;amp"
+},
+{
+"input": "</div>&euro;<style><script>z</script>",
+"default": "€",
+"emails": "€"
+},
+{
+"input": "&&lt;/><a \"x>",
+"default": "&amp;&lt;/&gt;",
+"emails": "&amp;&lt;/&gt;"
+},
+{
+"input": "<!-- c --><style></a>&hellip;<span style='a>b'>< b>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<<SCRIPT>q</Script ><br/>",
+"default": "&lt;",
+"emails": "&lt;<br>"
+},
+{
+"input": "=&lt;i&gt;<textarea><title>t</title>",
+"default": "=&lt;i&gt;t",
+"emails": "=&lt;i&gt;t"
+},
+{
+"input": "&hellip;&apos;</span><<br>",
+"default": "…'&lt;",
+"emails": "…'&lt;<br>"
+},
+{
+"input": "</li></ul>&lt=<!-- c -->",
+"default": "&amp;lt=",
+"emails": "&amp;lt="
+},
+{
+"input": "<br>\u0000&amp</</span>",
+"default": "&amp;amp",
+"emails": "<br>&amp;amp"
+},
+{
+"input": "5 < 65 < 6&euro;&euro;</p>",
+"default": "5 &lt; 65 &lt; 6€€",
+"emails": "5 &lt; 65 &lt; 6€€"
+},
+{
+"input": "😀&#128;&#x3c;</li><li>",
+"default": "😀&lt;",
+"emails": "😀&lt;"
+},
+{
+"input": "&amp;lt;<p><p></li><li><b/>é",
+"default": "&amp;lt;é",
+"emails": "&amp;lt;<p></p><p></p><b></b>é"
+},
+{
+"input": "<b><textarea><a href=\"x\">é",
+"default": "é",
+"emails": "<b>é</b>"
+},
+{
+"input": "\u0000&&lt;</style>\"q\"<",
+"default": "&amp;&lt;\"q\"",
+"emails": "&amp;&lt;\"q\""
+},
+{
+"input": "</p></span> x & y&apos;",
+"default": " x &amp; y'",
+"emails": " x &amp; y'"
+},
+{
+"input": "< b></i><",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "&apos;&amp<?php x ?>&lt;i&gt;",
+"default": "'&amp;amp&lt;?php x ?&gt;&lt;i&gt;",
+"emails": "'&amp;amp&lt;?php x ?&gt;&lt;i&gt;"
+},
+{
+"input": "b c\u0007<b/>",
+"default": "b c",
+"emails": "b c<b></b>"
+},
+{
+"input": "<br/></br>&#x3c;&hellip;\"q\"",
+"default": "&lt;…\"q\"",
+"emails": "<br>&lt;…\"q\""
+},
+{
+"input": "<b/><br>",
+"default": "",
+"emails": "<b></b><br>"
+},
+{
+"input": "&</p>x & y\u0007",
+"default": "&amp;x &amp; y",
+"emails": "&amp;x &amp; y"
+},
+{
+"input": "</style>&#xD800;/>​",
+"default": "/&gt;​",
+"emails": "/&gt;​"
+},
+{
+"input": "&#99999999;</p></li></ul>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</li></ol><i>b c<b/>😀&amp;lt;",
+"default": "b c😀&amp;lt;",
+"emails": "<i>b c<b></b>😀&amp;lt;</i>"
+},
+{
+"input": "<!-- c --><textarea>5 < 6",
+"default": "5 &lt; 6",
+"emails": "5 &lt; 6"
+},
+{
+"input": "<b>&AMP;&hellip;",
+"default": "&amp;AMP;…",
+"emails": "<b>&amp;AMP;…</b>"
+},
+{
+"input": "&apos;&amp<SCRIPT>q</Script ></span></li></ol><style>",
+"default": "'&amp;amp",
+"emails": "'&amp;amp"
+},
+{
+"input": "<script>z</script><br/><b>",
+"default": "",
+"emails": "<br><b></b>"
+},
+{
+"input": "<div></p></div>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#0;<title>t</title>",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "<!-- c --><?php x ?><div>/>&hellip;",
+"default": "&lt;?php x ?&gt;/&gt;…",
+"emails": "&lt;?php x ?&gt;/&gt;…"
+},
+{
+"input": "=😀</br>&amp",
+"default": "=😀&amp;amp",
+"emails": "=😀&amp;amp"
+},
+{
+"input": "</li></ul></style></li><li></li><li></< b>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "&&lt;<textarea><script>z</script><style>",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "</b c<<ol><li>​",
+"default": "​",
+"emails": "​"
+},
+{
+"input": "<b/>&#x3c;</i> </p>",
+"default": "&lt; ",
+"emails": "<b></b>&lt; "
+},
+{
+"input": "&hellip;<ol><li>&&lt;i&gt;<p>",
+"default": "…&amp;&lt;i&gt;",
+"emails": "…<ol><li>&amp;&lt;i&gt;<p></p></li></ol>"
+},
+{
+"input": "</div>&</a><!DOCTYPE html>&amp;lt;",
+"default": "&amp;&amp;lt;",
+"emails": "&amp;&amp;lt;"
+},
+{
+"input": "</p><br/><textarea>a</p><B>",
+"default": "a",
+"emails": "<br>a<b></b>"
+},
+{
+"input": " 5 < 6&<ol><li>\n\u0000",
+"default": " 5 &lt; 6&amp;\n",
+"emails": " 5 &lt; 6&amp;<ol><li>\n</li></ol>"
+},
+{
+"input": "<?php x ?><!-- c --></li></ul><i></style><![CDATA[z]]>",
+"default": "&lt;?php x ?&gt;z",
+"emails": "&lt;?php x ?&gt;<i>z</i>"
+},
+{
+"input": "</a><![CDATA[z]]></span>",
+"default": "z",
+"emails": "z"
+},
+{
+"input": "</i></p>/>/><script>z</script>< b>",
+"default": "/&gt;/&gt;&lt; b&gt;",
+"emails": "/&gt;/&gt;&lt; b&gt;"
+},
+{
+"input": "&#xD800;&amp;lt;<ol><li>",
+"default": "&amp;lt;",
+"emails": "&amp;lt;<ol><li></li></ol>"
+},
+{
+"input": "<i></div><a \"x>",
+"default": "",
+"emails": "<i></i>"
+},
+{
+"input": "</li></ol></div>",
+"default": "",
+"emails": ""
+},
+{
+"input": "\n<![CDATA[z]]>",
+"default": "\nz",
+"emails": "\nz"
+},
+{
+"input": "&AMP;<b c<title>t</title><a href=\"x\">",
+"default": "&amp;AMP;t",
+"emails": "&amp;AMP;<b>t</b>"
+},
+{
+"input": "&<!DOCTYPE html>​",
+"default": "&amp;​",
+"emails": "&amp;​"
+},
+{
+"input": "</br><title>t</title></a>&#128;",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "</li></ol><i></div>&lt;i&gt;",
+"default": "&lt;i&gt;",
+"emails": "<i></i>&lt;i&gt;"
+},
+{
+"input": "</li></ol>&apos;&",
+"default": "'&amp;",
+"emails": "'&amp;"
+},
+{
+"input": "<SCRIPT>q</Script >&euro;</span>\"q\"<br><title>t</title>",
+"default": "€\"q\"t",
+"emails": "€\"q\"<br>t"
+},
+{
+"input": "</div><a \"x>​&AMP;5 < 6",
+"default": "​&amp;AMP;5 &lt; 6",
+"emails": "​&amp;AMP;5 &lt; 6"
+},
+{
+"input": "<ul><li><ul><li>/></&#0;<script>z</script>",
+"default": "/&gt;",
+"emails": "<ul><li><ul><li>/&gt;</li></ul></li></ul>"
+},
+{
+"input": "</li><li></😀",
+"default": "😀",
+"emails": "😀"
+},
+{
+"input": "</a><div>\n",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "&#x3c;</li></ol><b></p>",
+"default": "&lt;",
+"emails": "&lt;<b></b>"
+},
+{
+"input": "<B>&amp&&lt;",
+"default": "&amp;amp&amp;&lt;",
+"emails": "<b>&amp;amp&amp;&lt;</b>"
+},
+{
+"input": "<a \"x></br>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&hellip;<a href=\"x\">&AMP;&&lt;",
+"default": "…&amp;AMP;&amp;&lt;",
+"emails": "…&amp;AMP;&amp;&lt;"
+},
+{
+"input": "</li><li>&apos;/>",
+"default": "'/&gt;",
+"emails": "'/&gt;"
+},
+{
+"input": "</div></li></ul><b></a><ol><li>",
+"default": "",
+"emails": "<b></b><b></b>"
+},
+{
+"input": "😀&hellip;<a b='>'>5 < 6&lt;i&gt;</i>",
+"default": "😀…5 &lt; 6&lt;i&gt;",
+"emails": "😀…5 &lt; 6&lt;i&gt;"
+},
+{
+"input": " <ol><li><style>",
+"default": " ",
+"emails": " <ol><li></li></ol>"
+},
+{
+"input": "<?php x ?><b> &amp&&lt;",
+"default": "&lt;?php x ?&gt; &amp;amp&amp;&lt;",
+"emails": "&lt;?php x ?&gt;<b> &amp;amp&amp;&lt;</b>"
+},
+{
+"input": "&lt;i&gt;<ul><li></span></b>&#99999999;</style>",
+"default": "&lt;i&gt;",
+"emails": "&lt;i&gt;<ul><li></li></ul>"
+},
+{
+"input": "<style>a&amp",
+"default": "",
+"emails": ""
+},
+{
+"input": "\u0000\n<!-- c -->&#128;",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "</p>&hellip;</p>\u0000<div>",
+"default": "…",
+"emails": "…"
+},
+{
+"input": "<ul><li><p><ul><li>",
+"default": "",
+"emails": "<ul><li><p></p><ul><li></li></ul></li></ul>"
+},
+{
+"input": "&apos;&lt;i&gt;&<span style='a>b'>a&lt",
+"default": "'&lt;i&gt;&amp;a&amp;lt",
+"emails": "'&lt;i&gt;&amp;a&amp;lt"
+},
+{
+"input": "<?php x ?>&lt<a href=\"x\"><!-- c -->",
+"default": "&lt;?php x ?&gt;&amp;lt",
+"emails": "&lt;?php x ?&gt;&amp;lt"
+},
+{
+"input": "</&&lt;&amp;lt;&amp;lt;",
+"default": "&amp;&lt;&amp;lt;&amp;lt;",
+"emails": "&amp;&lt;&amp;lt;&amp;lt;"
+},
+{
+"input": "<!DOCTYPE html>😀<?php x ?></&lt;i&gt;<a \"x>",
+"default": "😀&lt;?php x ?&gt;&lt;i&gt;",
+"emails": "😀&lt;?php x ?&gt;&lt;i&gt;"
+},
+{
+"input": "&#x3c;</br>&#99999999;&#0;/>",
+"default": "&lt;/&gt;",
+"emails": "&lt;/&gt;"
+},
+{
+"input": "<!-- c --><!-- c --><p>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "<a href=\"x\"></i></i>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<i>&&lt;b c&#x3c;</style>￾",
+"default": "&amp;&lt;b c&lt;",
+"emails": "<i>&amp;&lt;b c&lt;</i>"
+},
+{
+"input": "<a b='>'> <span style='a>b'><style>",
+"default": " ",
+"emails": " "
+},
+{
+"input": "<b/></b><ul><li>",
+"default": "",
+"emails": "<b></b><ul><li></li></ul>"
+},
+{
+"input": "&AMP;<span style='a>b'><a b='>'></li><li>",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "<B><B><!DOCTYPE html>",
+"default": "",
+"emails": "<b><b></b></b>"
+},
+{
+"input": "<title>t</title> ",
+"default": "t ",
+"emails": "t "
+},
+{
+"input": "<br><SCRIPT>q</Script ></span><B>\"q\"</",
+"default": "\"q\"",
+"emails": "<br><b>\"q\"</b>"
+},
+{
+"input": "&&lt;&hellip;</li></ul><textarea><B>&hellip;",
+"default": "&amp;&lt;……",
+"emails": "&amp;&lt;…<b>…</b>"
+},
+{
+"input": "< b></b>\n<i>",
+"default": "&lt; b&gt;\n",
+"emails": "&lt; b&gt;\n<i></i>"
+},
+{
+"input": "<style>é<p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</li><li></b>&#99999999;&#0;",
+"default": "",
+"emails": ""
+},
+{
+"input": "5 < 6<a \"x></a>&amp;lt;",
+"default": "5 &lt; 6&amp;lt;",
+"emails": "5 &lt; 6&amp;lt;"
+},
+{
+"input": "<p>é<style>",
+"default": "é",
+"emails": "<p>é</p>"
+},
+{
+"input": "<ol><li><!-- c --><i></i>​",
+"default": "​",
+"emails": "<ol><li><i></i>​</li></ol>"
+},
+{
+"input": "</br><script>z</script></i>\n<![CDATA[z]]>",
+"default": "\nz",
+"emails": "\nz"
+},
+{
+"input": "</i>&lt<textarea>< b>&apos;é",
+"default": "&amp;lt&lt; b&gt;'é",
+"emails": "&amp;lt&lt; b&gt;'é"
+},
+{
+"input": "</a><![CDATA[z]]>",
+"default": "z",
+"emails": "z"
+},
+{
+"input": "&#99999999;&amp;lt;&#x3c;&euro;</p> ",
+"default": "&amp;lt;&lt;€ ",
+"emails": "&amp;lt;&lt;€ "
+},
+{
+"input": "</b></span><style>​",
+"default": "",
+"emails": ""
+},
+{
+"input": "<p><a b='>'><span style='a>b'>&#xD800;</div>",
+"default": "",
+"emails": "<p></p>"
+},
+{
+"input": "</b></div>😀</span>&#x3c;",
+"default": "😀&lt;",
+"emails": "😀&lt;"
+},
+{
+"input": "<div>&AMP;",
+"default": "&amp;AMP;",
+"emails": "&amp;AMP;"
+},
+{
+"input": "&#x3c;&amp</span></div>",
+"default": "&lt;&amp;amp",
+"emails": "&lt;&amp;amp"
+},
+{
+"input": "<!DOCTYPE html>&&lt;<br><a \"x>/>\n",
+"default": "&amp;&lt;/&gt;\n",
+"emails": "&amp;&lt;<br>/&gt;\n"
+},
+{
+"input": "</i>&#0;",
+"default": "",
+"emails": ""
+},
+{
+"input": "a<br><p>",
+"default": "a",
+"emails": "a<br><p></p>"
+},
+{
+"input": "<!DOCTYPE html></i><a href=\"x\"><a href=\"x\"><span style='a>b'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "\n\"q\"&amp;lt;&#99999999;",
+"default": "\n\"q\"&amp;lt;",
+"emails": "\n\"q\"&amp;lt;"
+},
+{
+"input": "</span>&#0;\n",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "</p><script>z</script><SCRIPT>q</Script >",
+"default": "",
+"emails": ""
+},
+{
+"input": "&</span><style>\n",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "&lt=",
+"default": "&amp;lt=",
+"emails": "&amp;lt="
+},
+{
+"input": "\"q\"￾x & y&amp</p>​",
+"default": "\"q\"x &amp; y&amp;amp​",
+"emails": "\"q\"x &amp; y&amp;amp​"
+},
+{
+"input": "\u0007&#x3c;\n<SCRIPT>q</Script >",
+"default": "&lt;\n",
+"emails": "&lt;\n"
+},
+{
+"input": "<script>z</script></i></span>é&lt",
+"default": "é&amp;lt",
+"emails": "é&amp;lt"
+},
+{
+"input": "</li><li><ul><li><<?php x ?>&lt;i&gt;</p>",
+"default": "&lt;&lt;?php x ?&gt;&lt;i&gt;",
+"emails": "<ul><li>&lt;&lt;?php x ?&gt;&lt;i&gt;</li></ul>"
+},
+{
+"input": "</</a>",
+"default": "",
+"emails": ""
+},
+{
+"input": "5 < 6&lt;i&gt;<!-- c -->x & y&&lt;</br>",
+"default": "5 &lt; 6&lt;i&gt;x &amp; y&amp;&lt;",
+"emails": "5 &lt; 6&lt;i&gt;x &amp; y&amp;&lt;"
+},
+{
+"input": "&&lt;&amp;&AMP;\n</b>",
+"default": "&amp;&lt;&amp;&amp;AMP;\n",
+"emails": "&amp;&lt;&amp;&amp;AMP;\n"
+},
+{
+"input": "<title>t</title><span style='a>b'>&apos;",
+"default": "t'",
+"emails": "t'"
+},
+{
+"input": "<style><a href=\"x\">&lt;i&gt;<span style='a>b'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&hellip;​<div><i>",
+"default": "…​",
+"emails": "…​<i></i>"
+},
+{
+"input": "b c&#0;<&",
+"default": "b c&lt;&amp;",
+"emails": "b c&lt;&amp;"
+},
+{
+"input": "<span style='a>b'><span style='a>b'>&AMP;<br>&</span>",
+"default": "&amp;AMP;&amp;",
+"emails": "&amp;AMP;<br>&amp;"
+},
+{
+"input": "<textarea>&<ul><li></li></ul>&lt😀",
+"default": "&amp;&amp;lt😀",
+"emails": "&amp;<ul><li></li></ul>&amp;lt😀"
+},
+{
+"input": "\n<SCRIPT>q</Script ></i>",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "</b>é<a href=\"x\"><div>b c",
+"default": "éb c",
+"emails": "éb c"
+},
+{
+"input": "<&hellip;</li><li><B>&#0;b c",
+"default": "&lt;…b c",
+"emails": "&lt;…<b>b c</b>"
+},
+{
+"input": "< b></a>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "<SCRIPT>q</Script >&&lt;",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "&&lt;😀😀&amp;lt;<ol><li></span>",
+"default": "&amp;&lt;😀😀&amp;lt;",
+"emails": "&amp;&lt;😀😀&amp;lt;<ol><li></li></ol>"
+},
+{
+"input": "&#128;​</br><![CDATA[z]]><a b='>'>&euro;",
+"default": "​z€",
+"emails": "​z€"
+},
+{
+"input": "<?php x ?></p>\u0000\n",
+"default": "&lt;?php x ?&gt;\n",
+"emails": "&lt;?php x ?&gt;\n"
+},
+{
+"input": "</br>&",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "</i><a \"x>=<div>",
+"default": "=",
+"emails": "="
+},
+{
+"input": "&apos;</style>",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "<!DOCTYPE html>&AMP;/><br>",
+"default": "&amp;AMP;/&gt;",
+"emails": "&amp;AMP;/&gt;<br>"
+},
+{
+"input": "< b></i><title>t</title><a href=\"x\"><title>t</title></a>",
+"default": "&lt; b&gt;tt",
+"emails": "&lt; b&gt;tt"
+},
+{
+"input": "é</span>",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "<br/><br><script>z</script>/><a \"x>",
+"default": "/&gt;",
+"emails": "<br><br>/&gt;"
+},
+{
+"input": "&amp;</p><a href=\"x\"></li></ul></i><a \"x>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "<br>&hellip;&#x3c;",
+"default": "…&lt;",
+"emails": "<br>…&lt;"
+},
+{
+"input": "<i></b> <b>x & y",
+"default": " x &amp; y",
+"emails": "<i> <b>x &amp; y</b></i>"
+},
+{
+"input": "&#0;<SCRIPT>q</Script >&x & y",
+"default": "&amp;x &amp; y",
+"emails": "&amp;x &amp; y"
+},
+{
+"input": "é<i>&apos;</</span>&lt",
+"default": "é'&amp;lt",
+"emails": "é<i>'&amp;lt</i>"
+},
+{
+"input": "&&lt;<span style='a>b'><!-- c -->",
+"default": "&amp;&lt;",
+"emails": "&amp;&lt;"
+},
+{
+"input": "<style><br>&amp;<!-- c -->\u0000<ul><li>",
+"default": "",
+"emails": ""
+},
+{
+"input": "< b></b></li></ol>",
+"default": "&lt; b&gt;",
+"emails": "&lt; b&gt;"
+},
+{
+"input": "<ul><li></style>\u00005 < 6&#99999999;",
+"default": "5 &lt; 6",
+"emails": "<ul><li>5 &lt; 6</li></ul>"
+},
+{
+"input": "<ol><li>==\"q\"é<title>t</title>",
+"default": "==\"q\"ét",
+"emails": "<ol><li>==\"q\"ét</li></ol>"
+},
+{
+"input": "&<span style='a>b'><",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "​<a href=\"x\">",
+"default": "​",
+"emails": "​"
+},
+{
+"input": "&#0;<p><b/><textarea>",
+"default": "",
+"emails": "<p><b></b></p>"
+},
+{
+"input": "<div></i>",
+"default": "",
+"emails": ""
+},
+{
+"input": "&amp;lt;​</&lt &amp;lt;",
+"default": "&amp;lt;​&amp;lt &amp;lt;",
+"emails": "&amp;lt;​&amp;lt &amp;lt;"
+},
+{
+"input": "</li></ul>\n",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "< b><a \"x></br>&#x3c;<br>",
+"default": "&lt; b&gt;&lt;",
+"emails": "&lt; b&gt;&lt;<br>"
+},
+{
+"input": "/>\u0000￾</i>x & y<",
+"default": "/&gt;x &amp; y",
+"emails": "/&gt;x &amp; y"
+},
+{
+"input": "</p>\n<?php x ?>a<?php x ?>",
+"default": "\n&lt;?php x ?&gt;a&lt;?php x ?&gt;",
+"emails": "\n&lt;?php x ?&gt;a&lt;?php x ?&gt;"
+},
+{
+"input": "</li></ul>&#99999999;<span style='a>b'>",
+"default": "",
+"emails": ""
+},
+{
+"input": "</br>&#x3c;<p><br>&&lt;",
+"default": "&lt;&amp;&lt;",
+"emails": "&lt;<p><br>&amp;&lt;</p>"
+},
+{
+"input": "\n<span style='a>b'></i><SCRIPT>q</Script >",
+"default": "\n",
+"emails": "\n"
+},
+{
+"input": "<!-- c --></p>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<div><a \"x>b c<br>",
+"default": "b c",
+"emails": "b c<br>"
+},
+{
+"input": "<a \"x><b/>",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "&#xD800;x & y\"q\"<!DOCTYPE html>é&amp;lt;",
+"default": "x &amp; y\"q\"é&amp;lt;",
+"emails": "x &amp; y\"q\"é&amp;lt;"
+},
+{
+"input": "</li><li><![CDATA[z]]>",
+"default": "z",
+"emails": "z"
+},
+{
+"input": "<i><p>\u0007&lt;i&gt;<![CDATA[z]]>",
+"default": "&lt;i&gt;z",
+"emails": "<i></i><p>&lt;i&gt;z</p>"
+},
+{
+"input": "/><a b='>'><a \"x><br/>",
+"default": "/&gt;",
+"emails": "/&gt;<br>"
+},
+{
+"input": "<title>t</title><br/><b/><B>x & y",
+"default": "tx &amp; y",
+"emails": "t<br><b></b><b>x &amp; y</b>"
+},
+{
+"input": "<i>b c<div><a \"x>",
+"default": "b c",
+"emails": "<i>b c</i>"
+},
+{
+"input": "</div><a \"x>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<!DOCTYPE html>&#128;<title>t</title>x & y<a href=\"x\">",
+"default": "tx &amp; y",
+"emails": "tx &amp; y"
+},
+{
+"input": "<br><![CDATA[z]]><p></&amp;lt;&lt;i&gt;",
+"default": "z&amp;lt;&lt;i&gt;",
+"emails": "<br>z<p>&amp;lt;&lt;i&gt;</p>"
+},
+{
+"input": "<i><span style='a>b'><?php x ?>a",
+"default": "&lt;?php x ?&gt;a",
+"emails": "<i>&lt;?php x ?&gt;a</i>"
+},
+{
+"input": "=/>",
+"default": "=/&gt;",
+"emails": "=/&gt;"
+},
+{
+"input": "=<i></a>/>&AMP;&amp",
+"default": "=/&gt;&amp;AMP;&amp;amp",
+"emails": "=<i>/&gt;&amp;AMP;&amp;amp</i>"
+},
+{
+"input": "<ol><li></b>",
+"default": "",
+"emails": "<ol><li></li></ol>"
+},
+{
+"input": "&#99999999;</i><br/>",
+"default": "",
+"emails": "<br>"
+},
+{
+"input": "￾<!DOCTYPE html>&apos;&#xD800;",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "&amp;<span style='a>b'>&amp;x & y<script>z</script>",
+"default": "&amp;&amp;x &amp; y",
+"emails": "&amp;&amp;x &amp; y"
+},
+{
+"input": "</li></ul><!DOCTYPE html>",
+"default": "",
+"emails": ""
+},
+{
+"input": "<span style='a>b'></p></b>&lt<b>",
+"default": "&amp;lt",
+"emails": "&amp;lt<b></b>"
+},
+{
+"input": "<span style='a>b'><a b='>'><title>t</title><script>z</script>",
+"default": "t",
+"emails": "t"
+},
+{
+"input": "&#99999999;a",
+"default": "a",
+"emails": "a"
+},
+{
+"input": "x & y&apos;&#128;",
+"default": "x &amp; y'",
+"emails": "x &amp; y'"
+},
+{
+"input": "<b/>\n",
+"default": "\n",
+"emails": "<b></b>\n"
+},
+{
+"input": "<div>x & y",
+"default": "x &amp; y",
+"emails": "x &amp; y"
+},
+{
+"input": "a\n<ol><li><title>t</title></</i>",
+"default": "a\nt",
+"emails": "a\n<ol><li>t</li></ol>"
+},
+{
+"input": "&hellip;&#xD800;&apos;<b>",
+"default": "…'",
+"emails": "…'<b></b>"
+},
+{
+"input": "😀<p>",
+"default": "😀",
+"emails": "😀<p></p>"
+},
+{
+"input": "</div>&#xD800;\"q\"",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "/><br></li><li>",
+"default": "/&gt;",
+"emails": "/&gt;<br>"
+},
+{
+"input": "<i>&#128;&#x3c;&#0;￾",
+"default": "&lt;",
+"emails": "<i>&lt;</i>"
+},
+{
+"input": "&amp;&#0;<!DOCTYPE html>",
+"default": "&amp;",
+"emails": "&amp;"
+},
+{
+"input": "&hellip;<p><br><b>",
+"default": "…",
+"emails": "…<p><br><b></b></p>"
+},
+{
+"input": "😀&lt",
+"default": "😀&amp;lt",
+"emails": "😀&amp;lt"
+},
+{
+"input": "<a b='>'><br/>< b><a b='>'>",
+"default": "&lt; b&gt;",
+"emails": "<br>&lt; b&gt;"
+},
+{
+"input": "<script>z</script>&hellip;<a \"x>",
+"default": "…",
+"emails": "…"
+},
+{
+"input": "<b>&#x3c;</li><li>",
+"default": "&lt;",
+"emails": "<b>&lt;</b>"
+},
+{
+"input": "</div>\u0007<ul><li>&#xD800;",
+"default": "",
+"emails": "<ul><li></li></ul>"
+},
+{
+"input": "<script>z</script>&hellip;</b>&#128;<div>=",
+"default": "…=",
+"emails": "…="
+},
+{
+"input": "<div>\u0000",
+"default": "",
+"emails": ""
+},
+{
+"input": "<div>&#0;\"q\"",
+"default": "\"q\"",
+"emails": "\"q\""
+},
+{
+"input": "<div><?php x ?></li></ol>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;"
+},
+{
+"input": "<a b='>'>\"q\"<b/>a</style><ul><li>",
+"default": "\"q\"a",
+"emails": "\"q\"<b></b>a<ul><li></li></ul>"
+},
+{
+"input": "<ol><li>&euro;",
+"default": "€",
+"emails": "<ol><li>€</li></ol>"
+},
+{
+"input": "a<SCRIPT>q</Script >b c<B><style></style>",
+"default": "ab c",
+"emails": "ab c<b></b>"
+},
+{
+"input": "&hellip;b c&amp;é<br><span style='a>b'>",
+"default": "…b c&amp;é",
+"emails": "…b c&amp;é<br>"
+},
+{
+"input": "<b/></div></p><style>&lt",
+"default": "",
+"emails": "<b></b>"
+},
+{
+"input": "<style><div>&euro;&#99999999;\"q\"",
+"default": "",
+"emails": ""
+},
+{
+"input": "&#0;&lt<span style='a>b'></li><li>",
+"default": "&amp;lt",
+"emails": "&amp;lt"
+},
+{
+"input": "&amp&lt</i></a>\n",
+"default": "&amp;amp&amp;lt\n",
+"emails": "&amp;amp&amp;lt\n"
+},
+{
+"input": "😀<br><!DOCTYPE html><ol><li>",
+"default": "😀",
+"emails": "😀<br><ol><li></li></ol>"
+},
+{
+"input": "<b/><!DOCTYPE html></div>&amp;lt;<br>< b>",
+"default": "&amp;lt;&lt; b&gt;",
+"emails": "<b></b>&amp;lt;<br>&lt; b&gt;"
+},
+{
+"input": "<style></li><li><SCRIPT>q</Script ><a \"x></a>a",
+"default": "",
+"emails": ""
+},
+{
+"input": "<!DOCTYPE html>é<a b='>'></a></li></ul></span>",
+"default": "é",
+"emails": "é"
+},
+{
+"input": "&#128;<a href=\"x\">",
+"default": "",
+"emails": ""
+},
+{
+"input": "< b></i><ul><li>&#x3c;=<p>",
+"default": "&lt; b&gt;&lt;=",
+"emails": "&lt; b&gt;<ul><li>&lt;=<p></p></li></ul>"
+},
+{
+"input": "<<ol><li>&#x3c;<title>t</title>￾é",
+"default": "&lt;&lt;té",
+"emails": "&lt;<ol><li>&lt;té</li></ol>"
+},
+{
+"input": "/>​",
+"default": "/&gt;​",
+"emails": "/&gt;​"
+},
+{
+"input": "&apos;</li></ul>",
+"default": "'",
+"emails": "'"
+},
+{
+"input": "</\u0000",
+"default": "",
+"emails": ""
+},
+{
+"input": "<title>t</title>&apos;</p><a href=\"x\"></li><li><i>",
+"default": "t'",
+"emails": "t'<i></i>"
+},
+{
+"input": "<p><![CDATA[z]]>&#99999999;</li><li>",
+"default": "z",
+"emails": "<p>z</p>"
+},
+{
+"input": "😀\"q\"",
+"default": "😀\"q\"",
+"emails": "😀\"q\""
+},
+{
+"input": " &AMP;<span style='a>b'></style>&lt;i&gt;</span>",
+"default": " &amp;AMP;&lt;i&gt;",
+"emails": " &amp;AMP;&lt;i&gt;"
+},
+{
+"input": "\"q\"\u0000\u0007<p>&apos;<b>",
+"default": "\"q\"'",
+"emails": "\"q\"<p>'<b></b></p>"
+},
+{
+"input": "￾x & y<a \"x>b c<<textarea>",
+"default": "x &amp; yb c&lt;",
+"emails": "x &amp; yb c&lt;"
+},
+{
+"input": "&#99999999;</a><?php x ?><b><style>",
+"default": "&lt;?php x ?&gt;",
+"emails": "&lt;?php x ?&gt;<b></b>"
+},
+{
+"input": "&hellip;&amp;lt;<title>t</title>",
+"default": "…&amp;lt;t",
+"emails": "…&amp;lt;t"
+}
+]
