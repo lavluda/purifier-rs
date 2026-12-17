@@ -1,14 +1,14 @@
 # purifier-rs
 
 Clean user HTML in Rust like two common profiles of PHP
-[HTMLPurifier](https://github.com/ezyang/htmlpurifier). No dependencies.
+[HTMLPurifier](https://github.com/ezyang/htmlpurifier). No dependencies by default.
 
 Use it when a Rust program must store or show the same text as a PHP program that
 calls HTMLPurifier, or `clean()` of `mews/purifier`.
 
 ```toml
 [dependencies]
-purifier-rs = { git = "https://github.com/lavluda/purifier-rs", tag = "v0.1.0" }
+purifier-rs = { git = "https://github.com/lavluda/purifier-rs", tag = "v0.2.0" }
 ```
 
 ```rust
@@ -18,6 +18,9 @@ assert_eq!(purifier::strip_html("<b>5 < 6</b><script>x</script>"), "5 &lt; 6");
 // HTML.Allowed = 'b,i,ol,li,p,br,ul'
 assert_eq!(purifier::basic_html("<p onclick=x>Hi <b>you</p>"), "<p>Hi <b>you</b></p>");
 ```
+
+With the `json` feature, `purifier::strip_json` cleans every value of a
+`serde_json::Value`, like `clean($request->all())` in PHP.
 
 The output is HTML. Do not escape it again, and do not put it in an attribute
 without quotes: like HTMLPurifier, it leaves `"` and `'` as they are.
