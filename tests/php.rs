@@ -70,8 +70,8 @@ fn hostile_input_is_not_slow() {
         "&",
     ] {
         let input = part.repeat(1_000_000 / part.len());
-        purifier::strip_html(&input);
-        purifier::basic_html(&input);
+        let _ = purifier::strip_html(&input);
+        let _ = purifier::basic_html(&input);
     }
     assert!(start.elapsed().as_secs() < 20, "{:?}", start.elapsed());
 }

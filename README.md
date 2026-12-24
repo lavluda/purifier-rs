@@ -1,5 +1,12 @@
 # purifier-rs
 
+[![CI](https://github.com/lavluda/purifier-rs/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/lavluda/purifier-rs/actions/workflows/test.yml)
+[![Version](https://img.shields.io/github/v/tag/lavluda/purifier-rs?label=version&sort=semver)](https://github.com/lavluda/purifier-rs/tags)
+[![Rust version](https://img.shields.io/badge/rust-1.85%2B-orange)](https://github.com/lavluda/purifier-rs/blob/main/Cargo.toml)
+[![License](https://img.shields.io/github/license/lavluda/purifier-rs)](https://github.com/lavluda/purifier-rs/blob/main/LICENSE)
+[![Dependencies](https://deps.rs/repo/github/lavluda/purifier-rs/status.svg)](https://deps.rs/repo/github/lavluda/purifier-rs)
+[![Open issues](https://img.shields.io/github/issues/lavluda/purifier-rs)](https://github.com/lavluda/purifier-rs/issues)
+
 Clean user HTML in Rust like two common profiles of PHP
 [HTMLPurifier](https://github.com/ezyang/htmlpurifier). No dependencies by default.
 
