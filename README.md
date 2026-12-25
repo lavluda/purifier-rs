@@ -7,16 +7,26 @@
 [![Dependencies](https://deps.rs/repo/github/lavluda/purifier-rs/status.svg)](https://deps.rs/repo/github/lavluda/purifier-rs)
 [![Open issues](https://img.shields.io/github/issues/lavluda/purifier-rs)](https://github.com/lavluda/purifier-rs/issues)
 
-Clean user HTML in Rust like two common profiles of PHP
-[HTMLPurifier](https://github.com/ezyang/htmlpurifier). No dependencies by default.
+**Clean user HTML in Rust like two common PHP HTMLPurifier profiles.**
+
+[Install](#install) · [Quick start](#quick-start) · [Compared with PHP](#compared-with-php) · [Not supported](#not-supported) · [License](#license)
+
+Follows two common profiles of [HTMLPurifier](https://github.com/ezyang/htmlpurifier):
+no HTML at all, and basic text formatting. No dependencies by default.
 
 Use it when a Rust program must store or show the same text as a PHP program that
 calls HTMLPurifier, or `clean()` of `mews/purifier`.
+
+## Install
 
 ```toml
 [dependencies]
 purifier-rs = { git = "https://github.com/lavluda/purifier-rs", tag = "v0.2.0" }
 ```
+
+Requires Rust 1.85 or later.
+
+## Quick start
 
 ```rust
 // HTML.Allowed = ''
@@ -46,3 +56,12 @@ order or an unclosed `<style>`, and PHP repairs them in another way.
 
 For those, use [ammonia](https://crates.io/crates/ammonia). This is not an official
 HTMLPurifier project and it has had no security audit.
+
+## Contributing
+
+Bug reports and pull requests are welcome. For a large change, please
+[open an issue](https://github.com/lavluda/purifier-rs/issues) first. Run `cargo test` before you send a pull request.
+
+## License
+
+[MIT](https://github.com/lavluda/purifier-rs/blob/main/LICENSE)
