@@ -49,6 +49,9 @@ HTMLPurifier, most of them broken on purpose. `strip_html` gives the same output
 all except 1, and `basic_html` for all except 35. Those inputs have tags in a wrong
 order or an unclosed `<style>`, and PHP repairs them in another way.
 
+The inputs do not cover two rare differences in plain text: PHP removes the characters
+U+0080 to U+009F and a `&#` without a number, and this library keeps them.
+
 ## Not supported
 
 - Other lists of allowed tags, attributes, links, images and CSS

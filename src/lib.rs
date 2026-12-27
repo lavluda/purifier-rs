@@ -29,7 +29,7 @@ pub fn strip_json(value: &serde_json::Value) -> serde_json::Value {
     match value {
         Value::Null | Value::Bool(false) => Value::String(String::new()),
         Value::Bool(true) => Value::String("1".to_owned()),
-        Value::Number(number) => Value::String(number.to_string()),
+        Value::Number(number) => Value::String(php_number(number)),
         Value::String(text) => Value::String(strip_html(text)),
         Value::Array(items) => Value::Array(items.iter().map(strip_json).collect()),
         Value::Object(map) => Value::Object(
@@ -37,6 +37,30 @@ pub fn strip_json(value: &serde_json::Value) -> serde_json::Value {
                 .map(|(key, item)| (key.clone(), strip_json(item)))
                 .collect(),
         ),
+    }
+}
+
+/// PHP writes a float with at most 14 digits, and a whole one without a point. An integer that needs more than 64 bits with its sign is a float.
+#[cfg(feature = "json")]
+fn php_number(number: &serde_json::Number) -> String {
+    let Some(value) = number.as_f64().filter(|_| !number.is_i64()) else {
+        return number.to_string();
+    };
+    let text = format!("{value:.13e}");
+    let (digits, exponent) = text.split_once('e').unwrap_or((&text, "0"));
+    match exponent.parse::<i16>().unwrap_or(0) {
+        exponent @ -4..=13 => {
+            let text = format!("{value:.*}", usize::from((13 - exponent).unsigned_abs()));
+            match text.split_once('.') {
+                Some(_) => text.trim_end_matches('0').trim_end_matches('.').to_owned(),
+                None => text,
+            }
+        }
+        exponent => {
+            let digits = digits.trim_end_matches('0');
+            let zero = if digits.ends_with('.') { "0" } else { "" };
+            format!("{digits}{zero}E{exponent:+}")
+        }
     }
 }
 

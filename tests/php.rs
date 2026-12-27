@@ -38,7 +38,7 @@ fn basic_html_matches_php() {
 }
 
 #[test]
-fn only_the_allowed_tags_come_out() {
+fn only_the_allowed_tags_come_out_and_cleaning_again_changes_nothing() {
     for case in cases() {
         let input = case["input"].as_str().unwrap();
         assert!(
@@ -53,6 +53,11 @@ fn only_the_allowed_tags_come_out() {
                 .replace(&format!("</{tag}>"), "");
         }
         assert!(!rest.contains(['<', '>']), "{input:?} {rest:?}");
+
+        for clean in [purifier::strip_html, purifier::basic_html] {
+            let once = clean(input);
+            assert_eq!(clean(&once), once, "{input:?}");
+        }
     }
 }
 
