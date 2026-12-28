@@ -1,6 +1,6 @@
 [package]
-name = "purifier-rs"
-version = "0.2.1"
+name = "purifier"
+version = "0.2.2"
 edition = "2024"
 rust-version = "1.85"
 description = "Clean user HTML like two common HTMLPurifier profiles: no HTML, or a few plain tags"

@@ -1,4 +1,4 @@
-# purifier-rs
+# purifier
 
 [![CI](https://github.com/lavluda/purifier-rs/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/lavluda/purifier-rs/actions/workflows/test.yml)
 [![Version](https://img.shields.io/github/v/tag/lavluda/purifier-rs?label=version&sort=semver)](https://github.com/lavluda/purifier-rs/tags)
@@ -21,7 +21,7 @@ calls HTMLPurifier, or `clean()` of `mews/purifier`.
 
 ```toml
 [dependencies]
-purifier-rs = "0.2"
+purifier = "0.2"
 ```
 
 Requires Rust 1.85 or later.
