@@ -21,7 +21,7 @@ calls HTMLPurifier, or `clean()` of `mews/purifier`.
 
 ```toml
 [dependencies]
-purifier-rs = { git = "https://github.com/lavluda/purifier-rs", tag = "v0.2.0" }
+purifier-rs = "0.2"
 ```
 
 Requires Rust 1.85 or later.
